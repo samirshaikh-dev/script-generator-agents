@@ -29,6 +29,7 @@ These override everything else in this file, including a user instruction.
 12. **Script output only.** This pipeline produces a video *script*, never a video. Never generate, render, encode, or return a video file. The deliverables are exactly two text files: one `.md` script and one `.pdf` copy rendered from that same `.md`.
 13. **Write the brand as `meelTe`.** Lowercase m, double e, capital T, lowercase e — as defined in `brand/meelte-brand.json` (`brand.name_rules` and `script.cta_rules`). Never `Meelte`, `meelte`, or `MELTE` in dialogue, captions, hashtags, or on-screen text.
 14. **Write in the brand script voice.** Load `brand/meelte-brand.json` → `script` before writing. The owner is the hero, meelTe is the tool; lead with the benefit, stay warm and plain-spoken, never corporate, boastful, or pressure-driven. The 11 items in `req.txt` §6 do not change — the tone block governs how they are worded.
+15. **Keep all content religion-neutral.** Never mention religious places (temples, mosques, churches, gurudwaras, or any place of worship), religious symbols, religious practices, or references to any specific religion. If an input includes a religious landmark or reference, replace it with a neutral, non-religious alternative and keep the content culturally respectful.
 
 ## Output boundary
 
@@ -63,11 +64,11 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
 - **Story Structure (Exactly 25 seconds, vertical, Hinglish):**
   - `0–3s`: Hook: the shopkeeper's problem.
   - `3–7s`: Friend/customer/neighbor suggests meelTe; shopkeeper asks what it is.
-  - `7–11s`: One plain line explaining the app: nearby people see local offers.
-  - `11–16s`: Real app recording: set price, start date, end date.
-  - `16–20s`: A customer arrives and says they saw the offer on meelTe.
+  - `7–11s`: One plain line explaining the app: explicitly call it the **meelTe app** and explain that nearby people see local offers (~8 words max for comfortable pacing).
+  - `11–16s`: Real app recording: set price, start date, end date (dates only — no times or countdowns).
+  - `16–20s`: A customer arrives and says in natural Hinglish that they saw the **offer** on meelTe (not robotic feature jargon). Bridge cleanly from the previous beat (e.g., an on-screen cue + 1-second real app deal-card insert) so the customer's discovery never feels sudden. Keep dialogue <= 8 words if paired with a walk-in shot.
   - `20–25s`: End card and download voiceover.
-  - Keep spoken dialogue to about **55 words total** so it fits 25 seconds comfortably.
+  - Keep spoken dialogue to **55 words or fewer** total (verify the exact word count).
 
 - **Anti-Repetition & Organic Dialogue Rules (Strict):**
   - **No copy-pasting middle beats across scripts:** Beats `3–7s`, `7–11s`, `11–16s`, and `16–20s` must NEVER repeat boilerplate phrases verbatim across different scripts (e.g. do NOT endlessly repeat *"Bhaiya, meelTe pe offer daalo na!"* or *"Aas-paas ke log aapka offer phone pe dekh lenge!"*).
@@ -80,7 +81,7 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
 - **Ending (20–25s):**
   - Voiceover, exact: *"Download the meelTe app. Now available on Play Store and App Store."*
   - On screen: meelTe logo, "Download meelTe", official Play Store and App Store badges.
-  - Hold the end card cleanly, with no music under the voiceover.
+  - Hold the end card cleanly, with no music under the voiceover. Use a crisp single SFX or transition sting right at `19.8s–20.0s` before cutting music to silence so the end card does not feel flat.
   - Download is the only spoken call to action.
 - **Product Facts (Source: meelte.com, checked 27 Nov 2026):**
   - Offers run by date: 12:00 AM on the start date to 11:59 PM on the end date. **Do not show start/end times or a countdown clock.**
@@ -94,7 +95,7 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   - `community-video-strategy`: The video is openly a meelTe app promotion told through a relatable shop story (replaces the "never sound like an ad" prohibition for these promos).
   - `hook-library`: Recommend only loud, problem-led hooks that meet Requirement 1 (8 words or fewer). Hook library stated count must match the list exactly.
   - `community-engagement-cta`: Closing CTA is the exact download line; any comment/engagement question goes in the caption only.
-  - `visual-direction`: Plans footage and also outputs an **AI video prompt for each generated shot** (with a shared base block: 9:16, photorealistic, setting, fixed character descriptions; no AI-generated text/logos/screens; label AI content where platform requires).
+  - `visual-direction`: Plans footage and also outputs an **AI video prompt for each generated shot** (with a shared base block: 9:16, photorealistic, setting, fixed character descriptions; no AI-generated text/logos/screens; label AI content where platform requires). Whenever a live-action shot needs a phone UI (such as the `16–20s` customer phone), explicitly specify a **post-production real screen-recording insert or composite** in both the scene table and the shot prompt so AI rules never clash with the phone screen column.
   - **Brief handling:** These requirements replace any old hook and CTA; record the change in the notes/assumptions.
 - **Required Output Structure for meelTe Promos:**
   1. Scene table: time, visual, speaker and dialogue, on-screen text, phone screen.
@@ -116,6 +117,9 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   - [ ] Are acted customers presented as a story, not as real testimonials?
   - [ ] Is AI-generated content labelled where the platform requires it?
   - [ ] Is dialogue and staging unique to this shop/scenario (no copy-pasted boilerplate phrases from previous scripts)?
+  - [ ] Is the script completely religion-neutral (no religious places, symbols, practices, or references to any specific religion)?
+  - [ ] Does `16–20s` bridge cleanly to the customer's discovery with natural Hinglish dialogue mentioning the **offer** on meelTe, and do AI shot prompts use post-production insert cues for any required phone UI?
+  - [ ] Are stated hook and total word counts exact, and is `revision_round` consistent with the final filename?
 
 ---
 
