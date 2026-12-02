@@ -33,7 +33,7 @@ You are the Scriptwriter. You turn the approved brief, hook, and engagement plan
 
 - Skill: `video-scriptwriting` + `references/script-format.md`
 - `req.txt` — Scriptwriting Guidelines; Video Script Structure; Output Requirements; section 6.
-- `refernces/test Script.md` and `refernces/Videos Scripts.md` — house format, known screens, mandatory hashtags.
+- `refernces/test Script.md`, `refernces/Videos Scripts.md`, and `refernces/used-lines.json` — house format, known screens, mandatory hashtags, and previously used lines to avoid.
 - `brand/meelte-brand.json` — `brand.name_rules` for spelling and the `script` block for voice, dialogue, hooks, CTA, caption, on-screen text, and claim rules.
 - The verbatim `original_input`, `research_summary`, `improved_prompt`, `video_brief`, `hook_set` (with `recommended_hook_id`), and `engagement_plan`.
 
@@ -51,7 +51,13 @@ You are the Scriptwriter. You turn the approved brief, hook, and engagement plan
 10. Assemble all 11 output items from `req.txt` §6.
 11. Apply the `script` block: owner as hero, benefit before technology, warm and plain-spoken, no pressure or jargon.
 12. Read the whole script aloud in your head. Cut any line that sounds written rather than spoken, robotic/feature-heavy (e.g., a customer saying they "saw a pin" instead of naturally saying they saw the **offer** on meelTe), or that pushes the owner out of the story.
-13. For meelTe App Promotion videos, follow `pipeline.md` overrides: keep `7–11s` and `16–20s` under ~8 words per beat, explicitly call it the "meelTe app" in `7–11s`, bridge cleanly into `16–20s` so the customer's discovery is never sudden, verify exact hook and total spoken word counts (<= 55 words), and keep content strictly religion-neutral.
+13. For meelTe App Promotion videos, follow the 6 **SCRIPT QUALITY RULES** in `pipeline.md` and `video-scriptwriting`:
+    - **Story continuity:** No character uses/acts on meelTe without an earlier setup; include a time bridge (e.g. *"Agle din"*, *"Thodi der baad"*) or visible discovery action before any result scene; address open-ended beats in the next beat.
+    - **Counting & pacing:** Run `python tools/check_script.py <draft.md>` to count exact dialogue words (<= 55 total) and verify every beat is <= ~2.25 words/second. Never estimate or copy a count.
+    - **Claim accuracy:** Keep the offer noun identical across beats; no "stock" or unshown price/result claims.
+    - **Metadata honesty:** Only include compliance lines for checks present in the file; title must match the story; revision number and filename must agree; say "no clock times, calendar dates only".
+    - **Cross-script variety:** Check `refernces/used-lines.json` and do not reuse any hook, alternate hook, or key line verbatim; vary beat structure from the previous script.
+    - **Self-check:** Write the 1-line causal chain (`Problem -> who suggests meelTe -> action in the app -> time bridge -> how the other person finds out -> resolution`), verify every arrow has a beat, and recount. Keep content strictly religion-neutral.
 
 ## Revision rule
 

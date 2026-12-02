@@ -91,17 +91,19 @@ At this stage, return `research_summary`, `improved_prompt`, and the final `vide
 
 ## meelTe App Promotion Quality Gate
 
-For meelTe app promotion videos, fail the script (`revise`) if ANY of these criteria are not met:
-- [ ] Does the first spoken line meet the hook rules (loud, relatable problem, everyday Hinglish, <= 8 words, no slow setup)?
-- [ ] Is "meelTe" spoken aloud 3 to 4 times, with the first mention occurring by 7s?
-- [ ] Can a new viewer clearly understand what meelTe does (nearby people see local offers)?
-- [ ] Does it end with the exact download line (*"Download the meelTe app. Now available on Play Store and App Store."*) and both store badges?
-- [ ] Is the total duration exactly 25 seconds, with approximately 55 spoken words or fewer?
-- [ ] Are there no times, countdowns, payment claims, or invented results (dates only, no payment processing)?
-- [ ] Are acted customers presented as a story, not as real testimonials?
-- [ ] Is AI-generated content labelled where the platform requires it?
-- [ ] Does the hook count in the hook library header match the number of hooks in the list?
-- [ ] Are beats 3–7s and 7–11s organically written for this specific scenario (not copied boilerplate from previous scripts)?
+For meelTe app promotion videos, run this **REVIEW CHECK** and fail the script (`revise` — never mark as `pass`) if ANY answer is NO:
+- [ ] Does every use of meelTe by a character have an earlier setup?
+- [ ] Is there a time bridge (e.g., *"Agle din"*, *"Thodi der baad"*, spoken bridge, or visible discovery action) before the result scene?
+- [ ] Does the result come after the causing action?
+- [ ] Does the customer's reason for acting match what was created (same offer noun)?
+- [ ] Did you count the dialogue words yourself (or verify via `tools/check_script.py`) and does it match the number stated in the script?
+- [ ] Is every beat within **~2.25 words/second** (e.g., <= 9 words in 4s, <= 11 words in 5s)?
+- [ ] Does the title match the story?
+- [ ] Does every compliance line refer to something actually in the file (no "36 hooks" check without a 36-hook list; wording says "no clock times, calendar dates only")?
+- [ ] Are the hook, alternate hooks, and key lines new compared with the `refernces/used-lines.json` list?
+- [ ] Do duration (25s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 7s), product-fact accuracy (dates only, no stock/payment/footfall claims), religion-neutrality, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
+
+On failure: name the problem, the beat, and a suggested fix line. Do not mark as `pass`.
 
 ## Example
 

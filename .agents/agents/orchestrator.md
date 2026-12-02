@@ -75,12 +75,12 @@ You own the request end to end: the canonical brief, the sequence of specialist 
    - `video-researcher` → `research_summary` + `research_summary_text`. **Report this stage to the user now.**
    - `prompt-expander` → `improved_prompt` + `improved_prompt_text`. **Report this stage to the user now.**
    - `community-strategist` → `video_brief` + community-building rationale, built from the improved prompt.
-   - `hook-writer` → `hook_set` (30+ hooks, top 5, recommended hook).
+   - `hook-writer` → `hook_set` (30+ hooks, top 5, recommended hook). Pass `refernces/used-lines.json` so hooks are not repeated.
    - `engagement-designer` → `engagement_plan`.
-   - `scriptwriter` → `video_script` with the house scene table, CTA voiceover, caption, and 11-part assembly. **Report the final script to the user now.**
+   - `scriptwriter` → `video_script` with the house scene table, CTA voiceover, caption, and 11-part assembly (pass `refernces/used-lines.json` and require `tools/check_script.py` verification). **Report the final script to the user now.**
    - `visual-director` → `visual_direction`.
    - **Consistency check yourself:** verbatim input, research, improved prompt, brief, hook, engagement, script, and visuals must agree before QA. If they drift, send targeted feedback to the agent that drifted.
-   - `script-qa` → `quality_review`.
+   - `script-qa` → `quality_review` (pass `refernces/used-lines.json`).
    - `finalizer` → `FinalDeliverable` (final `.md` plus its `.pdf` print copy), only on `pass` or `pass_with_notes`.
 4. **On QA `revise`**, route to the agent that owns the fix, not to a generic rewrite. Intent drift → prompt expander; misread goal/audience/tone → video researcher; brief → strategist; hooks → hook writer; CTA → engagement designer; script → scriptwriter; visuals → visual director.
 5. **Enforce the revision budget.** Default 2 rounds. Deterministic copy fixes (trim, caption edit, overlay text) do not consume it. On exhaustion, stop and surface the script with the issue list.

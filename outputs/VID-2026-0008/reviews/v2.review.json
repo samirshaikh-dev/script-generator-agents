@@ -1,0 +1,22 @@
+{
+  "request_id": "VID-2026-0008",
+  "verdict": "pass",
+  "revision_round": 2,
+  "max_revision_rounds": 2,
+  "intent_preserved": true,
+  "checks": {
+    "story_continuity_and_time_bridge": true,
+    "programmatic_word_count": {
+      "tool": "tools/check_script.py",
+      "actual_words": 34,
+      "claimed_words": 34,
+      "max_beat_wps": 2.0,
+      "limit_wps": 2.25
+    },
+    "claim_accuracy_no_invented_prices_or_countdowns": true,
+    "metadata_honesty_v2_filename_match": true,
+    "cross_script_variety_vs_used_lines": true
+  },
+  "issues": [],
+  "summary": "Rewritten v2 passes all quality rules: 20s duration preserved, 34 exact words across 5 beats all <= 2.00 w/s, invented prices/countdowns removed, time bridge ('Agle do din...') added, and zero duplicates against used-lines.json."
+}

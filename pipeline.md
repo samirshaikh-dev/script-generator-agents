@@ -65,26 +65,46 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   - `0–3s`: Hook: the shopkeeper's problem.
   - `3–7s`: Friend/customer/neighbor suggests meelTe; shopkeeper asks what it is.
   - `7–11s`: One plain line explaining the app: explicitly call it the **meelTe app** and explain that nearby people see local offers (~8 words max for comfortable pacing).
-  - `11–16s`: Real app recording: set price, start date, end date (dates only — no times or countdowns).
-  - `16–20s`: A customer arrives and says in natural Hinglish that they saw the **offer** on meelTe (not robotic feature jargon). Bridge cleanly from the previous beat (e.g., an on-screen cue + 1-second real app deal-card insert) so the customer's discovery never feels sudden. Keep dialogue <= 8 words if paired with a walk-in shot.
+  - `11–16s`: Real app recording: set price, start date, end date (calendar dates only — no clock times or countdowns).
+  - `16–20s`: Include a time-jump bridge (e.g., *"Agle din"*, *"Thodi der baad"*) or visible discovery cue + 1-second real app deal-card insert before the customer arrives and says in natural Hinglish that they saw the **offer** (using the exact same offer noun created in `11–16s`) on meelTe. Keep beat pacing at or under **~2.25 words/second** (e.g., max 9 words in 4s, max 11 words in 5s).
   - `20–25s`: End card and download voiceover.
-  - Keep spoken dialogue to **55 words or fewer** total (verify the exact word count).
+  - Keep spoken dialogue to **55 words or fewer** total, verified programmatically with `python tools/check_script.py` (never estimate or copy a count from a previous script).
 
-- **Anti-Repetition & Organic Dialogue Rules (Strict):**
-  - **No copy-pasting middle beats across scripts:** Beats `3–7s`, `7–11s`, `11–16s`, and `16–20s` must NEVER repeat boilerplate phrases verbatim across different scripts (e.g. do NOT endlessly repeat *"Bhaiya, meelTe pe offer daalo na!"* or *"Aas-paas ke log aapka offer phone pe dekh lenge!"*).
-  - **Contextual Motivations:** Ground the friend/visitor's entrance in the specific shop type and scenario (e.g., stopping by for a cold drink, buying chai, returning an item, admiring the window display, delivering parcels, or a neighboring merchant chatting).
-  - **Varied Natural Hinglish Phrasing:** Express the core concepts in diverse, colloquial ways:
-    - *Introducing the app (3–7s):* e.g., *"Arre Manoj bhaiya, meelTe try kiya?"* / *"Dukaan ka ad meelTe pe kyun nahi daal dete?"* / *"Padosi dukaan wale ne meelTe pe offer lagaya tha, kaafi log aaye!"* / *"Chacha, meelTe app use karo na!"*
-    - *Explaining the value prop (7–11s):* e.g., *"Apne mohalle ke log ghar baithe aapka stock dekh lenge!"* / *"Gali-mohalle ke sabhi phones pe aapki dukaan ka discount dikhega!"* / *"Jo log daily yahan se nikalte hain, unhe phone pe offer dikh jata hai!"* / *"Pados ke grahak ko pata chal jayega ki aapke paas yeh offer hai!"*
-    - *Customer arrival (16–20s):* Give customers distinct motivations, items, and natural reactions tailored to the shop's product.
-  - **Visual & Action Variety:** Vary how the phone is introduced (e.g., peeking at owner's screen, pulling out their own phone, pointing at a neighboring shop, sitting at counter, showing a deal card). Do not repeat identical staging.
+- **SCRIPT QUALITY RULES (mandatory for every meelTe script):**
+  1. **STORY CONTINUITY:**
+     - No character uses meelTe, or acts on something learned from it, unless an earlier beat shows or says how they got there.
+     - Every result scene (customer arrives, deal found, problem solved) must come AFTER the meelTe action that causes it.
+     - Before any result scene, include ONE bridge: a spoken line that sends the person to the app, a visible action (opens app, searches, taps a result), or a short time-jump card (e.g., *"Agle din"*, *"Thodi der baad"*).
+     - Never show a result in the same instant as the action. The time-jump card also avoids implying guaranteed instant results.
+     - A beat that ends open (unfinished call, question, search) must be addressed in the next beat.
+     - If both a shopkeeper and a customer appear, show how the customer learns about the offer.
+  2. **COUNTING AND PACING:**
+     - Count dialogue words with `python tools/check_script.py`. Never copy a number from a previous script or estimate it.
+     - Total dialogue must fit the required duration and any single beat must stay at or under **~2.25 words/second** (e.g., 9 words in 4s, 11 words in 5s).
+     - Report the real count in the script.
+  3. **CLAIM ACCURACY:**
+     - Dialogue and on-screen text may only describe features in the brief (offers, calendar dates, categories, shop pin, discovery).
+     - The offer type must stay the same noun in every beat (if the shopkeeper creates a "workshop", the customer says "workshop", not "stitching offer").
+     - Do not claim customers see "stock", prices of items not shown in the app, or guaranteed results.
+  4. **METADATA HONESTY:**
+     - Include a compliance line only if the script itself contains the thing it checks (no "36 hooks" check without a 36-hook list).
+     - Title must match what actually happens in the script.
+     - Revision number and PDF filename must agree.
+     - Wording: say "no clock times, calendar dates only", not "no start/end times", when the app shows start and end dates.
+  5. **CROSS-SCRIPT VARIETY:**
+     - Pass `refernces/used-lines.json` (hooks, alternate hooks, and key lines already used in earlier scripts) into each run. Do not reuse any of them verbatim, including the skeptic line and the customer arrival line.
+     - Vary the beat structure from the previous script (who introduces meelTe, who is skeptical, who the customer is, how the problem is shown, and how the phone is introduced).
+     - Ground secondary characters' entrances and reactions in the specific shop type (no boilerplate cloning like *"meelTe? Yeh kya nayi cheez hai?"* or *"Aas-paas ke log aapka offer phone pe dekh lenge!"*).
+  6. **SELF-CHECK BEFORE OUTPUT:**
+     - Write the causal chain in one line: `"Problem -> who suggests meelTe -> action in the app -> time bridge -> how the other person finds out -> resolution"`.
+     - If any arrow has no matching beat, add it, then recount words and timing with `tools/check_script.py`.
 - **Ending (20–25s):**
   - Voiceover, exact: *"Download the meelTe app. Now available on Play Store and App Store."*
   - On screen: meelTe logo, "Download meelTe", official Play Store and App Store badges.
   - Hold the end card cleanly, with no music under the voiceover. Use a crisp single SFX or transition sting right at `19.8s–20.0s` before cutting music to silence so the end card does not feel flat.
   - Download is the only spoken call to action.
 - **Product Facts (Source: meelte.com, checked 27 Nov 2026):**
-  - Offers run by date: 12:00 AM on the start date to 11:59 PM on the end date. **Do not show start/end times or a countdown clock.**
+  - Offers run by date: 12:00 AM on the start date to 11:59 PM on the end date. **No clock times, calendar dates only — no countdown clocks.**
   - meelTe does not process payments according to "How it works". Make no payment or extra-discount claims.
   - Merchants get no reach or footfall analytics. Promise no sales or footfall numbers.
   - Shops are onboarded in person by the meelTe field team. Do not describe self-serve shop signup.
@@ -107,19 +127,17 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   4. Caption with the download line + mandatory hashtags.
   5. Up to 3 alternate hooks.
   6. Notes: assumptions and claims to verify.
-- **Quality Gate (All must pass):**
-  - [ ] Does the first spoken line meet the hook rules (loud, relatable problem, everyday Hinglish, <= 8 words)?
-  - [ ] Is "meelTe" spoken 3 to 4 times, first by 7s?
-  - [ ] Can a new viewer say what meelTe does (nearby people see local offers)?
-  - [ ] Does it end with the exact download line and both store badges?
-  - [ ] Is the total exactly 25 seconds, with about 55 spoken words or fewer?
-  - [ ] Are there no times, countdowns, payment claims, or invented results?
-  - [ ] Are acted customers presented as a story, not as real testimonials?
-  - [ ] Is AI-generated content labelled where the platform requires it?
-  - [ ] Is dialogue and staging unique to this shop/scenario (no copy-pasted boilerplate phrases from previous scripts)?
-  - [ ] Is the script completely religion-neutral (no religious places, symbols, practices, or references to any specific religion)?
-  - [ ] Does `16–20s` bridge cleanly to the customer's discovery with natural Hinglish dialogue mentioning the **offer** on meelTe, and do AI shot prompts use post-production insert cues for any required phone UI?
-  - [ ] Are stated hook and total word counts exact, and is `revision_round` consistent with the final filename?
+- **REVIEW CHECK (fail the script if ANY answer is NO; name the problem, the beat, and a suggested fix line — never mark as `pass`):**
+  - [ ] Does every use of meelTe by a character have an earlier setup?
+  - [ ] Is there a time bridge (e.g., *"Agle din"*, *"Thodi der baad"*, spoken bridge, or visible discovery action) before the result scene?
+  - [ ] Does the result come after the causing action?
+  - [ ] Does the customer's reason for acting match what was created (same offer noun)?
+  - [ ] Did you count the dialogue words yourself (via `python tools/check_script.py`) and does it match the number stated in the script?
+  - [ ] Is every beat within **~2.25 words/second** (e.g., <= 9 words in 4s, <= 11 words in 5s)?
+  - [ ] Does the title match the story?
+  - [ ] Does every compliance line refer to something actually in the file (no "36 hooks" check without a 36-hook list; wording says "no clock times, calendar dates only")?
+  - [ ] Are the hook, alternate hooks, and key lines new compared with `refernces/used-lines.json`?
+  - [ ] Do duration (25s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 7s), product-fact accuracy (dates only, no stock/payment/footfall claims), religion-neutrality, AI-content labelling, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
 
 ---
 

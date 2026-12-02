@@ -68,18 +68,21 @@ Mandatory hashtags in every video — the union of the mandatory set in `refernc
 ## meelTe App Promotion Rule Override
 
 When scripting a **meelTe app promotion video**:
-- **Timing & Length:** Exactly 25 seconds. Keep total spoken dialogue to about 55 words or fewer so it fits comfortably.
+- **Timing & Length:** Exactly 25 seconds. Keep total spoken dialogue to 55 words or fewer, verified with `python tools/check_script.py`.
 - **Fixed Beat Sheet:**
   - `0–3s`: Hook (loud, relatable problem in everyday Hinglish, <= 8 words, e.g. "Arre! Saamaan pada-pada kharab ho raha hai!"). Unsold good stock, strong reaction.
   - `3–7s`: Friend suggests meelTe; shopkeeper asks what it is. **First mention of "meelTe" must happen by 7s.**
   - `7–11s`: One plain line explaining the app: nearby people see local offers.
-  - `11–16s`: Real app recording: set price, start date, end date. (No start/end times or countdown clock; dates run 12:00 AM to 11:59 PM).
-  - `16–20s`: A customer arrives and says they saw the offer on meelTe.
+  - `11–16s`: Real app recording: set price, start date, end date (no clock times, calendar dates only; dates run 12:00 AM to 11:59 PM).
+  - `16–20s`: Time bridge (e.g., *"Agle din"*, *"Thodi der baad"*) or visible discovery cue + customer arrives and says they saw the offer (same noun as `11–16s`) on meelTe.
   - `20–25s`: End card and download voiceover. Clean hold, no music under voiceover.
-- **Anti-Repetition & Colloquial Phrasing:**
-  - **No boilerplate cloning:** Never reuse identical dialogue lines or staging across scripts (e.g. do not repeat *"Bhaiya, meelTe pe offer daalo na!"* or *"Aas-paas ke log aapka offer phone pe dekh lenge!"*).
-  - Every script must ground the secondary character's entrance, dialogue, and interaction in the specific merchant context (e.g. buying a drink, dropping off a delivery, a regular neighbor chatting, looking at a specific item).
-  - Express the core value proposition (nearby people discovering offers) using fresh, everyday Hindi/Hinglish idioms and colloquial phrasing tailored to the shop type.
+- **SCRIPT QUALITY RULES (mandatory for every meelTe script):**
+  1. **STORY CONTINUITY:** No character uses meelTe or acts on it without an earlier setup; every result scene comes AFTER the causing action; include ONE bridge before any result scene (spoken line sending to app, visible action, or short time-jump card like *"Agle din"* / *"Thodi der baad"*); never show a result in the same instant as the action; address open-ended beats in the next beat; show how the customer learns about the offer.
+  2. **COUNTING AND PACING:** Count dialogue words with `python tools/check_script.py` (never copy or estimate). Total dialogue must fit 25s and every single beat must stay at or under **~2.25 words/second** (e.g., <= 9 words in 4s, <= 11 words in 5s). Report the real count in the script.
+  3. **CLAIM ACCURACY:** Only describe features in the brief (offers, calendar dates, categories, shop pin, discovery). Keep the offer noun identical in every beat (e.g., if the shopkeeper creates a "workshop", the customer says "workshop", not "stitching offer"). Do not claim customers see "stock", unshown item prices, or guaranteed results.
+  4. **METADATA HONESTY:** Include a compliance line only if the script contains what it checks (no "36 hooks" check without a 36-hook list). Title must match the story. Revision number and PDF filename must agree. Say "no clock times, calendar dates only", not "no start/end times".
+  5. **CROSS-SCRIPT VARIETY:** Check `refernces/used-lines.json` passed into the run. Do not reuse any hook, alternate hook, or key line verbatim (including skeptic and customer-arrival lines). Vary beat structure from the previous script (who introduces meelTe, who is skeptical, who the customer is, how the problem is shown).
+  6. **SELF-CHECK BEFORE OUTPUT:** Write the causal chain in one line: `"Problem -> who suggests meelTe -> action in the app -> time bridge -> how the other person finds out -> resolution"`. If any arrow lacks a matching beat, add it, then recount words and timing.
 - **Brand Mentions:** Speak "meelTe" aloud **3 to 4 times** across the video (including the ending). On screen: "meelTe". Pronounce: "milday".
 - **Ending CTA:** Voiceover exact: *"Download the meelTe app. Now available on Play Store and App Store."* On screen: meelTe logo, "Download meelTe", Play Store & App Store badges.
 - **Product Facts:** No payments processing claims; no footfall/reach analytics claims; no self-serve onboarding claims; no cities unless confirmed; customer is an acted story, not a real testimonial.

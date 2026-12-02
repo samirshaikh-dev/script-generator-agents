@@ -1,0 +1,427 @@
+{
+  "_note": "Seeded from existing outputs/VID-*/final/*_final.md scripts. Pass to writer/reviewer to enforce Cross-Script Variety (Rule 5).",
+  "scripts": [
+    {
+      "request_id": "VID-2026-0001",
+      "title": "Sale Ka Offer — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Dukaan bhari hai, customer gayab!",
+        "Offer diya, par kisi ko pata hi nahi!",
+        "Customer gali se nikal gaya, dukaan nahi dekha!"
+      ],
+      "key_lines": [
+        "Arre! Saamaan pada-pada kharab ho raha hai!",
+        "Toh meelTe pe offer daal na!",
+        "Yeh meelTe kya hai?",
+        "Aas-paas ke log aapka offer phone pe dekh lenge!",
+        "Achha! Price daala... start date aur end date set!",
+        "Bhaiya, meelTe pe aapka offer dekha. Pack kar do!",
+        "Arey waah!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0002",
+      "title": "Discount Badge Magic — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Arre! Saamaan pada-pada kharab ho raha hai!",
+        "Dukaan bhari hai, customer gayab!",
+        "Customer gali se nikal gaya, dukaan nahi dekha!"
+      ],
+      "key_lines": [
+        "Offer diya, par kisi ko pata hi nahi!",
+        "meelTe pe daal do na bhaiya!",
+        "meelTe kya hai?",
+        "Aas-paas ke log aapka discount phone pe dekh lenge!",
+        "Achha! 999 aur 749 likha... 25% OFF khud ban gaya!",
+        "Bhaiya, meelTe pe kurta offer dekha, ye wala dikhana!",
+        "Bilkul madam!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0003",
+      "title": "Likes Today, Customers Tomorrow — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Arre! Saamaan pada-pada kharab ho raha hai!",
+        "Offer diya, par kisi ko pata hi nahi!",
+        "Customer gali se nikal gaya, dukaan nahi dekha!"
+      ],
+      "key_lines": [
+        "Dukaan bhari hai, customer gayab!",
+        "Arre Manoj bhaiya! meelTe try kiya?",
+        "meelTe? Yeh kya nayi cheez hai?",
+        "Apne mohalle ke log ghar baithe aapka stock dekh lenge!",
+        "Achha! Offer price daali... start aur end date set!",
+        "Bhaiya, meelTe pe aapka offer dekha. Pack kar do!",
+        "Arey waah!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0004",
+      "title": "Customer Chat Se Counter Tak — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Dukaan bhari hai, customer gayab!",
+        "Offer diya, par kisi ko pata hi nahi!",
+        "Arre! Saamaan pada-pada kharab ho raha hai!"
+      ],
+      "key_lines": [
+        "Customer gali se nikal gaya, dukaan nahi dekha!",
+        "Sunil bhai, meelTe pe live stock daalo!",
+        "meelTe? Yeh kaise kaam karta hai?",
+        "Pados ke grahak offer dekh kar direct chat karte hain!",
+        "Achha! Offer price daala... photo bheji aur location pin share!",
+        "Bhaiya, meelTe chat dekh ke seedha aa gaya!",
+        "Arey waah!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0005",
+      "title": "Dukaan Ka Event — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Dukaan bhari hai, customer gayab!",
+        "Offer diya, par kisi ko pata hi nahi!",
+        "Customer gali se nikal gaya, dukaan nahi dekha!"
+      ],
+      "key_lines": [
+        "Hunar poora hai, par customer gayab!",
+        "Salim chacha, meelTe pe workshop offer daalo!",
+        "meelTe? Yeh kya nayi cheez hai?",
+        "Gali-mohalle ke sabhi log aapka offer phone pe dekh lenge!",
+        "Achha! Free workshop likha... start aur end date set!",
+        "Masterji, meelTe pe aapka stitching offer dekha!",
+        "Arey waah!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0006",
+      "title": "Sahi Category, Sahi Customer — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Galat category mein aapka ad gum hai!",
+        "Sabzi wale ko kurta? Customer bhatak raha!",
+        "Customer dhoondh raha hai, dukaan dikh nahi rahi!"
+      ],
+      "key_lines": [
+        "Ad toh daala, par sahi customer gayab!",
+        "meelTe pe sahi category daali?",
+        "Usse kya hoga?",
+        "meelTe pe log category se aas-paas ke offers dekhte hain!",
+        "Sabzi, dawai, boutique — sab alag!",
+        "meelTe pe filter se aapka offer mila!",
+        "Sahi category!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0007",
+      "title": "Pin Laga Do — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Rasta samjhaate-samjhaate customer doosri dukaan chala gaya!",
+        "Dukaan gali mein hai, customer bhatak raha hai!",
+        "Phone pe rasta batana ab band karo!"
+      ],
+      "key_lines": [
+        "Peeli building ke paas? Kaunsi wali?!",
+        "Irfan bhai, meelTe pe pin lagaya?",
+        "Usse kya hoga?",
+        "meelTe app pe aas-paas ke offers dikhte hain!",
+        "Select Location dabao, pin set!",
+        "meelTe pe aapka offer dekha, seedha aa gaya!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0008",
+      "title": "Aakhri 5 Piece — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Purana stock... kya karun?",
+        "Seedha bada discount... aur bas 2 din ka time!",
+        "Arey, 50% OFF? Abhi chalti hoon!",
+        "Saara stock saaf! Shelf khali!",
+        "Clear old stock. Reach nearby buyers. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0009",
+      "title": "Ek Dukaandar Dusre Ko — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "meelTe pe ads daalne se customers aa rahe hain.",
+        "Sach mein? Mujhe bhi bata kaise judte hain!",
+        "Ruk, apna referral code deta hoon!",
+        "Dost ko batao, coins pao.",
+        "Dono ka faayda ho gaya!",
+        "Ab dono ki dukaan chalegi!",
+        "Grow together. Earn together. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0010",
+      "title": "Your Shop Is Invisible — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Achha saaman. Par kisi ko pata hi nahi.",
+        "Ab dukaan chupchap nahi baithegi.",
+        "Dukaan ka naam, photo, map pin aur price... bas 2 minute mein ad ready!",
+        "Bhaiya, ye feed pe dekha tha — pack kardo!",
+        "Bilkul madam! Aaiye, welcome!",
+        "Post your products on meelTe. Nearby customers are looking."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0011",
+      "title": "Sharma Ji Ki Dukaan — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Beta, 30 saal se yahi dukaan hai.",
+        "Mohalle ke buzurg toh pehchaante hain... par 25 saal se kam umar ka koi bachha yahan nahi aata. Sab phone mein rehte hain.",
+        "Dada ji, jab wo phone mein hain, toh aapki dukaan bhi unke phone mein honi chahiye! Ye dekhiye — meelTe.",
+        "Bas photo, naam aur location pin daala — aur ad live!",
+        "Arre waah! Poore mohalle ke phone pe humari dukaan dikh rahi hai!",
+        "Sharma ji! Ye dry fruits ka ad dekha tha meelTe pe — pack kar dijiye!",
+        "Haan beta! Bilkul taaza hai!",
+        "Purani dukaan, nayi pehchaan. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0012",
+      "title": "Post a Deal in 2 Minutes — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Chalo, dekhte hain 2 minute mein ad banta hai ya nahi!",
+        "Dukaan ka naam, category, aur offer ka start-end date!",
+        "Photo, map pin, aur discount price... Done!",
+        "Ho gaya. Do minute bhi nahi lage.",
+        "A deal with an end date, live in minutes. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0013",
+      "title": "Online Giants vs Your Shop — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Unke paas warehouse hain... aapke paas aapke padosi.",
+        "Arey, sirf 80 meter door!",
+        "Kyunki sabse kareeb aap hain!",
+        "Namaste Sharma ji, aaiye!",
+        "Local wins when locals can find you. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0014",
+      "title": "The Wrong Parcel — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Ordered a phone case. Got shoes. Again.",
+        "Ab online delivery ka jhamela nahi.",
+        "Or see what shops near you are actually selling.",
+        "Arey, 1 km door dukaan pe ready hai!",
+        "Touch kiya, pasand aaya, le liya. Zero return jhanjhat!",
+        "Local dukaan hai bhaiya, bilkul genuine!",
+        "Local shops, nearby. Download meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0015",
+      "title": "Touch Before You Buy — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Some things you want to see before paying.",
+        "Yeh hui na baat! Ekdum pristine, zero damage!",
+        "Aapke saamne hai ma'am, khud dekh ke lijiye!",
+        "See it. Touch it. Buy it. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0016",
+      "title": "Discount Dhamaka — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Fan ₹2,995?! Bhai, budget nahi hai.",
+        "Budget tight hai? Toh meelTe pe bagal ki dukaan check karo!",
+        "₹2,150 mein 28% OFF?! Aur bas 2.5 km door! Main chala lene!",
+        "Deals around the corner. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0017",
+      "title": "Filter Magic — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Mujhe dawai chahiye, gamla nahi!",
+        "Toh filter lagao na boss! Sirf 2 taps.",
+        "Aah, perfect! Bas 350 meter door hai, abhi aayi leke!",
+        "Only what you need, only near you. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0018",
+      "title": "Maa Ka Order — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Beta, ek cheez leke aana, bahut zaroori hai!",
+        "Yahan milega kahan?",
+        "Jab Maa ka order ho, toh ghabrao mat... meelTe pe search karo!",
+        "Bhaiya, ek kesar ka pack jaldi!",
+        "Yeh lo beta, ekdum fresh!",
+        "Wah! Itni jaldi le aaye?!",
+        "Mission accomplished, Mummy!",
+        "Maa ka order, 10 minute mein. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0019",
+      "title": "Teleport to Any City — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Shaadi hai Gaya mein. Wahan kuch milega kahan?",
+        "Toh location teleport karo na! Bas 2 seconds.",
+        "Pahunchne se pehle hi shopping ready!",
+        "Any city, one app. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0020",
+      "title": "Host Your Own Event — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Mera ek chai-and-chess evening karne ka mann hai, par kaun aayega?",
+        "Idea aapka hai... mohalla meelTe jodega!",
+        "Arre wah! Poora cafe full ho gaya!",
+        "Next Saturday phir se rakhein, bro?",
+        "Your idea. Your event. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0021",
+      "title": "Weekend Plan Hai? — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Kya karein aaj?",
+        "Sofa pe bore hona band karo... meelTe pe events dekho!",
+        "Guys, mil gaya plan! Bhaago ready ho jao!",
+        "Let's gooo!",
+        "Weekend sorted. Find events on meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0022",
+      "title": "The Notification That Changed My Weekend — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Sunday subah 6:30 baje cycle? Chalo, dekhte hain.",
+        "Best notification I ever got.",
+        "Never miss what's happening nearby. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0023",
+      "title": "New City, No Friends — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Naye sheher mein anjaan rehna zaroori nahi... jab aapke jaise log bagal mein hain.",
+        "Mujhe laga sirf main hi itni nerd hoon!",
+        "Mujhe bhi! I'm so glad we met!",
+        "Real people. Real friendships. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0024",
+      "title": "Scrolling Pays Now? — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Kitna time waste kar raha hoon...",
+        "Here, every action earns coins.",
+        "1 coin is worth ₹1 in an Amazon voucher.",
+        "Wait... matlab scroll karne ke paise mil rahe hain?!",
+        "Explore. Earn. Redeem. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0025",
+      "title": "Invite = +30 — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Yaar, ye app try kar.",
+        "One friend, 30 coins. Ten friends, 300.",
+        "Arre waah! Dono ka fayda!",
+        "Bring a friend. Earn coins. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0026",
+      "title": "Host and Earn — Video Script",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Apne passion ko mohalle ke saath share kijiye.",
+        "Totally worth it!",
+        "Tara, next workshop kab hai?!",
+        "Host an event. Get rewarded. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0027",
+      "title": "Community Video Script Deliverable — VID-2026-0027",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "30 seconds. 3 shops. Challenge shuru... Go!",
+        "Pehle chahiye fresh paav aur chai cake. Tap Filters, distance set ki 500 meter, tap Bakery... Aur ye raha pehla: Iyengar Bakery, bas 300 meter door!",
+        "Timer bhag raha hai! Second: kal function hai, pant alter karani hai. Select Tailor... Done! Royal Master Tailors, 550 meter pe. Shop two locked!",
+        "Last ek bacha hai: emergency band-aid aur medicine! Tap Chemist... Boom! Sanjeevani Medicos, 200 meter pe! And STOP!",
+        "3 shops in 24 seconds! Tumhara neighborhood kitna fast hai? Try it yourself on meelTe, record karo, aur apna time comments mein share karo!",
+        "Any shop, zero seconds wasted. Download meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0028",
+      "title": "Community Video Script Deliverable — VID-2026-0028",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Uff... phir se.",
+        "Jab koi boundary cross kare, toh explain karne ki zaroorat nahi.",
+        "One tap, and you're all set. Blocked users can't contact you or see your profile. Ever.",
+        "Peaceful.",
+        "Real connections, on your terms. meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0029",
+      "title": "Community Video Script Deliverable — VID-2026-0029",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Five apps to know what's happening around you? Kyun itna load lena?",
+        "One tap... and everything collapses into meelTe.",
+        "Sign-in? Bas ek tap—Google, Apple, phone ya email. And you're in.",
+        "Ab dekho: Local deals ke liye Ads. Weekend plans ke liye Events. Dost banane ke liye Interests. Aur direct baaton ke liye Chat!",
+        "Sab kuch sorted, ek hi jagah.",
+        "One app for your whole neighbourhood. Download meelTe."
+      ]
+    }
+  ]
+}
