@@ -24,7 +24,7 @@ The first stage of the pipeline. It reads a short user idea and produces a resea
 ## Procedure
 
 1. **Capture the raw input verbatim.** This is the `intent_anchor`. Never paraphrase it away.
-2. **Read the reference files.** They carry the house format and the product facts you are allowed to use. Do not invent app screens, features, reward values, or offer numbers that are not in the references or the user's input.
+2. **Read the reference files.** They carry the house format, product facts, and `refernces/shop-personas.json` category context you are allowed to use. Do not invent app screens, features, reward values, or offer numbers that are not in the references or the user's input.
 3. **Extract observed facts** — only what the user actually said or what the references state.
 4. **Identify the goal.** Prefer one of the six objectives in `req.txt`. If the request is an app-feature video, state the product goal in plain words as well.
 5. **Identify the audience** as a specific, relatable group. If absent, mark it as an assumption.

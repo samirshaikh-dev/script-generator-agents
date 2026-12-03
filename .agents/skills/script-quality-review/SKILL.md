@@ -94,8 +94,8 @@ At this stage, return `research_summary`, `improved_prompt`, and the final `vide
 Before issuing `pass`, run the **4-Gate Dialogue Validation** against the brief and `scene_context`:
 1. **Objective Gate:** Every beat's dialogue advances the story toward the brief's objective; delete/flag any line that merely narrates what the screen already shows.
 2. **Audience Gate:** Dialogue uses `scene_context.shop_category_jargon` and `relationship_dynamic`, not generic retail filler.
-3. **Tone Gate:** Owner-as-hero, warm, spoken Hinglish; zero brochure pitches or stock filler (*"Arey waah!"*, *"Yeh kya nayi cheez hai?"*, *"Bilkul madam!"*, *"Pack kar do!"*).
-4. **Narrative Flow & Pacing Gate:** Causal chain is unbroken, `check_script.py` passes `40.0s`, `<= 90` words, `<= 2.25 w/s` per beat, and zero verbatim or `>= 70%` near-duplicate lines vs. `refernces/used-lines.json`.
+3. **Tone Gate:** Owner-as-hero, warm, spoken Hinglish (no stiff "translated English" syntax like *"dekh sakte hain"*); zero brochure pitches or stock filler (*"Arey waah!"*, *"Yeh kya nayi cheez hai?"*, *"Bilkul madam!"*, *"Pack kar do!"*).
+4. **Narrative Flow & Pacing Gate:** Causal chain is unbroken, `python tools/check_script.py <script.md> --strict` passes (`40.0s`, `<= 90` words, `<= 2.25 w/s` per beat, contiguous timeline, `meelTe` 3–4x with first `< 10s`, exact closing VO, mandatory hashtags, and zero verbatim or `>= 70%` near-duplicate lines vs. `refernces/used-lines.json`).
 
 For meelTe app promotion videos, run this **REVIEW CHECK** and fail the script (`revise` — never mark as `pass`) if ANY answer is NO:
 - [ ] Does every use of meelTe by a character have an earlier setup?

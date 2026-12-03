@@ -22,6 +22,7 @@ Writes the complete, ready-to-record short-form script from an approved brief, h
 - `engagement_plan` — `community-engagement-cta`.
 - `visual_direction` — `visual-direction` (merge before final delivery).
 - `references/script-format.md` — the house scene-table format from `refernces/`.
+- `refernces/gold-40s-examples.md`, `refernces/shop-personas.json`, and `refernces/used-lines.json` — 40s cadence exemplars (match rhythm, never copy lines), category jargon, and used lines to avoid.
 - `req.txt` — Scriptwriting Guidelines, Video Script Structure, Output Requirements, section 6.
 
 ## Script structure

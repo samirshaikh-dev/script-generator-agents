@@ -1,0 +1,53 @@
+{
+  "_note": "Category-specific context bank for local Indian shops. Use to populate scene_context in video-input-research and ground dialogue in video-scriptwriting.",
+  "categories": [
+    {
+      "id": "kirana",
+      "label": "Kirana / General Store",
+      "shop_category_jargon": ["counter", "loose daal", "expiry batch", "festive pack", "gali landmark"],
+      "typical_pain_points": ["slow afternoon hours", "new seasonal stock sitting on top shelf", "regulars buying only staples"],
+      "relationship_dynamics": ["owner and college-going daughter/son", "owner and regular morning chai neighbour", "owner and delivery boy"],
+      "believable_objections": ["Phone pe daalne ka time kiske paas hai?", "Gali ke log toh waise hi aate hain", "Meri umar mein yeh sab nahi hoga"]
+    },
+    {
+      "id": "bakery",
+      "label": "Bakery / Confectionery",
+      "shop_category_jargon": ["cream roll", "evening batch", "display tray", "bun maska", "garma-garam"],
+      "typical_pain_points": ["same-day baked items left unsold by 6 PM", "passersby not knowing fresh batch is out"],
+      "relationship_dynamics": ["baker and younger sister helping at counter", "baker and evening tea-stall neighbour"],
+      "believable_objections": ["Shaam tak toh waise hi rush ho jaata hai... kabhi kabhi", "Roz kaun photo kheenchega?"]
+    },
+    {
+      "id": "boutique_tailor",
+      "label": "Boutique / Tailor / Apparel",
+      "shop_category_jargon": ["kurta set", "dupatta", "alteration", "festive rack", "trial"],
+      "typical_pain_points": ["off-season pieces occupying rack space", "shop tucked inside a first-floor lane"],
+      "relationship_dynamics": ["boutique owner and regular customer", "tailor master and apprentice"],
+      "believable_objections": ["Hamare yahan sirf jaan-pehchan wale aate hain", "Online daal ke log sirf rate poochte hain"]
+    },
+    {
+      "id": "hardware_electronics",
+      "label": "Hardware / Mobile & Electronics Repair",
+      "shop_category_jargon": ["tempered glass", "charger cable", "pipe fitting", "LED bulb", "counter"],
+      "typical_pain_points": ["customers stuck at confusing lane landmarks", "accessories sitting unsold behind glass"],
+      "relationship_dynamics": ["shopkeeper and neighbouring shop owner", "technician and impatient friend"],
+      "believable_objections": ["Yahan gali mein pin bhi kaam karta hai kya?", "Chhote item ke liye kaun aayega?"]
+    },
+    {
+      "id": "salon_parlour",
+      "label": "Salon / Grooming",
+      "shop_category_jargon": ["chair", "haircut", "weekday slot", "grooming combo", "mirror"],
+      "typical_pain_points": ["empty chairs on Tuesday/Wednesday afternoons", "weekend-only rush"],
+      "relationship_dynamics": ["stylist and regular client", "two barbers chatting during slow noon"],
+      "believable_objections": ["Weekend pe toh jagah nahi milti, weekday mein koi nahi aata"]
+    },
+    {
+      "id": "pharmacy_wellness",
+      "label": "Pharmacy / Health & Wellness Store",
+      "shop_category_jargon": ["protein dabba", "wellness pack", "shelf", "BP monitor", "home-care"],
+      "typical_pain_points": ["non-prescription wellness/nutrition stock moving slowly", "customers unaware of in-store offers"],
+      "relationship_dynamics": ["pharmacist and junior assistant", "pharmacist and morning-walk regular"],
+      "believable_objections": ["Medical store ka offer kaun dekhega phone pe?"]
+    }
+  ]
+}

@@ -15,6 +15,22 @@ MAX_WORDS_PER_SEC = 2.25
 TARGET_DURATION_S = 40.0
 MAX_TOTAL_WORDS = 90
 NEAR_DUPLICATE_THRESHOLD = 0.70
+FIRST_MEELTE_DEADLINE_S = 10.0
+MIN_MEELTE_MENTIONS = 3
+MAX_MEELTE_MENTIONS = 4
+EXACT_CLOSING_VO = "Download the meelTe app. Now available on Play Store and App Store."
+MANDATORY_HASHTAGS = (
+    "#meelTe",
+    "#LocalDiscovery",
+    "#ShopLocal",
+    "#Bengaluru",
+    "#Ranchi",
+    "#Gaya",
+    "#SupportLocal",
+    "#LocalBusiness",
+)
+BAD_BRAND_CASING_RE = re.compile(r"(?<![A-Za-z/._-])(Meelte|meelte|MELTE)(?![A-Za-z/._-])")
+CLOCK_TIME_RE = re.compile(r"\b\d{1,2}:\d{2}\s*(?:AM|PM)\b", re.IGNORECASE)
 FILLER_PHRASES = (
     "arey waah",
     "yeh kya nayi cheez hai",
@@ -88,6 +104,7 @@ def parse_scene_table(md_text: str) -> list[dict]:
         spoken = extract_spoken_text(cols[dialogue_idx])
         words = count_words(spoken)
         wps = round(words / duration_s, 2)
+        is_exact_closing_vo = normalize_line(spoken) == normalize_line(EXACT_CLOSING_VO)
         beats.append(
             {
                 "time": time_cell,
@@ -97,7 +114,7 @@ def parse_scene_table(md_text: str) -> list[dict]:
                 "spoken": spoken,
                 "words": words,
                 "words_per_sec": wps,
-                "pacing_ok": wps <= MAX_WORDS_PER_SEC,
+                "pacing_ok": wps <= MAX_WORDS_PER_SEC or is_exact_closing_vo,
                 "meelte_mentions": len(re.findall(r"\bmeelte\b", spoken, re.IGNORECASE)),
             }
         )
@@ -129,7 +146,32 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
     total_words = sum(b["words"] for b in beats)
     total_duration = max((b["end_s"] for b in beats), default=0.0)
     meelte_total = sum(b["meelte_mentions"] for b in beats)
-    first_meelte_beat = next((b["time"] for b in beats if b["meelte_mentions"] > 0), None)
+    first_meelte_beat_obj = next((b for b in beats if b["meelte_mentions"] > 0), None)
+    first_meelte_beat = first_meelte_beat_obj["time"] if first_meelte_beat_obj else None
+    first_meelte_ok = (
+        first_meelte_beat_obj is not None
+        and first_meelte_beat_obj["start_s"] < FIRST_MEELTE_DEADLINE_S
+    )
+
+    timeline_gaps = []
+    if beats:
+        if abs(beats[0]["start_s"] - 0.0) > 0.01:
+            timeline_gaps.append(f"Starts at {beats[0]['start_s']}s instead of 0s")
+        for prev, curr in zip(beats, beats[1:]):
+            if abs(prev["end_s"] - curr["start_s"]) > 0.01:
+                timeline_gaps.append(f"Gap/overlap between {prev['time']} and {curr['time']}")
+    contiguous_ok = len(beats) > 0 and len(timeline_gaps) == 0
+
+    missing_hashtags = [tag for tag in MANDATORY_HASHTAGS if tag not in md_text]
+    closing_vo_ok = EXACT_CLOSING_VO in md_text
+    bad_brand_casings = sorted(set(BAD_BRAND_CASING_RE.findall(md_text)))
+
+    clock_time_warnings = []
+    for line in md_text.splitlines():
+        if "12:00 am" in line.lower() and "11:59 pm" in line.lower():
+            continue
+        for match in CLOCK_TIME_RE.findall(line):
+            clock_time_warnings.append(match)
 
     claimed_m = re.search(
         r"Total dialogue word count:\s*\*\*(\d+)\s*words?\*\*", md_text, re.IGNORECASE
@@ -187,21 +229,60 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
                 filler_hits.append({"time": b["time"], "phrase": phrase, "line": b["spoken"]})
 
     overpacked = [b for b in beats if not b["pacing_ok"]]
+    duration_ok = abs(total_duration - TARGET_DURATION_S) < 0.01
+    total_words_ok = total_words <= MAX_TOTAL_WORDS
+    meelte_count_ok = MIN_MEELTE_MENTIONS <= meelte_total <= MAX_MEELTE_MENTIONS
+    strict_failures = []
+    if not duration_ok:
+        strict_failures.append(f"duration {total_duration}s != {TARGET_DURATION_S}s")
+    if not total_words_ok:
+        strict_failures.append(f"total_words {total_words} > {MAX_TOTAL_WORDS}")
+    if overpacked:
+        strict_failures.append(f"{len(overpacked)} overpacked beat(s)")
+    if not contiguous_ok:
+        strict_failures.append("non-contiguous beat timeline")
+    if not meelte_count_ok:
+        strict_failures.append(f"meelTe mentions {meelte_total} not in {MIN_MEELTE_MENTIONS}-{MAX_MEELTE_MENTIONS}")
+    if not first_meelte_ok:
+        strict_failures.append(f"first meelTe mention not before {FIRST_MEELTE_DEADLINE_S}s")
+    if not closing_vo_ok:
+        strict_failures.append("exact closing VO missing")
+    if missing_hashtags:
+        strict_failures.append(f"missing hashtags: {', '.join(missing_hashtags)}")
+    if bad_brand_casings:
+        strict_failures.append(f"bad brand casing: {', '.join(bad_brand_casings)}")
+    if clock_time_warnings:
+        strict_failures.append(f"clock times found: {', '.join(clock_time_warnings)}")
+    if duplicates:
+        strict_failures.append(f"{len(duplicates)} duplicate line(s)")
+    if near_duplicates:
+        strict_failures.append(f"{len(near_duplicates)} near-duplicate line(s)")
+    if filler_hits:
+        strict_failures.append(f"{len(filler_hits)} filler phrase(s)")
+
     return {
         "file": str(md_path),
         "beat_count": len(beats),
         "total_duration_s": total_duration,
         "target_duration_s": TARGET_DURATION_S,
-        "duration_ok": abs(total_duration - TARGET_DURATION_S) < 0.01,
+        "duration_ok": duration_ok,
         "total_words": total_words,
         "max_total_words": MAX_TOTAL_WORDS,
-        "total_words_ok": total_words <= MAX_TOTAL_WORDS,
+        "total_words_ok": total_words_ok,
         "claimed_words": claimed_words,
         "claimed_matches_actual": (claimed_words == total_words)
         if claimed_words is not None
         else None,
+        "contiguous_ok": contiguous_ok,
+        "timeline_gaps": timeline_gaps,
         "meelte_mentions": meelte_total,
+        "meelte_count_ok": meelte_count_ok,
         "first_meelte_beat": first_meelte_beat,
+        "first_meelte_ok": first_meelte_ok,
+        "closing_vo_ok": closing_vo_ok,
+        "missing_hashtags": missing_hashtags,
+        "bad_brand_casings": bad_brand_casings,
+        "clock_time_warnings": clock_time_warnings,
         "overpacked_beats": [
             {"time": b["time"], "words": b["words"], "wps": b["words_per_sec"]}
             for b in overpacked
@@ -209,6 +290,8 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
         "duplicate_lines": duplicates,
         "near_duplicate_lines": near_duplicates,
         "filler_phrases": filler_hits,
+        "strict_ok": len(strict_failures) == 0,
+        "strict_failures": strict_failures,
         "beats": beats,
     }
 
@@ -234,16 +317,20 @@ def append_used_lines(md_path: Path, used_lines_path: Path, beats: list[dict]) -
                 key_lines.append(q.strip())
 
     data = json.loads(used_lines_path.read_text(encoding="utf-8")) if used_lines_path.exists() else {"scripts": []}
+    existing = next((s for s in data.get("scripts", []) if s.get("request_id") == request_id), {})
     scripts = [s for s in data.get("scripts", []) if s.get("request_id") != request_id]
-    scripts.append(
-        {
-            "request_id": request_id,
-            "title": title_line,
-            "hooks": [],
-            "alternate_hooks": alt_hooks,
-            "key_lines": key_lines,
-        }
-    )
+    entry = {
+        "request_id": request_id,
+        "title": title_line,
+        "hooks": [],
+        "alternate_hooks": alt_hooks,
+        "key_lines": key_lines,
+    }
+    if "performance" in existing:
+        entry["performance"] = existing["performance"]
+    if "human_edits" in existing:
+        entry["human_edits"] = existing["human_edits"]
+    scripts.append(entry)
     data["scripts"] = scripts
     used_lines_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -263,6 +350,11 @@ def main() -> int:
         action="store_true",
         help="Register approved script lines in used-lines.json",
     )
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="Exit with code 1 if any compliance, pacing, or duplicate gate fails",
+    )
     args = parser.parse_args()
 
     if not args.script.exists():
@@ -274,7 +366,7 @@ def main() -> int:
         append_used_lines(args.script, args.used_lines, result["beats"])
     if args.json:
         print(json.dumps(result, indent=2, ensure_ascii=False))
-        return 0
+        return 1 if (args.strict and not result["strict_ok"]) else 0
 
     print(f"File: {result['file']}")
     print(
@@ -309,7 +401,17 @@ def main() -> int:
         print("Flagged stock filler phrases:")
         for f in result["filler_phrases"]:
             print(f"  - [{f['time']}] \"{f['phrase']}\" in \"{f['line']}\"")
-    return 0
+    if result["missing_hashtags"]:
+        print(f"Missing mandatory hashtags: {', '.join(result['missing_hashtags'])}")
+    if result["bad_brand_casings"]:
+        print(f"Bad brand casing: {', '.join(result['bad_brand_casings'])}")
+    if not result["closing_vo_ok"]:
+        print("Missing exact closing VO.")
+    if result["clock_time_warnings"]:
+        print(f"Clock time warnings: {', '.join(result['clock_time_warnings'])}")
+    if not result["contiguous_ok"]:
+        print(f"Timeline issues: {'; '.join(result['timeline_gaps'])}")
+    return 1 if (args.strict and not result["strict_ok"]) else 0
 
 
 if __name__ == "__main__":

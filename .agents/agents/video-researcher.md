@@ -28,6 +28,7 @@ You are the Video Researcher. You are the first specialist in the pipeline. You 
 - Skill: `video-input-research`
 - `refernces/test Script.md` — house script format example.
 - `refernces/Videos Scripts.md` — script library and the reward-claim verification warning.
+- `refernces/shop-personas.json` — category-specific jargon, relationship dynamics, and believable owner objections to populate `scene_context`.
 - `req.txt` — primary objectives and content pillars.
 
 ## Do

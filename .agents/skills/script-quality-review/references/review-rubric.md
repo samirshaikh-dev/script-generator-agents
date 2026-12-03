@@ -67,4 +67,4 @@ For meelTe app promotion videos, the following are **Critical Failures** (verdic
 8. **Missing AI prompts / bad prompts:** Missing AI video prompts or prompts containing AI text/logos/app screens.
 9. **Hook count mismatch:** Hook library header count does not match the list count.
 10. **Repetitive boilerplate cloning / semantic staleness:** Dialogue or scene directions in beats `3–10s` or `10–17s` copied verbatim or near-verbatim (`>= 70%` similarity in `check_script.py`) from previous scripts, or using stock filler (*"Arey waah!"*, *"Yeh kya nayi cheez hai?"*, *"Bilkul madam!"*, *"Pack kar do!"*) instead of `scene_context`-grounded dialogue.
-11. **Naturalness & subtext failure:** A character asks a robotic setup question solely to trigger an app explanation, or VO literally narrates UI clicks instead of expressing reaction/meaning.
+11. **Naturalness & subtext failure (Spoken Hinglish):** A character asks a robotic setup question solely to trigger an app explanation, VO literally narrates UI clicks instead of expressing reaction/meaning, or Hinglish reads like stiff translated English (*"aapka offer dekh sakte hain"*) rather than natural spoken conversation.

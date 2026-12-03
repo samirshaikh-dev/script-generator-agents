@@ -1,5 +1,5 @@
 {
-  "_note": "Seeded from existing outputs/VID-*/final/*_final.md scripts. Pass to writer/reviewer to enforce Cross-Script Variety (Rule 5).",
+  "_note": "Seeded from existing outputs/VID-*/final/*_final.md scripts. Pass to writer/reviewer to enforce Cross-Script Variety (Rule 5). Optional per-script fields: performance ({hook_3s_hold_pct, completion_pct}) and human_edits ([{beat, original, edited, reason}]) are preserved by check_script.py --append-used.",
   "scripts": [
     {
       "request_id": "VID-2026-0001",
