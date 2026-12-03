@@ -5,6 +5,7 @@ Usage:
 """
 
 import argparse
+from difflib import SequenceMatcher
 import json
 import re
 import sys
@@ -13,6 +14,14 @@ from pathlib import Path
 MAX_WORDS_PER_SEC = 2.25
 TARGET_DURATION_S = 40.0
 MAX_TOTAL_WORDS = 90
+NEAR_DUPLICATE_THRESHOLD = 0.70
+FILLER_PHRASES = (
+    "arey waah",
+    "yeh kya nayi cheez hai",
+    "kya nayi cheez hai",
+    "bilkul madam",
+    "pack kar do",
+)
 TIME_RANGE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*[-–—]\s*(\d+(?:\.\d+)?)\s*s", re.IGNORECASE)
 QUOTED_RE = re.compile(r'"([^"]+)"')
 SPEAKER_PREFIX_RE = re.compile(r"\*\*[^*]+:\*\*\s*")
@@ -128,6 +137,7 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
     claimed_words = int(claimed_m.group(1)) if claimed_m else None
 
     duplicates = []
+    near_duplicates = []
     if used_lines_path and used_lines_path.exists():
         data = json.loads(used_lines_path.read_text(encoding="utf-8"))
         used_map: dict[str, list[str]] = {}
@@ -147,8 +157,34 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
         for candidate in extract_hooks_and_lines(md_text, beats):
             for sub in re.split(r"(?<=[!?।.])\s+", candidate):
                 norm = normalize_line(sub)
-                if norm and norm in used_map:
+                if not norm:
+                    continue
+                if norm in used_map:
                     duplicates.append({"line": sub.strip(), "seen_in": used_map[norm]})
+                elif len(norm.split()) >= 3:
+                    best_ratio = 0.0
+                    best_match = None
+                    for used_norm, vids in used_map.items():
+                        ratio = SequenceMatcher(None, norm, used_norm).ratio()
+                        if ratio >= NEAR_DUPLICATE_THRESHOLD and ratio > best_ratio:
+                            best_ratio = ratio
+                            best_match = (used_norm, vids)
+                    if best_match:
+                        near_duplicates.append(
+                            {
+                                "line": sub.strip(),
+                                "similar_to": best_match[0],
+                                "similarity": round(best_ratio, 2),
+                                "seen_in": best_match[1],
+                            }
+                        )
+
+    filler_hits = []
+    for b in beats:
+        norm_spoken = normalize_line(b["spoken"])
+        for phrase in FILLER_PHRASES:
+            if phrase in norm_spoken:
+                filler_hits.append({"time": b["time"], "phrase": phrase, "line": b["spoken"]})
 
     overpacked = [b for b in beats if not b["pacing_ok"]]
     return {
@@ -171,8 +207,45 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
             for b in overpacked
         ],
         "duplicate_lines": duplicates,
+        "near_duplicate_lines": near_duplicates,
+        "filler_phrases": filler_hits,
         "beats": beats,
     }
+
+
+def append_used_lines(md_path: Path, used_lines_path: Path, beats: list[dict]) -> None:
+    """Register approved script hooks and key lines into used-lines.json."""
+    md_text = md_path.read_text(encoding="utf-8")
+    req_m = re.search(r"VID-\d{4}-\d+", md_path.stem)
+    request_id = req_m.group(0) if req_m else md_path.stem
+    title_line = next((l.lstrip("# ").strip() for l in md_text.splitlines() if l.startswith("# ")), md_path.stem)
+
+    alt_hooks: list[str] = []
+    alt_m = re.search(
+        r"##\s*9\.\s*Other Hook Lines[^\n]*\n(.*?)(?:\n---|\Z)", md_text, re.S
+    )
+    if alt_m:
+        alt_hooks = [q.strip() for q in QUOTED_RE.findall(alt_m.group(1)) if q.strip()]
+
+    key_lines: list[str] = []
+    for b in beats[:-1]:
+        for q in QUOTED_RE.findall(f'"{b["spoken"]}"'):
+            if q.strip():
+                key_lines.append(q.strip())
+
+    data = json.loads(used_lines_path.read_text(encoding="utf-8")) if used_lines_path.exists() else {"scripts": []}
+    scripts = [s for s in data.get("scripts", []) if s.get("request_id") != request_id]
+    scripts.append(
+        {
+            "request_id": request_id,
+            "title": title_line,
+            "hooks": [],
+            "alternate_hooks": alt_hooks,
+            "key_lines": key_lines,
+        }
+    )
+    data["scripts"] = scripts
+    used_lines_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def main() -> int:
@@ -185,6 +258,11 @@ def main() -> int:
         help="Path to used-lines.json (optional)",
     )
     parser.add_argument("--json", action="store_true", help="Output JSON")
+    parser.add_argument(
+        "--append-used",
+        action="store_true",
+        help="Register approved script lines in used-lines.json",
+    )
     args = parser.parse_args()
 
     if not args.script.exists():
@@ -192,6 +270,8 @@ def main() -> int:
         return 2
 
     result = check_script(args.script, args.used_lines)
+    if args.append_used and args.used_lines:
+        append_used_lines(args.script, args.used_lines, result["beats"])
     if args.json:
         print(json.dumps(result, indent=2, ensure_ascii=False))
         return 0
@@ -218,6 +298,17 @@ def main() -> int:
         print("Duplicate lines vs used-lines:")
         for d in result["duplicate_lines"]:
             print(f"  - \"{d['line']}\" (seen in {', '.join(d['seen_in'])})")
+    if result["near_duplicate_lines"]:
+        print(f"Near-duplicate lines (>={int(NEAR_DUPLICATE_THRESHOLD * 100)}% similar):")
+        for d in result["near_duplicate_lines"]:
+            print(
+                f"  - \"{d['line']}\" ~ \"{d['similar_to']}\" "
+                f"({d['similarity']:.0%} in {', '.join(d['seen_in'])})"
+            )
+    if result["filler_phrases"]:
+        print("Flagged stock filler phrases:")
+        for f in result["filler_phrases"]:
+            print(f"  - [{f['time']}] \"{f['phrase']}\" in \"{f['line']}\"")
     return 0
 
 

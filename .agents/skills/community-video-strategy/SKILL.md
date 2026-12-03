@@ -24,7 +24,7 @@ Do not derive the brief directly from the raw user input. The research and expan
 
 ## Procedure
 
-1. **Start from the improved prompt.** Copy its goal, audience, tone, key message, duration, setting, and characters into the brief. Keep the verbatim `original_input` alongside it as the intent anchor.
+1. **Start from the improved prompt.** Copy its goal, audience, tone, key message, duration, setting, characters, and `scene_context` into the brief. Keep the verbatim `original_input` alongside it as the intent anchor.
 2. **Identify the domain and real audience.** Who experiences this topic in daily life? Prefer a specific, relatable group ("new parents in our neighbourhood") over "everyone". If no audience is supplied in the improved prompt, choose one and state it as an explicit default.
 3. **Name the content pillar.** Pick one primary pillar from the list below. A video can touch several, but one must lead.
 4. **Set the video objective.** Choose one of the six primary objectives. Write it as a behaviour change, not a reach target. When the improved prompt states a product goal, map it onto a community objective rather than replacing the community objective with the product goal.
@@ -70,6 +70,11 @@ Return a `video_brief` object:
   "video_objective": "one of the six objectives",
   "participation_ladder_step": "viewer -> participant | participant -> regular | regular -> active",
   "default_assumptions": ["…"],
+  "scene_context": {
+    "shop_category_jargon": ["…"],
+    "relationship_dynamic": "…",
+    "owner_objection": "…"
+  },
   "constraints": ["…"],
   "clarification_needed": null
 }

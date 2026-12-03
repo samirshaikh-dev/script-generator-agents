@@ -102,6 +102,8 @@ Return at least 30 `hooks` entries. Return exactly 5 `top_hooks`.
 
 When writing hooks for a **meelTe app promotion video**:
 - **Selection restriction:** Recommend only loud, problem-led hooks that meet the meelTe promo requirement (8 words or fewer in everyday Hinglish; no greeting, logo intro, or slow setup).
+- **Right-sized library:** Generate **15–20 high-contrast, shop-specific problem hooks** rather than padding to 30–100 with near-duplicates. Check `refernces/used-lines.json` and ensure zero verbatim or near-duplicate (`>= 70%` similarity) hooks.
+- **Distinct alternate angles:** The 3 alternate hooks ("Other hook lines to test") must each attack a **different angle** (e.g., wasted/unsold stock, missed walk-in customer, timing/effort pain) rather than rewording the same line.
 - **Approved directions:** e.g., *"Arre! Saamaan pada-pada kharab ho raha hai!"*, *"Dukaan bhari hai, customer gayab!"*, *"Offer diya, par kisi ko pata hi nahi!"*.
 - **Visual pairing:** Pair with a strong visual reaction and short on-screen text. Show unsold but good stock, never spoiled goods.
 - **Top 5 & Recommendation:** Top recommendations must reflect these loud, relatable shopkeeper problems. Stated hook count must match the list.

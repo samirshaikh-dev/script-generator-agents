@@ -60,6 +60,13 @@ Refuse to finish unless `quality_review.verdict` is `pass` or `pass_with_notes`.
 
    Run from the repository root.
 9. Verify on disk: both the final `.md` and the `.pdf` exist and are non-zero. Report each path only after checking its own file. If PDF generation fails (missing Python `markdown` package or no Chrome/Edge), keep the `.md`, add the failure to `known_limitations`, and state plainly that no PDF was produced.
+10. Register the approved script's hooks and key lines in `refernces/used-lines.json` so future runs avoid repeating them:
+
+    ```bash
+    python tools/check_script.py \
+      outputs/<request_id>/final/VID-YYYY-NNNN_script_vN_final.md \
+      --append-used
+    ```
 
 ## Never
 

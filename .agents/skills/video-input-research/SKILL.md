@@ -51,6 +51,11 @@ Return a `research_summary` object:
     { "field": "duration", "status": "assumed", "value": "40s", "reason": "house default for target reel length" },
     { "field": "discount", "status": "needs_user_input", "value": null, "reason": "price claim cannot be invented" }
   ],
+  "scene_context": {
+    "shop_category_jargon": ["3–5 authentic terms or items specific to this shop/setting"],
+    "relationship_dynamic": "how the speakers know each other (e.g., regular chai-break neighbour, impatient daughter vs. stubborn father)",
+    "owner_objection": "the owner's specific, believable hesitation (never generic 'what is this?')"
+  },
   "reference_sources": ["refernces/test Script.md", "refernces/Videos Scripts.md"],
   "claims_to_verify": ["…"],
   "intent_preserved": true

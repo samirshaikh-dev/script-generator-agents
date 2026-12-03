@@ -26,13 +26,13 @@ Turns the research summary into the production-ready prompt that drives every la
 1. **Start with the intent anchor.** Quote the user's original input at the top of the prompt. Every later section must be traceable to it or marked as an added specification.
 2. **Fill the fixed fields:** goal, audience, tone, key message, duration, platform, language, setting, characters. Use research values; do not re-decide them.
 3. **Write a one-line concept** a producer could understand without reading anything else.
-4. **Build a scene beat sheet** from the house structure:
+4. **Build a scene beat sheet** from the house structure (decouple structure from final dialogue — specify `beat_intent` and `key_facts_to_land` rather than pre-writing generic dialogue lines):
 
-   | Time | What we see | Dialogue | Phone screen |
+   | Time | What we see | Beat intent & key facts | Phone screen |
    |---|---|---|---|
-   | 0–3s | Hook visual | Spoken hook, verbatim from the winning hook once selected | None or app screen |
+   | 0–3s | Hook visual | Hook intent (filled verbatim once winning hook is selected) | None or app screen |
 
-   Beat lengths follow the reference pattern: 0–3s hook, then short beats of 4–9 seconds, resolving in a final CTA/end card. Total duration comes from research.
+   Beat lengths follow the reference pattern: 0–3s hook, then short beats of 4–9 seconds, resolving in a final CTA/end card. Total duration comes from research. Carry `scene_context` forward so `scriptwriter` writes shop-specific, in-character dialogue.
 5. **Set the dialogue language and speaker style.** Match the reference house voice (Hinglish for local-shop and neighbourhood scenarios). Name speakers, not generic "voiceover", unless the reference uses voiceover.
 6. **Specify phone screens** using only screens named in `refernces/` or the user's input. If a clip id from the reference library applies, name it; otherwise describe the screen in words. **Never invent a clip id.**
 7. **Add transitions, music, and on-screen text** per beat. Keep transitions simple and on-screen text short.
@@ -64,8 +64,13 @@ Return an `improved_prompt` object:
     "characters": ["…"]
   },
   "beat_sheet": [
-    { "time": "0-3s", "what_we_see": "…", "dialogue": "Speaker: …", "phone_screen": "None" }
+    { "time": "0-3s", "what_we_see": "…", "beat_intent": "…", "key_facts_to_land": ["…"], "phone_screen": "None" }
   ],
+  "scene_context": {
+    "shop_category_jargon": ["…"],
+    "relationship_dynamic": "…",
+    "owner_objection": "…"
+  },
   "transitions": ["…"],
   "music": "…",
   "on_screen_text": ["…"],
