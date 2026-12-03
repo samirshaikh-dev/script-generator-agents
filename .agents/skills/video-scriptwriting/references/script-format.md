@@ -24,7 +24,7 @@ Example row:
 - `0-3s` — hook. The visual and the spoken line land together.
 - `3-8s`, `8-12s`, … — short beats, roughly 4–9 seconds each, each advancing the action.
 - Final beat — the payoff, then the end card.
-- Total duration is typically 20–35 seconds in the reference library.
+- Total duration is typically 35–45 seconds (40s default for meelTe promos).
 
 ## Outside the table
 

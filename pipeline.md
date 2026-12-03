@@ -58,17 +58,17 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   - Show unsold but good stock, never spoiled goods.
 - **Brand Mentions:**
   - Say "meelTe" aloud **3 to 4 times**, including the closing voiceover.
-  - First mention must occur by **7 seconds**. Spread the rest across the middle and the end.
+  - First mention must occur by **10 seconds**. Spread the rest across the middle and the end.
   - Each mention must fit the conversation naturally.
   - On screen write "meelTe". Pronounce it "milday" (in voice tool input, type "Milday" if needed).
-- **Story Structure (Exactly 25 seconds, vertical, Hinglish):**
+- **Story Structure (Exactly 40 seconds, vertical, Hinglish):**
   - `0–3s`: Hook: the shopkeeper's problem.
-  - `3–7s`: Friend/customer/neighbor suggests meelTe; shopkeeper asks what it is.
-  - `7–11s`: One plain line explaining the app: explicitly call it the **meelTe app** and explain that nearby people see local offers (~8 words max for comfortable pacing).
-  - `11–16s`: Real app recording: set price, start date, end date (calendar dates only — no clock times or countdowns).
-  - `16–20s`: Include a time-jump bridge (e.g., *"Agle din"*, *"Thodi der baad"*) or visible discovery cue + 1-second real app deal-card insert before the customer arrives and says in natural Hinglish that they saw the **offer** (using the exact same offer noun created in `11–16s`) on meelTe. Keep beat pacing at or under **~2.25 words/second** (e.g., max 9 words in 4s, max 11 words in 5s).
-  - `20–25s`: End card and download voiceover.
-  - Keep spoken dialogue to **55 words or fewer** total, verified programmatically with `python tools/check_script.py` (never estimate or copy a count from a previous script).
+  - `3–10s`: Friend/customer/neighbor suggests meelTe; shopkeeper asks what it is.
+  - `10–17s`: One plain line explaining the app: explicitly call it the **meelTe app** and explain that nearby people see local offers (~15 words max for comfortable pacing).
+  - `17–26s`: Real app recording: set price, start date, end date (calendar dates only — no clock times or countdowns).
+  - `26–35s`: Include a time-jump bridge (e.g., *"Agle din"*, *"Thodi der baad"*) or visible discovery cue + 1-second real app deal-card insert before the customer arrives and says in natural Hinglish that they saw the **offer** (using the exact same offer noun created in `17–26s`) on meelTe. Keep beat pacing at or under **~2.25 words/second** (e.g., max 15 words in 7s, max 20 words in 9s).
+  - `35–40s`: End card and download voiceover.
+  - Keep spoken dialogue to **90 words or fewer** total, verified programmatically with `python tools/check_script.py` (never estimate or copy a count from a previous script).
 
 - **SCRIPT QUALITY RULES (mandatory for every meelTe script):**
   1. **STORY CONTINUITY:**
@@ -80,7 +80,7 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
      - If both a shopkeeper and a customer appear, show how the customer learns about the offer.
   2. **COUNTING AND PACING:**
      - Count dialogue words with `python tools/check_script.py`. Never copy a number from a previous script or estimate it.
-     - Total dialogue must fit the required duration and any single beat must stay at or under **~2.25 words/second** (e.g., 9 words in 4s, 11 words in 5s).
+     - Total dialogue must fit the required duration and any single beat must stay at or under **~2.25 words/second** (e.g., 15 words in 7s, 20 words in 9s).
      - Report the real count in the script.
   3. **CLAIM ACCURACY:**
      - Dialogue and on-screen text may only describe features in the brief (offers, calendar dates, categories, shop pin, discovery).
@@ -98,10 +98,10 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   6. **SELF-CHECK BEFORE OUTPUT:**
      - Write the causal chain in one line: `"Problem -> who suggests meelTe -> action in the app -> time bridge -> how the other person finds out -> resolution"`.
      - If any arrow has no matching beat, add it, then recount words and timing with `tools/check_script.py`.
-- **Ending (20–25s):**
+- **Ending (35–40s):**
   - Voiceover, exact: *"Download the meelTe app. Now available on Play Store and App Store."*
   - On screen: meelTe logo, "Download meelTe", official Play Store and App Store badges.
-  - Hold the end card cleanly, with no music under the voiceover. Use a crisp single SFX or transition sting right at `19.8s–20.0s` before cutting music to silence so the end card does not feel flat.
+  - Hold the end card cleanly, with no music under the voiceover. Use a crisp single SFX or transition sting right at `34.8s–35.0s` before cutting music to silence so the end card does not feel flat.
   - Download is the only spoken call to action.
 - **Product Facts (Source: meelte.com, checked 27 Nov 2026):**
   - Offers run by date: 12:00 AM on the start date to 11:59 PM on the end date. **No clock times, calendar dates only — no countdown clocks.**
@@ -115,7 +115,7 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   - `community-video-strategy`: The video is openly a meelTe app promotion told through a relatable shop story (replaces the "never sound like an ad" prohibition for these promos).
   - `hook-library`: Recommend only loud, problem-led hooks that meet Requirement 1 (8 words or fewer). Hook library stated count must match the list exactly.
   - `community-engagement-cta`: Closing CTA is the exact download line; any comment/engagement question goes in the caption only.
-  - `visual-direction`: Plans footage and also outputs an **AI video prompt for each generated shot** (with a shared base block: 9:16, photorealistic, setting, fixed character descriptions; no AI-generated text/logos/screens; label AI content where platform requires). Whenever a live-action shot needs a phone UI (such as the `16–20s` customer phone), explicitly specify a **post-production real screen-recording insert or composite** in both the scene table and the shot prompt so AI rules never clash with the phone screen column.
+  - `visual-direction`: Plans footage and also outputs an **AI video prompt for each generated shot** (with a shared base block: 9:16, photorealistic, setting, fixed character descriptions; no AI-generated text/logos/screens; label AI content where platform requires). Whenever a live-action shot needs a phone UI (such as the `26–35s` customer phone), explicitly specify a **post-production real screen-recording insert or composite** in both the scene table and the shot prompt so AI rules never clash with the phone screen column.
   - **Brief handling:** These requirements replace any old hook and CTA; record the change in the notes/assumptions.
 - **Required Output Structure for meelTe Promos:**
   1. Scene table: time, visual, speaker and dialogue, on-screen text, phone screen.
@@ -133,11 +133,11 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   - [ ] Does the result come after the causing action?
   - [ ] Does the customer's reason for acting match what was created (same offer noun)?
   - [ ] Did you count the dialogue words yourself (via `python tools/check_script.py`) and does it match the number stated in the script?
-  - [ ] Is every beat within **~2.25 words/second** (e.g., <= 9 words in 4s, <= 11 words in 5s)?
+  - [ ] Is every beat within **~2.25 words/second** (e.g., <= 15 words in 7s, <= 20 words in 9s)?
   - [ ] Does the title match the story?
   - [ ] Does every compliance line refer to something actually in the file (no "36 hooks" check without a 36-hook list; wording says "no clock times, calendar dates only")?
   - [ ] Are the hook, alternate hooks, and key lines new compared with `refernces/used-lines.json`?
-  - [ ] Do duration (25s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 7s), product-fact accuracy (dates only, no stock/payment/footfall claims), religion-neutrality, AI-content labelling, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
+  - [ ] Do duration (40s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 10s), product-fact accuracy (dates only, no stock/payment/footfall claims), religion-neutrality, AI-content labelling, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
 
 ---
 
@@ -187,7 +187,7 @@ Use `video-prompt-expansion`. Turn the research summary into an `improved_prompt
 - `added_specifications[]` — every addition with a reason
 - `claims_to_verify` — carried forward unchanged
 
-The beat sheet follows the house pattern from `refernces/test Script.md`: `0-3s` hook, short 4–9s beats, final CTA/end card. Total duration is typically 20–35 seconds.
+The beat sheet follows the house pattern from `refernces/test Script.md`: `0-3s` hook, short 4–9s beats, final CTA/end card. Total duration is typically 35–45 seconds (40s default for meelTe promos).
 
 **Stage output:** `research_summary`, `improved_prompt`, `improved_prompt_text`. Report the improved prompt to the user now. The final script does not exist yet — say so.
 

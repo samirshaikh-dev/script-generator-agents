@@ -80,7 +80,7 @@ Return an `engagement_plan` object:
 ## meelTe App Promotion Rule Override
 
 When designing CTAs for a **meelTe app promotion video**:
-- **Spoken CTA:** The closing spoken CTA (20–25s) is strictly and exactly:
+- **Spoken CTA:** The closing spoken CTA (35–40s) is strictly and exactly:
   > *"Download the meelTe app. Now available on Play Store and App Store."*
 - **Exclusivity:** Download is the ONLY spoken call to action. No spoken comment/tag/share request at the end.
 - **End Card Visual:** meelTe logo, "Download meelTe", official Play Store and App Store badges. Hold cleanly with no music under the voiceover.

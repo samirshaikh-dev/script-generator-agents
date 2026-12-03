@@ -97,11 +97,11 @@ For meelTe app promotion videos, run this **REVIEW CHECK** and fail the script (
 - [ ] Does the result come after the causing action?
 - [ ] Does the customer's reason for acting match what was created (same offer noun)?
 - [ ] Did you count the dialogue words yourself (or verify via `tools/check_script.py`) and does it match the number stated in the script?
-- [ ] Is every beat within **~2.25 words/second** (e.g., <= 9 words in 4s, <= 11 words in 5s)?
+- [ ] Is every beat within **~2.25 words/second** (e.g., <= 15 words in 7s, <= 20 words in 9s)?
 - [ ] Does the title match the story?
 - [ ] Does every compliance line refer to something actually in the file (no "36 hooks" check without a 36-hook list; wording says "no clock times, calendar dates only")?
 - [ ] Are the hook, alternate hooks, and key lines new compared with the `refernces/used-lines.json` list?
-- [ ] Do duration (25s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 7s), product-fact accuracy (dates only, no stock/payment/footfall claims), religion-neutrality, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
+- [ ] Do duration (40s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 10s), product-fact accuracy (dates only, no stock/payment/footfall claims), religion-neutrality, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
 
 On failure: name the problem, the beat, and a suggested fix line. Do not mark as `pass`.
 

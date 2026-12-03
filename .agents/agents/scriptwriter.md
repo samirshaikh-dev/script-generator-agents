@@ -53,7 +53,7 @@ You are the Scriptwriter. You turn the approved brief, hook, and engagement plan
 12. Read the whole script aloud in your head. Cut any line that sounds written rather than spoken, robotic/feature-heavy (e.g., a customer saying they "saw a pin" instead of naturally saying they saw the **offer** on meelTe), or that pushes the owner out of the story.
 13. For meelTe App Promotion videos, follow the 6 **SCRIPT QUALITY RULES** in `pipeline.md` and `video-scriptwriting`:
     - **Story continuity:** No character uses/acts on meelTe without an earlier setup; include a time bridge (e.g. *"Agle din"*, *"Thodi der baad"*) or visible discovery action before any result scene; address open-ended beats in the next beat.
-    - **Counting & pacing:** Run `python tools/check_script.py <draft.md>` to count exact dialogue words (<= 55 total) and verify every beat is <= ~2.25 words/second. Never estimate or copy a count.
+    - **Counting & pacing:** Run `python tools/check_script.py <draft.md>` to count exact dialogue words (<= 90 total) and verify every beat is <= ~2.25 words/second. Never estimate or copy a count.
     - **Claim accuracy:** Keep the offer noun identical across beats; no "stock" or unshown price/result claims.
     - **Metadata honesty:** Only include compliance lines for checks present in the file; title must match the story; revision number and filename must agree; say "no clock times, calendar dates only".
     - **Cross-script variety:** Check `refernces/used-lines.json` and do not reuse any hook, alternate hook, or key line verbatim; vary beat structure from the previous script.

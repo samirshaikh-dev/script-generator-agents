@@ -48,7 +48,7 @@ Return a `research_summary` object:
   "tone": "…",
   "key_message": "…",
   "missing_details": [
-    { "field": "duration", "status": "assumed", "value": "25s", "reason": "house default in reference scripts" },
+    { "field": "duration", "status": "assumed", "value": "40s", "reason": "house default for target reel length" },
     { "field": "discount", "status": "needs_user_input", "value": null, "reason": "price claim cannot be invented" }
   ],
   "reference_sources": ["refernces/test Script.md", "refernces/Videos Scripts.md"],

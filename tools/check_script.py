@@ -11,6 +11,8 @@ import sys
 from pathlib import Path
 
 MAX_WORDS_PER_SEC = 2.25
+TARGET_DURATION_S = 40.0
+MAX_TOTAL_WORDS = 90
 TIME_RANGE_RE = re.compile(r"(\d+(?:\.\d+)?)\s*[-–—]\s*(\d+(?:\.\d+)?)\s*s", re.IGNORECASE)
 QUOTED_RE = re.compile(r'"([^"]+)"')
 SPEAKER_PREFIX_RE = re.compile(r"\*\*[^*]+:\*\*\s*")
@@ -153,7 +155,11 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
         "file": str(md_path),
         "beat_count": len(beats),
         "total_duration_s": total_duration,
+        "target_duration_s": TARGET_DURATION_S,
+        "duration_ok": abs(total_duration - TARGET_DURATION_S) < 0.01,
         "total_words": total_words,
+        "max_total_words": MAX_TOTAL_WORDS,
+        "total_words_ok": total_words <= MAX_TOTAL_WORDS,
         "claimed_words": claimed_words,
         "claimed_matches_actual": (claimed_words == total_words)
         if claimed_words is not None
@@ -192,8 +198,8 @@ def main() -> int:
 
     print(f"File: {result['file']}")
     print(
-        f"Duration: {result['total_duration_s']}s | "
-        f"Actual words: {result['total_words']} | "
+        f"Duration: {result['total_duration_s']}s (target {result['target_duration_s']}s, ok={result['duration_ok']}) | "
+        f"Actual words: {result['total_words']} (max {result['max_total_words']}, ok={result['total_words_ok']}) | "
         f"Claimed: {result['claimed_words']} "
         f"(match={result['claimed_matches_actual']})"
     )
