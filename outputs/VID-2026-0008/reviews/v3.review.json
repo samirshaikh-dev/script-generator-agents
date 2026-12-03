@@ -1,0 +1,29 @@
+{
+  "request_id": "VID-2026-0008",
+  "verdict": "pass",
+  "revision_round": 3,
+  "max_revision_rounds": 2,
+  "intent_preserved": true,
+  "checks": {
+    "story_continuity_and_time_bridge": true,
+    "programmatic_word_count": {
+      "tool": "tools/check_script.py",
+      "actual_words": 76,
+      "claimed_words": 76,
+      "max_beat_wps": 2.0,
+      "limit_wps": 2.25
+    },
+    "duration_40s": true,
+    "meelte_mentions_3_to_4_first_before_10s": {
+      "count": 4,
+      "first_beat": "3–10s"
+    },
+    "exact_closing_vo": true,
+    "ai_video_prompts_and_no_ai_text_rule": true,
+    "claim_accuracy_no_invented_prices_or_countdowns": true,
+    "metadata_honesty_v3_filename_match": true,
+    "cross_script_variety_vs_used_lines": true
+  },
+  "issues": [],
+  "summary": "Regenerated v3 passes all 40s meelTe App Promotion Pipeline Override gates: 40.0s duration, 76 exact words across 6 beats all <= 2.00 w/s, 4 meelTe mentions (first at 3–10s), exact store-download VO, Clip K and Clip B cues with 'Agle do din...' time bridge, AI video prompts (shared base block + 4 shot prompts), voice/music silence notes, and zero duplicates against used-lines.json."
+}

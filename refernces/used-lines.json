@@ -134,19 +134,6 @@
       ]
     },
     {
-      "request_id": "VID-2026-0008",
-      "title": "Aakhri 5 Piece — Video Script",
-      "hooks": [],
-      "alternate_hooks": [],
-      "key_lines": [
-        "Purana stock... kya karun?",
-        "Seedha bada discount... aur bas 2 din ka time!",
-        "Arey, 50% OFF? Abhi chalti hoon!",
-        "Saara stock saaf! Shelf khali!",
-        "Clear old stock. Reach nearby buyers. meelTe."
-      ]
-    },
-    {
       "request_id": "VID-2026-0009",
       "title": "Ek Dukaandar Dusre Ko — Video Script",
       "hooks": [],
@@ -421,6 +408,23 @@
         "Ab dekho: Local deals ke liye Ads. Weekend plans ke liye Events. Dost banane ke liye Interests. Aur direct baaton ke liye Chat!",
         "Sab kuch sorted, ek hi jagah.",
         "One app for your whole neighbourhood. Download meelTe."
+      ]
+    },
+    {
+      "request_id": "VID-2026-0008",
+      "title": "Aakhri 5 Piece — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Naya maal rakhne ki jagah hi nahi bachi!",
+        "Aakhri paanch dabbe mahino se yahi atke hain!",
+        "Purane maal mein paisa phansa pada hai!"
+      ],
+      "key_lines": [
+        "Purana stock, kya karun?",
+        "Harish bhai, meelTe pe clearance offer daal do. Do din mein kaun dekhne aayega?",
+        "Gali ke bahar wale bhi meelTe app pe local offers check karte hain.",
+        "Bada discount daala, do din ki date set ki... bas itne mein clearance offer taiyaar!",
+        "Harish ji, meelTe feed pe yeh clearance offer abhi dekha—paanchon dabbe milenge? Aakhri paanch piece saaf! Shelf khali!"
       ]
     }
   ]
