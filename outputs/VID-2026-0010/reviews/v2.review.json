@@ -1,0 +1,9 @@
+{
+  "request_id": "VID-2026-0010",
+  "revision_round": 2,
+  "reviewer_agent": "research (Script QA Reviewer, independent pass f8ae22ea-6c23-42c8-ad82-149baf8d58de)",
+  "verdict": "pass",
+  "issues": [],
+  "intent_preserved": true,
+  "summary": "VID-2026-0010 script-v2.md passes all 4 dialogue gates and meelTe App Promotion checks: contiguous 40s pacing (74 words, all 6 beats <= 2.00 w/s), 4 meelTe mentions starting at 3-10s, natural Hinglish continuity with direct question/request responses, aligned POV, single closing download CTA, accurate product/AI prompt rules, and zero duplicates against used-lines.json."
+}
