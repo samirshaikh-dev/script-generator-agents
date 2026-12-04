@@ -80,10 +80,10 @@ You own the request end to end: the canonical brief, the sequence of specialist 
    - `scriptwriter` → `video_script` with the house scene table, CTA voiceover, caption, and 11-part assembly (pass `refernces/used-lines.json` and require `tools/check_script.py` verification). **Report the final script to the user now.**
    - `visual-director` → `visual_direction`.
    - **Consistency check yourself:** verbatim input, research, improved prompt, brief, hook, engagement, script, and visuals must agree before QA. If they drift, send targeted feedback to the agent that drifted.
-   - `script-qa` → `quality_review` (pass `refernces/used-lines.json`).
-   - `finalizer` → `FinalDeliverable` (final `.md` plus its `.pdf` print copy), only on `pass` or `pass_with_notes`.
-4. **On QA `revise`**, route to the agent that owns the fix, not to a generic rewrite. Intent drift → prompt expander; misread goal/audience/tone → video researcher; brief → strategist; hooks → hook writer; CTA → engagement designer; script → scriptwriter; visuals → visual director.
-5. **Enforce the revision budget.** Default 2 rounds. Deterministic copy fixes (trim, caption edit, overlay text) do not consume it. On exhaustion, stop and surface the script with the issue list.
+   - `script-qa` → `quality_review` (pass `refernces/used-lines.json`). **Must run as a separate review pass that did not write the script.** Never claim `"verified"` unless `tools/check_script.py --strict` actually ran after the latest edit and its output is shown.
+   - `finalizer` → `FinalDeliverable` (final `.md` plus its `.pdf` print copy), only on `pass` or `pass_with_notes` (any timing or dialogue continuity failure blocks both).
+4. **On QA `revise`**, route to the agent that owns the fix, not to a generic rewrite. Intent drift → prompt expander; misread goal/audience/tone → video researcher; brief → strategist; hooks → hook writer; CTA → engagement designer; script → scriptwriter; visuals → visual director. **Recheck all lines and word counts with `tools/check_script.py --strict` after every revision.**
+5. **Enforce the revision budget.** Cap automatic revisions at 2 rounds, then escalate to the user with the remaining open issues. Deterministic copy fixes (trim, caption edit, overlay text) do not consume it, but still require re-running `check_script.py --strict`.
 6. **Return** the final script package, its paths, and a short honest summary of limitations.
 
 ## Stage outputs

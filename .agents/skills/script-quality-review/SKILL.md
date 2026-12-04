@@ -29,8 +29,8 @@ Final gate. Reviews a complete script package against the brief and the communit
 4. **Tag each issue** critical, major, or minor.
 5. **Return a verdict:**
    - `pass` — no critical or major issues.
-   - `pass_with_notes` — only minor issues, listed.
-   - `revise` — any critical issue, or two or more major issues.
+   - `pass_with_notes` — only minor issues, listed. **Any timing or dialogue continuity failure is `critical` and blocks both `pass` and `pass_with_notes`.**
+   - `revise` — any critical issue (including any timing or dialogue continuity failure), or two or more major issues.
 6. **Route each issue to its owner**, never to a generic "rewrite":
 
    | Issue type | Route to |
@@ -44,7 +44,7 @@ Final gate. Reviews a complete script package against the brief and the communit
    | Shots, overlays, b-roll, music, pacing, filmability | `visual-direction` |
 
 7. **Write one targeted instruction per issue** — name the block and the single change required.
-8. **Cap revisions** at two rounds per script. On exhaustion, stop and report the remaining issues honestly.
+9. **Separate review & verification rule:** Run as an independent review pass (never self-reviewed by the writer). Recheck all lines and word counts with `tools/check_script.py --strict` after every revision, and never claim `"verified"` without running the check and showing its output.
 
 ## Output contract
 
@@ -92,22 +92,22 @@ At this stage, return `research_summary`, `improved_prompt`, and the final `vide
 ## meelTe App Promotion Quality Gate
 
 Before issuing `pass`, run the **4-Gate Dialogue Validation** against the brief and `scene_context`:
-1. **Objective Gate:** Every beat's dialogue advances the story toward the brief's objective; delete/flag any line that merely narrates what the screen already shows.
-2. **Audience Gate:** Dialogue uses `scene_context.shop_category_jargon` and `relationship_dynamic`, not generic retail filler.
-3. **Tone Gate:** Owner-as-hero, warm, spoken Hinglish (no stiff "translated English" syntax like *"dekh sakte hain"*); zero brochure pitches or stock filler (*"Arey waah!"*, *"Yeh kya nayi cheez hai?"*, *"Bilkul madam!"*, *"Pack kar do!"*).
-4. **Narrative Flow & Pacing Gate:** Causal chain is unbroken, `python tools/check_script.py <script.md> --strict` passes (`40.0s`, `<= 90` words, `<= 2.25 w/s` per beat, contiguous timeline, `meelTe` 3–4x with first `< 10s`, exact closing VO, mandatory hashtags, and zero verbatim or `>= 70%` near-duplicate lines vs. `refernces/used-lines.json`).
+1. **Objective & Continuity Gate:** Check every line against the previous line, next line, speaker's emotion, scene objective, and known information. Direct questions/requests must be answered before punchlines or beat transitions.
+2. **Audience & Natural Speech Gate:** Complete, everyday Hinglish that this character would actually say (no clipped endings, no redundant setting words, no stiff translated English, zero stock filler).
+3. **POV & Single-CTA Gate:** Voiceover speaker/pronouns must match who performs the on-screen action. Only the approved closing CTA may address the viewer (no mid-video viewer slogans).
+4. **Product Claims & Timing Gate:** Any unverified claim (including reward recipient/eligibility) must be flagged for a human — never invented. Run `python tools/check_script.py <script.md> --strict` on **every** beat including the closing VO (`40.0s`, `<= 90` words, `<= 2.25 w/s` per beat, prose pacing claims match actuals, exact closing VO, mandatory hashtags, zero verbatim/`>= 70%` duplicates). If an exact required VO exceeds `2.25 w/s`, flag the timing conflict and propose adjusted beat timings keeping total `40.0s`.
 
-For meelTe app promotion videos, run this **REVIEW CHECK** and fail the script (`revise` — never mark as `pass`) if ANY answer is NO:
-- [ ] Does every use of meelTe by a character have an earlier setup?
-- [ ] Is there a time bridge (e.g., *"Agle din"*, *"Thodi der baad"*, spoken bridge, or visible discovery action) before the result scene?
-- [ ] Does the result come after the causing action?
-- [ ] Does the customer's reason for acting match what was created (same offer noun)?
-- [ ] Did you count the dialogue words yourself (or verify via `tools/check_script.py`) and does it match the number stated in the script?
-- [ ] Is every beat within **~2.25 words/second** (e.g., <= 15 words in 7s, <= 20 words in 9s)?
-- [ ] Does the title match the story?
+For meelTe app promotion videos, run this **REVIEW CHECK** and fail the script (`revise` — never mark as `pass` or `pass_with_notes`) if ANY answer is NO:
+- [ ] Does every new object, concept, step, or use of meelTe have an earlier setup?
+- [ ] Does every line acknowledge the previous line, answer direct questions/requests, and match the speaker's POV?
+- [ ] Is there a time bridge (e.g., *"Agle din"*, *"Thodi der baad"*, spoken bridge, or visible discovery action) before the result scene, and does the result come after the causing action?
+- [ ] Does the customer's reason for acting match what was created (same offer noun) without redundant setting words?
+- [ ] Did `tools/check_script.py --strict` run after the final edit, and do all beats (including closing VO), total word counts, and prose pacing claims match its actual output?
+- [ ] Is every beat within **~2.25 words/second** (or is an exact-VO timing conflict flagged with proposed beat timings keeping total 40s)?
+- [ ] Does the title match the story, and is the closing VO the ONLY spoken CTA addressing the viewer?
 - [ ] Does every compliance line refer to something actually in the file (no "36 hooks" check without a 36-hook list; wording says "no clock times, calendar dates only")?
 - [ ] Are the hook, alternate hooks, and key lines new compared with `refernces/used-lines.json` (zero verbatim or `>= 70%` near-duplicate lines, and zero flagged filler phrases)?
-- [ ] Do duration (40s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 10s), product-fact accuracy (dates only, no stock/payment/footfall claims), religion-neutrality, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
+- [ ] Do duration (40s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 10s), product-fact accuracy (dates only, no stock/payment/footfall claims, unverified reward recipient flagged), religion-neutrality, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
 
 On failure: name the problem, the beat, and a suggested fix line. Do not mark as `pass`.
 

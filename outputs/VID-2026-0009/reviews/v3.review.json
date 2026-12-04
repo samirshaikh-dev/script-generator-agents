@@ -1,0 +1,27 @@
+{
+  "request_id": "VID-2026-0009",
+  "revision_round": 3,
+  "verdict": "pass_with_notes",
+  "checks": {
+    "duration_40s": true,
+    "word_count": 70,
+    "max_words": 90,
+    "beats_0_to_35s_under_2_wps": true,
+    "beat_35_to_40s_exact_vo_2_40_wps": true,
+    "meelte_mentions": 4,
+    "first_meelte_by_10s": true,
+    "hook_problem_led_le_8_words": true,
+    "exact_closing_vo": true,
+    "mandatory_hashtags_present": true,
+    "brand_casing_strict_meelTe": true,
+    "time_bridge_and_causal_chain": true,
+    "ai_prompts_no_text_logos_ui": true,
+    "religion_neutral": true,
+    "cross_script_variety_ok": true
+  },
+  "notes": [
+    "Applied user feedback on D2-D7 dialogue continuity, fresh-chai handoff, and 35-40s timing claim accuracy.",
+    "Zero duplicate or near-duplicate lines against refernces/used-lines.json.",
+    "Claim to verify: confirm in live meelTe app whether referrer, referee, or both receive +30 coins under Referral Friends & Advertisements Completed on Clip C."
+  ]
+}

@@ -114,7 +114,8 @@ def parse_scene_table(md_text: str) -> list[dict]:
                 "spoken": spoken,
                 "words": words,
                 "words_per_sec": wps,
-                "pacing_ok": wps <= MAX_WORDS_PER_SEC or is_exact_closing_vo,
+                "pacing_ok": wps <= MAX_WORDS_PER_SEC,
+                "is_exact_closing_vo": is_exact_closing_vo,
                 "meelte_mentions": len(re.findall(r"\bmeelte\b", spoken, re.IGNORECASE)),
             }
         )
@@ -178,6 +179,56 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
     )
     claimed_words = int(claimed_m.group(1)) if claimed_m else None
 
+    claimed_wps_matches = re.findall(
+        r"every\s+(?:dialogue\s+)?beat\s*(?:is\s*)?`?(?:at\s+or\s+under|<=|≤|under)\s*~?(\d+(?:\.\d+)?)\s*(?:words?/sec(?:ond)?|w/s)`?",
+        md_text,
+        re.IGNORECASE,
+    )
+    claimed_max_wps = float(claimed_wps_matches[0]) if claimed_wps_matches else None
+    actual_max_wps = max((b["words_per_sec"] for b in beats), default=0.0)
+    claimed_wps_ok = (
+        claimed_max_wps is None or actual_max_wps <= claimed_max_wps
+    )
+
+    timing_conflicts = []
+    for b in beats:
+        if not b["pacing_ok"] and b.get("is_exact_closing_vo"):
+            min_dur = round(b["words"] / MAX_WORDS_PER_SEC, 1)
+            proposed_start = round(TARGET_DURATION_S - max(min_dur, 6.0), 1)
+            timing_conflicts.append(
+                {
+                    "time": b["time"],
+                    "words": b["words"],
+                    "duration_s": b["duration_s"],
+                    "wps": b["words_per_sec"],
+                    "max_wps": MAX_WORDS_PER_SEC,
+                    "proposed_fix": (
+                        f"Exact required VO ({b['words']}w) runs at {b['words_per_sec']} w/s in {b['duration_s']}s. "
+                        f"Extend closing beat to {proposed_start:.0f}–{TARGET_DURATION_S:.0f}s "
+                        f"(trimming an earlier beat to keep total {TARGET_DURATION_S:.0f}s)."
+                    ),
+                }
+            )
+
+    secondary_cta_patterns = (
+        r"\bdownload\b",
+        r"\bshare\s+k(?:ar|aro|ijiye)\b",
+        r"\bfollow\b",
+        r"\bsubscribe\b",
+        r"\bcomment\s+mein\b",
+        r"\bcoins?\s+pao\b",
+        r"\bcoins?\s+kamao\b",
+    )
+    secondary_cta_warnings = []
+    for b in beats[:-1]:
+        norm_spoken = normalize_line(b["spoken"])
+        for pat in secondary_cta_patterns:
+            if re.search(pat, norm_spoken, re.IGNORECASE):
+                secondary_cta_warnings.append(
+                    {"time": b["time"], "line": b["spoken"], "pattern": pat}
+                )
+                break
+
     duplicates = []
     near_duplicates = []
     if used_lines_path and used_lines_path.exists():
@@ -237,8 +288,16 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
         strict_failures.append(f"duration {total_duration}s != {TARGET_DURATION_S}s")
     if not total_words_ok:
         strict_failures.append(f"total_words {total_words} > {MAX_TOTAL_WORDS}")
+    if claimed_words is not None and claimed_words != total_words:
+        strict_failures.append(f"claimed_words {claimed_words} != actual {total_words}")
+    if not claimed_wps_ok:
+        strict_failures.append(
+            f"claimed max {claimed_max_wps} w/s contradicted by actual {actual_max_wps} w/s"
+        )
     if overpacked:
         strict_failures.append(f"{len(overpacked)} overpacked beat(s)")
+    if secondary_cta_warnings:
+        strict_failures.append(f"{len(secondary_cta_warnings)} secondary spoken CTA(s) in non-closing beat")
     if not contiguous_ok:
         strict_failures.append("non-contiguous beat timeline")
     if not meelte_count_ok:
@@ -273,6 +332,11 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
         "claimed_matches_actual": (claimed_words == total_words)
         if claimed_words is not None
         else None,
+        "claimed_max_wps": claimed_max_wps,
+        "actual_max_wps": actual_max_wps,
+        "claimed_wps_ok": claimed_wps_ok,
+        "timing_conflicts": timing_conflicts,
+        "secondary_cta_warnings": secondary_cta_warnings,
         "contiguous_ok": contiguous_ok,
         "timeline_gaps": timeline_gaps,
         "meelte_mentions": meelte_total,
@@ -409,6 +473,19 @@ def main() -> int:
         print("Missing exact closing VO.")
     if result["clock_time_warnings"]:
         print(f"Clock time warnings: {', '.join(result['clock_time_warnings'])}")
+    if not result["claimed_wps_ok"]:
+        print(
+            f"Pacing claim mismatch: claimed <= {result['claimed_max_wps']} w/s, "
+            f"actual max {result['actual_max_wps']} w/s"
+        )
+    if result["timing_conflicts"]:
+        print("Timing conflicts:")
+        for tc in result["timing_conflicts"]:
+            print(f"  - [{tc['time']}] {tc['proposed_fix']}")
+    if result["secondary_cta_warnings"]:
+        print("Secondary spoken CTA warnings:")
+        for sc in result["secondary_cta_warnings"]:
+            print(f"  - [{sc['time']}] \"{sc['line']}\"")
     if not result["contiguous_ok"]:
         print(f"Timeline issues: {'; '.join(result['timeline_gaps'])}")
     return 1 if (args.strict and not result["strict_ok"]) else 0

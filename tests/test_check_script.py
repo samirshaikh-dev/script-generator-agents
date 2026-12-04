@@ -14,7 +14,7 @@ import check_script  # noqa: E402
 
 VALID_40S_SCRIPT = """# Bakery Tray — Video Script (meelTe App Promotion)
 
-Total dialogue word count: **66 words**
+Total dialogue word count: **76 words**
 
 | Time | What we see | Dialogue | Phone screen |
 | --- | --- | --- | --- |
@@ -59,12 +59,19 @@ class TestCheckScript(unittest.TestCase):
         self.assertEqual(res["missing_hashtags"], [])
         self.assertEqual(res["bad_brand_casings"], [])
         self.assertEqual(res["clock_time_warnings"], [])
-        self.assertEqual(res["overpacked_beats"], [])
+        self.assertEqual(len(res["overpacked_beats"]), 1)
+        self.assertEqual(res["overpacked_beats"][0]["time"], "35–40s")
+        self.assertEqual(len(res["timing_conflicts"]), 1)
         # Note: "pack kar do" is in VALID_40S_SCRIPT beat 26-35s, so let's verify filler detection works
         self.assertEqual(len(res["filler_phrases"]), 1)
 
     def test_strict_clean_without_filler(self) -> None:
-        clean = VALID_40S_SCRIPT.replace("Char pack kar do.", "Char de do bhaiya.")
+        clean = (
+            VALID_40S_SCRIPT
+            .replace("Char pack kar do.", "Char de do bhaiya.")
+            .replace("**26–35s**", "**26–34s**")
+            .replace("**35–40s**", "**34–40s**")
+        )
         md = self.write_md("VID-2026-9998_script_v1_final.md", clean)
         used = self.write_md("used.json", json.dumps({"scripts": []}))
         res = check_script.check_script(md, used)
@@ -121,6 +128,49 @@ class TestCheckScript(unittest.TestCase):
         self.assertEqual(entry["performance"]["hook_3s_hold_pct"], 42.5)
         self.assertEqual(len(entry["human_edits"]), 1)
         self.assertTrue(len(entry["key_lines"]) >= 4)
+
+    def test_nine_failures_on_v2_and_pipeline_rules(self) -> None:
+        """Regression suite covering all 9 audited failure classes and VID-2026-0009 v2."""
+        v2_path = ROOT / "outputs" / "VID-2026-0009" / "final" / "VID-2026-0009_script_v2_final.md"
+        self.assertTrue(v2_path.exists(), f"Missing v2 fixture: {v2_path}")
+        v2_res = check_script.check_script(v2_path, ROOT / "refernces" / "used-lines.json")
+
+        # Failure 5: secondary spoken CTA ("Dost ko batao, coins pao.") in non-closing beat
+        self.assertTrue(
+            any("coins pao" in w["line"].lower() for w in v2_res["secondary_cta_warnings"]),
+            "Expected secondary spoken CTA warning in v2 17-26s beat",
+        )
+        # Failure 9: closing VO 2.40 w/s flagged in overpacked_beats & timing_conflicts,
+        # and contradicts v2's prose claim "<= 2.00 words/sec"
+        self.assertTrue(
+            any(b["time"] == "35–40s" and b["wps"] == 2.4 for b in v2_res["overpacked_beats"]),
+            "Expected 35-40s closing VO (2.40 w/s) in overpacked_beats",
+        )
+        self.assertTrue(len(v2_res["timing_conflicts"]) >= 1)
+        self.assertFalse(v2_res["claimed_wps_ok"])
+        self.assertFalse(v2_res["strict_ok"])
+
+        # Failures 1-8: verify general rules are codified in skills & rubric (blocking verdict)
+        scriptwriting = (ROOT / ".agents" / "skills" / "video-scriptwriting" / "SKILL.md").read_text(encoding="utf-8")
+        qa_skill = (ROOT / ".agents" / "skills" / "script-quality-review" / "SKILL.md").read_text(encoding="utf-8")
+        rubric = (ROOT / ".agents" / "skills" / "script-quality-review" / "references" / "review-rubric.md").read_text(encoding="utf-8")
+        research_skill = (ROOT / ".agents" / "skills" / "video-input-research" / "SKILL.md").read_text(encoding="utf-8")
+
+        # 1 & 6: Natural speech (no clipped endings, no redundant setting words)
+        self.assertIn("clipped", scriptwriting.lower())
+        self.assertIn("redundant", rubric.lower())
+        # 2 & 7: Dialogue continuity (previous/next line, direct questions answered before punchline)
+        self.assertIn("previous line, next line", scriptwriting.lower())
+        self.assertIn("direct question", rubric.lower())
+        # 3: Setup before any new object/concept/step
+        self.assertIn("new object, concept", scriptwriting.lower())
+        # 4: POV alignment
+        self.assertIn("point of view", scriptwriting.lower())
+        self.assertIn("pov", qa_skill.lower())
+        # 8: Unverified reward claim including recipient/eligibility
+        self.assertIn("recipient/eligibility", research_skill.lower())
+        # Enforcement: timing or continuity failure blocks both pass and pass_with_notes
+        self.assertIn("blocks both `pass` and `pass_with_notes`", rubric)
 
 
 if __name__ == "__main__":

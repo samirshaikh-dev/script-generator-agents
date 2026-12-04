@@ -32,7 +32,7 @@ The first stage of the pipeline. It reads a short user idea and produces a resea
 7. **Identify the key message** — the single idea the viewer should leave with.
 8. **List missing details** that affect production: duration, platform, language, characters, setting, app screen or feature shown, offer numbers, city/location, CTA, caption.
 9. **Resolve each missing detail** as `assumed` (with value and reason) or `needs_user_input`. Only mark `needs_user_input` when guessing would change a truth claim — a price, discount, deadline, reward value, voucher partner, redemption limit, or testimonial.
-10. **Flag claims to verify.** Coin values, voucher partner, and redemption limits must match the live app and current terms. Carry this as a verification requirement for any reward-related video.
+10. **Flag claims to verify.** Coin values, reward recipient/eligibility (who receives the reward: referrer, referee, or both), voucher partner, and redemption limits must match the live app and current terms. Carry these as `claims_to_verify` for human confirmation — never invent the answer.
 11. **Set `intent_preserved: true`** only when every explicit element of the raw input is still represented.
 
 ## Output contract

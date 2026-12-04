@@ -4,7 +4,7 @@ Run every line against the 11 output items in `req.txt` §6. Tag each failure cr
 
 ## Severity definitions
 
-- **Critical** — breaks the community-first premise or the creative standard. Must fix before delivery.
+- **Critical** — breaks the community-first premise, dialogue continuity, timing/metadata accuracy, or the creative standard. **Any timing or continuity failure blocks both `pass` and `pass_with_notes` (verdict must be `revise`).** Must fix before delivery.
 - **Major** — materially weakens the video or the participation goal. Fix before delivery.
 - **Minor** — polish issue. Deliver and list it.
 
@@ -52,7 +52,8 @@ Any of these is critical regardless of which item it appears in:
 - Any critical → `revise`.
 - No critical, two or more major → `revise`.
 - No critical, zero or one major → `pass_with_notes` if minors exist, otherwise `pass`.
-- Max two revision rounds per script; on exhaustion stop and report remaining issues.
+- Max two automatic revision rounds per script; on exhaustion stop and escalate with remaining open issues.
+- Recheck all lines and word counts with `tools/check_script.py --strict` after every revision; never mark verified without actual tool output.
 
 ## Special Gate: meelTe App Promotion Videos
 
@@ -67,4 +68,5 @@ For meelTe app promotion videos, the following are **Critical Failures** (verdic
 8. **Missing AI prompts / bad prompts:** Missing AI video prompts or prompts containing AI text/logos/app screens.
 9. **Hook count mismatch:** Hook library header count does not match the list count.
 10. **Repetitive boilerplate cloning / semantic staleness:** Dialogue or scene directions in beats `3–10s` or `10–17s` copied verbatim or near-verbatim (`>= 70%` similarity in `check_script.py`) from previous scripts, or using stock filler (*"Arey waah!"*, *"Yeh kya nayi cheez hai?"*, *"Bilkul madam!"*, *"Pack kar do!"*) instead of `scene_context`-grounded dialogue.
-11. **Naturalness & subtext failure (Spoken Hinglish):** A character asks a robotic setup question solely to trigger an app explanation, VO literally narrates UI clicks instead of expressing reaction/meaning, or Hinglish reads like stiff translated English (*"aapka offer dekh sakte hain"*) rather than natural spoken conversation.
+11. **Naturalness, continuity, POV & subtext failure:** A line is clipped/incomplete Hinglish, ignores the previous line or direct question, introduces an unsetup item/concept, uses a VO speaker whose POV mismatches the on-screen action, addresses the viewer with a mid-video slogan/secondary CTA, pads customer dialogue with redundant setting words, or leaves an unverified product/reward claim (including recipient/eligibility) unresolved.
+12. **Timing & metadata contradiction:** Any beat (including the closing VO) exceeds `2.25 w/s` without a flagged timing conflict and adjusted beat proposal (keeping total 40s), or any stated prose pacing/word claim contradicts `tools/check_script.py` output.
