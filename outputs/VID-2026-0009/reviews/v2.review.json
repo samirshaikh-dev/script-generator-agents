@@ -1,0 +1,26 @@
+{
+  "request_id": "VID-2026-0009",
+  "revision_round": 2,
+  "verdict": "pass_with_notes",
+  "checks": {
+    "duration_40s": true,
+    "word_count": 73,
+    "max_words": 90,
+    "all_beats_under_2_25_wps": true,
+    "meelte_mentions": 4,
+    "first_meelte_by_10s": true,
+    "hook_problem_led_le_8_words": true,
+    "exact_closing_vo": true,
+    "mandatory_hashtags_present": true,
+    "brand_casing_strict_meelTe": true,
+    "time_bridge_and_causal_chain": true,
+    "ai_prompts_no_text_logos_ui": true,
+    "religion_neutral": true,
+    "cross_script_variety_ok": true
+  },
+  "notes": [
+    "Rewritten from v1 (25s) to v2 (40s) under meelTe App Promotion Pipeline Override.",
+    "Preserved verbatim VO 'Dost ko batao, coins pao.' from input-verbatim.md.",
+    "Claim to verify: +30 coins referral reward under Referral Friends & Advertisements Completed on Clip C must match live app terms at recording time."
+  ]
+}
