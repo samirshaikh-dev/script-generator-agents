@@ -98,6 +98,7 @@ Before issuing `pass`, run the **4-Gate Dialogue Validation** against the brief 
 4. **Product Claims & Timing Gate:** Any unverified claim (including reward recipient/eligibility) must be flagged for a human — never invented. Run `python tools/check_script.py <script.md> --strict` on **every** beat including the closing VO (`40.0s`, `<= 90` words, `<= 2.25 w/s` per beat, prose pacing claims match actuals, exact closing VO, mandatory hashtags, zero verbatim/`>= 70%` duplicates). If an exact required VO exceeds `2.25 w/s`, flag the timing conflict and propose adjusted beat timings keeping total `40.0s`.
 
 For meelTe app promotion videos, run this **REVIEW CHECK** and fail the script (`revise` — never mark as `pass` or `pass_with_notes`) if ANY answer is NO:
+- [ ] Before any character mentions or acts on something from meelTe, is there a shot showing them opening the app and seeing it? (If that shot is missing, the verdict is `revise` / `fail`.)
 - [ ] Does every new object, concept, step, or use of meelTe have an earlier setup?
 - [ ] Does every line acknowledge the previous line, answer direct questions/requests, and match the speaker's POV?
 - [ ] Is there a time bridge (e.g., *"Agle din"*, *"Thodi der baad"*, spoken bridge, or visible discovery action) before the result scene, and does the result come after the causing action?

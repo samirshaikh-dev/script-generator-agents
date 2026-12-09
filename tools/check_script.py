@@ -62,8 +62,9 @@ def extract_spoken_text(dialogue_cell: str) -> str:
 
 
 def count_words(text: str) -> int:
-    """Count spoken words, ignoring standalone dashes."""
-    tokens = [t for t in text.split() if re.search(r"[A-Za-z0-9\u0900-\u097F]", t)]
+    """Count spoken words, treating em/en-dashes as separators and ignoring standalone dashes."""
+    normalized = re.sub(r"[—–]+", " ", text)
+    tokens = [t for t in normalized.split() if re.search(r"[A-Za-z0-9\u0900-\u097F]", t)]
     return len(tokens)
 
 
