@@ -1,0 +1,18 @@
+{
+  "request_id": "VID-2026-0016",
+  "revision_round": 2,
+  "reviewer_agent": "research (Script QA Reviewer, independent pass 19c80561-5179-4c15-b519-a18028eca51d)",
+  "verdict": "pass_with_notes",
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "pre-record verification",
+      "location": "17–25s (Clip J) & Known limitations",
+      "description": "Before recording Clip J, a test ad named 'Chaukhat Fan House' must be created and verified on the live meelTe app with struck-through ₹2,995, ₹2,150, green 28% OFF badge, 2.5 km distance, and red heart-tap state.",
+      "route_to": "finalizer",
+      "instruction": "Retain the pre-record live Clip J verification note in Known limitations and Section 10 of the final deliverable."
+    }
+  ],
+  "intent_preserved": true,
+  "summary": "Independent QA passed with minor pre-record Clip J verification note: 40.0s, 68 words, all 6 beats <= 2.00 w/s, 4 meelTe mentions (first at 3–10s), install-before-open and item establishment verified, 'Chaukhat Fan House' matches letter-for-letter, all 4 dialogue gates and AI prompts pass."
+}

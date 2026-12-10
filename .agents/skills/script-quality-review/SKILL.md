@@ -99,7 +99,8 @@ Before issuing `pass`, run the **4-Gate Dialogue Validation** against the brief 
 
 For meelTe app promotion videos, run this **REVIEW CHECK** and fail the script (`revise` — never mark as `pass` or `pass_with_notes`) if ANY answer is NO:
 - [ ] Before a character first opens meelTe, is there a download line or install shot showing how they got it, and before any character mentions or acts on something from meelTe, is there a shot showing them opening the app and seeing it? (Missing either means `revise` / `fail`.)
-- [ ] Is every named item seen or heard established before a character names it, and does any shop name in Clip B/K match the signboard letter-for-letter (and is checked not to be a real business)?
+- [ ] Is every named item seen or heard established before a character names it, does any shop name in Clip B/K/J match the signboard letter-for-letter (checked on web/Maps/Justdial not to be a real business), and are Clip offers/shop names marked `'Representative offer'` or live in the app?
+- [ ] Is every UI element shown in Clip footage (a heart tap, a badge) paid off later in the video or cut, and is seasonal fit checked against the posting date?
 - [ ] Does every new object, concept, step, or use of meelTe have an earlier setup?
 - [ ] Does every line acknowledge the previous line, answer direct questions/requests, and match the speaker's POV?
 - [ ] Is there a time bridge (e.g., *"Agle din"*, *"Thodi der baad"*, spoken bridge, or visible discovery action) before the result scene, and does the result come after the causing action?

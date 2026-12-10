@@ -1,0 +1,26 @@
+{
+  "request_id": "VID-2026-0016",
+  "revision_round": 3,
+  "reviewer_agent": "research (Script QA Reviewer, independent pass bc4c3e4b-7e28-4dd4-847a-316528609019)",
+  "verdict": "pass_with_notes",
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "seasonal fit",
+      "location": "Known limitations / Section 8 Caption / Section 10 Notes",
+      "description": "Ceiling-fan heat story is off-season on 10 Dec 2026 for Ranchi, Gaya, and mild Bengaluru; hold for March-June summer (or Gujarat summer) and update city hashtags when publishing.",
+      "route_to": "video-scriptwriting",
+      "instruction": "No script edit needed before finalization; retain the seasonal hold note and swap city hashtags to match the summer launch market when posting."
+    },
+    {
+      "severity": "minor",
+      "category": "app asset / product claim",
+      "location": "17-25s Clip J & Section 10 Notes",
+      "description": "Clip J displays 'Tez Hawa Fan Corner' (₹2,995 struck through, ₹2,150, 28% OFF, 2.5 km) marked 'Representative offer' unless kept live in the app.",
+      "route_to": "visual-direction",
+      "instruction": "No script edit needed; ensure Clip J is recorded with the exact 'Tez Hawa Fan Corner' test ad and 'Representative offer' tag."
+    }
+  ],
+  "intent_preserved": true,
+  "summary": "Independent QA pass verified script-v3.md (40.0s, 62 words, all 6 beats <= 2.00 w/s, 4 meelTe mentions, 0 warnings): 25-34s delivers the home-cooling payoff, 17-25s VO is 8 words with 'Representative offer' on Clip J, 'Tez Hawa Fan Corner' matches letter-for-letter, and seasonal hold note is present."
+}
