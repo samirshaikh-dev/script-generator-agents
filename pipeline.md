@@ -55,7 +55,7 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
   - `10–20s`: The character taps the meelTe icon, then the real Clip (B/J) holds on screen. Leave at least 3s of clean hold on the card, with no dialogue over the key numbers.
   - `20–30s`: The character goes to the shop and completes the visit.
   - `30–35s`: Emotional payoff for the hook problem. No more than 8 spoken words, or a reaction shot only.
-- **Audio & voice:** Music ends cleanly at 35s with one short sting. Do not dissolve into the end clip; hard cut. Voice and loudness of generated VO must match the end clip's voice (brand name pronounced `"milday"`).
+- **Audio, VO windows & voice:** Music ends cleanly at 35s with one short sting. Do not dissolve into the end clip; hard cut. Voice and loudness of generated VO must match the end clip's voice (brand name pronounced `"milday"`). Every spoken beat must fit its own time slot, so VO timing is counted only in the windows where VO is allowed (not over clean-hold seconds).
 
 ### 2. Word and Pacing Budget
 - Max **2.0 words/sec** per beat (aim for **1.6**). Total body dialogue roughly **50–60 words** (max 60 words).
@@ -75,6 +75,8 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
 - **Phone screens:** Never rendered by AI. Use real recordings only; generic mock UI with no third-party brand (no Amazon or Flipkart look-alikes).
 - **Claims & sorting:** Do not claim that online is overpriced, or promise footfall, sales, authenticity, or ranking guarantees. Distance sorting means nearer shops show first, so never say one shop is "always first".
 - **Policies:** Avoid saying "no return" or similar policy claims on behalf of shops.
+- **Shop scene exchange:** Any shop scene must show a customer-shopkeeper exchange; do not narrate the shop name or price aloud when the screen shows it.
+- **Price separation:** No two prices in the same video may be identical across different sources unless the comparison is intended and compliant.
 - **Numbers:** Any number spoken in dialogue (price, distance, discount) must match the Clip exactly. Prefer showing numbers on screen over reading them aloud.
 - **Hook:** **6 words or fewer**, natural Hinglish, one consistent emotion (do not mix "shocked", "deadpan", and "stunned"). Alternate hooks must differ in angle, not just wording.
 - **Feasibility:** Beats must be visually and audibly possible in their time slot: count taps, cuts, time cards, and text overlays; a time-jump card costs about 1s.
