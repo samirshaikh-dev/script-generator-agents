@@ -1,0 +1,26 @@
+{
+  "request_id": "VID-2026-0015",
+  "revision_round": 3,
+  "reviewer_agent": "research (Script QA Reviewer, independent pass 20a45cb6-b837-4da4-9342-d6dde8553159)",
+  "verdict": "pass_with_notes",
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "product claims / pre-production dependency",
+      "location": "17–25s (Clip B) & Section 10 (Product Facts)",
+      "description": "Live Clip B test ad recording note: before recording Clip B, a test ad named exactly 'Meera Mitti Ghar' must be created on the live meelTe app and verified to display the photo, offer price, shop name, and address line matching the shop signboard letter-for-letter.",
+      "route_to": "visual-direction",
+      "instruction": "Verify and record the live Clip B test ad ('Meera Mitti Ghar') on the meelTe app prior to final edit."
+    },
+    {
+      "severity": "minor",
+      "category": "caption / hashtags",
+      "location": "Section 8 (Caption and Hashtags)",
+      "description": "Mandatory hashtag set is present; city tags (#Bengaluru #Ranchi #Gaya) should only be kept when targeting those cities.",
+      "route_to": "video-scriptwriting",
+      "instruction": "Keep #Bengaluru #Ranchi #Gaya only when publishing for those target cities."
+    }
+  ],
+  "intent_preserved": true,
+  "summary": "Independent QA pass_with_notes: tools/check_script.py --strict exited 0 (40.0s, 67 words, all 6 beats <= 2.00 w/s, 4 meelTe mentions, 0 duplicates); mug is established in Shot 1 (0–3s), 17–25s VO is 9 words (1.12 w/s) with a ~3s Clip B hold and letter-for-letter 'Meera Mitti Ghar' match, Meera replaces Ritu, 25–34s music/SFX and hooks are updated, and the live Clip B test ad note is documented."
+}

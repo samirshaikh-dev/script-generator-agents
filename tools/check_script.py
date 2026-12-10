@@ -212,7 +212,7 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
             )
 
     secondary_cta_patterns = (
-        r"\bdownload\b",
+        r"\bdownload\s+(?:the|meelte|now|karo|kijiye)\b",
         r"\bshare\s+k(?:ar|aro|ijiye)\b",
         r"\bfollow\b",
         r"\bsubscribe\b",

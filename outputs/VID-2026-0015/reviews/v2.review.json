@@ -1,0 +1,18 @@
+{
+  "request_id": "VID-2026-0015",
+  "revision_round": 2,
+  "reviewer_agent": "research (Script QA Reviewer, independent pass 3541791e-f2b2-44c7-8a41-aa386683961b)",
+  "verdict": "pass_with_notes",
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "product claims verification",
+      "location": "17–25s (Clip B) & Section 10",
+      "description": "Live Clip B UI behavior (tapping a shop's ad displays photo, offer price, shop name, and address line) must be verified on the live meelTe app before recording; city hashtags (#Bengaluru #Ranchi #Gaya) apply only when targeting those cities.",
+      "route_to": "none",
+      "instruction": "No script edit required; verify Clip B on the live app prior to screen recording."
+    }
+  ],
+  "intent_preserved": true,
+  "summary": "Independent review passed with notes: script-v2.md satisfies all 4 dialogue gates, continuity/install-before-open/Clip-B checks, POV, single closing CTA, AI prompt rules, and strict check_script.py verification (69 words, 40.0s, all beats <= 2.00 w/s, 4 meelTe mentions, 0 duplicates), with only live Clip B verification noted before recording."
+}

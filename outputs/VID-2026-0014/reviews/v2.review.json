@@ -1,0 +1,9 @@
+{
+  "request_id": "VID-2026-0014",
+  "revision_round": 2,
+  "reviewer_agent": "research (Script QA Reviewer, independent pass d206c40b-ba35-499c-9a96-5261870b1565)",
+  "verdict": "pass",
+  "issues": [],
+  "intent_preserved": true,
+  "summary": "Independent QA pass confirmed: 17-25s Clip B app-open setup precedes the 25-34s shop visit with a time bridge, all 4 dialogue gates, product claims, mandatory hashtags, AI prompts, and strict timing/anti-repetition checks pass with zero issues."
+}

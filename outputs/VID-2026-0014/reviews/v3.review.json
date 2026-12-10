@@ -1,0 +1,18 @@
+{
+  "request_id": "VID-2026-0014",
+  "revision_round": 3,
+  "reviewer_agent": "research (Script QA Reviewer, independent pass d515c95b-2f12-47c2-94ff-d3cb4ab34e99)",
+  "verdict": "pass_with_notes",
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "product claims / pre-record verification",
+      "location": "17-25s (Clip B) & Known limitations",
+      "description": "Live Clip B app recording must be verified before shooting to confirm the home feed displays shop photos, prices, the matte black cover offer, and a nearby distance badge matching 'paas hi'.",
+      "route_to": "visual-direction",
+      "instruction": "Verify live meelTe Clip B home feed card details and nearby distance badge before recording; no script edit required."
+    }
+  ],
+  "intent_preserved": true,
+  "summary": "Independent QA pass_with_notes: tools/check_script.py --strict exited 0 (40.0s, 74 words, all 6 beats <= 2.00 w/s, 4 meelTe mentions, 0 duplicates/warnings), all continuity/offer/Sunny Mobile/deadpan fixes are verified in place, and only pre-record live Clip B verification remains noted."
+}
