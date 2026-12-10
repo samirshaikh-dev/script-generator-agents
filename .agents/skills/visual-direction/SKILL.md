@@ -76,17 +76,18 @@ Return a `visual_direction` object:
 - [ ] The plan is filmable with a phone and one location.
 - [ ] No claim is illustrated that the script does not make.
 
-## meelTe App Promotion Rule Override
+## meelTe App Promotion Rule Override (v3)
 
 When directing visuals for a **meelTe app promotion video**:
 - **AI Video Prompts Output:** In addition to human camera/shot direction, provide **AI video prompts**:
   1. **Shared base block:** 9:16 vertical, photorealistic, cinematic natural lighting, authentic Indian retail setting, fixed character descriptions (consistent wardrobe, age, appearance).
-  2. **Per-shot AI prompts:** One distinct prompt for each generated shot (`0–3s`, `3–10s`, `10–17s`, `26–35s`).
-  3. **Strict AI prompt constraints:** NO AI-generated text, NO AI-generated logos, NO AI-generated app screens. Add all text and logos in post-production editing. Screen-record the real app for the UI beat (`17–26s`).
+  2. **Per-shot AI prompts:** One distinct prompt for each generated shot across the 4 beats (`0–10s`, `10–20s`, `20–30s`, `30–35s`). Do **NOT** write an end-card AI prompt (the 5s end clip is added in post).
+  3. **Strict AI prompt constraints:** Phone screens are never rendered by AI. Use real recordings only; generic mock UI with no third-party brand (no Amazon or Flipkart look-alikes). NO AI-generated text, NO AI-generated logos, NO AI-generated app screens. Add all text and logos in post-production editing. Leave at least `3s` of clean hold on the Clip card in `10–20s` with no dialogue over the key numbers.
   4. **AI Labelling:** Label AI-generated content where the target platform requires it.
+- **Audio & Cut:** Music ends cleanly at `35s` with one short sting. Do not dissolve into the post-added 5s end clip; hard cut. Generated VO voice and loudness must match the end clip's voice (`"meelTe"` pronounced `"milday"`).
 - **Visual accuracy:**
   - Show unsold but good stock, never spoiled goods.
-  - End card (`35–40s`): Clean hold with meelTe logo, "Download meelTe", and official Play Store and App Store badges.
+  - Count taps, cuts, time cards (~1s each), and text overlays so every beat is visually and audibly possible in its time slot.
   - No countdown clocks or start/end time graphics on screen (offers run by dates only).
 
 ## Example

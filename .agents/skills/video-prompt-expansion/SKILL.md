@@ -101,23 +101,20 @@ At this stage, return: `research_summary`, `improved_prompt`, and `improved_prom
 - [ ] `claims_to_verify` carried forward unchanged.
 - [ ] The prompt is specific enough to record from, without further questions.
 
-## meelTe App Promotion Rule Override
+## meelTe App Promotion Rule Override (v3)
 
 When expanding a prompt for a **meelTe app promotion video**:
-- **Duration & Platform:** Exactly 40 seconds, 9:16 vertical short.
-- **Fixed Beat Sheet Structure:**
-  - `0–3s`: Hook (loud, relatable problem in Hinglish, <= 8 words, unsold good stock).
-  - `3–10s`: Friend suggests meelTe; shopkeeper asks what it is ("meelTe" spoken first by 10s).
-  - `10–17s`: One plain line explaining the app: nearby people see local offers.
-  - `17–26s`: Real app recording: set price, start date, end date. (No start/end times or countdown clock).
-  - `26–35s`: A customer arrives and says they saw the offer on meelTe.
-  - `35–40s`: End card and download voiceover.
-- **Brand Mentions:** Ensure "meelTe" is spoken 3 to 4 times across dialogue and CTA VO.
-- **Closing CTA:** Must be exact: *"Download the meelTe app. Now available on Play Store and App Store."*
-- **Word Budget:** Dialogue across beats must stay around ~90 words or fewer.
-- **Organic Dialogue & Specificity:** Do not reuse cookie-cutter lines for middle beats across scripts. Tailor the character's reason for entering, the phrasing of how they introduce meelTe, and how they explain the value proposition to the specific retail category.
+- **Duration & Platform:** Exactly **35 seconds** script + **5s end clip** (added in post), 9:16 vertical short. Header must say `"Duration: 35s script + 5s end clip (added in post)"`.
+- **Fixed 4-Beat Sheet Structure:**
+  - `0–10s`: Hook lands within the first 3s (`<= 6` words, natural Hinglish, one consistent emotion), then setup. A friend or character says to download meelTe (first mention by 10s).
+  - `10–20s`: Character taps the meelTe icon, then the real Clip (B/J) holds on screen (`>= 3s` clean hold on the card, no dialogue over key numbers).
+  - `20–30s`: Character goes to the shop and completes the visit.
+  - `30–35s`: Emotional payoff for the hook problem (`<= 8` spoken words, or reaction shot only).
+- **No Closing VO / End Card in Script:** Do NOT include a closing download voiceover, end-card row, or end-card AI prompt.
+- **Brand Mentions & Word Budget:** Say `"meelTe"` **3 to 4 times** in body dialogue (first by 10s). Total body dialogue roughly **50–60 words** (max 60), max **2.0 words/sec** per beat (aim for 1.6).
+- **Variety & Seasonal Fit:** Rotate openings (shop side, app side, customer side, comparison) and do not reuse the same arc, prop, or setting in consecutive scripts. Check planned posting date for seasonal fit. Use fresh character names unless using a deliberate recurring cast.
 - **Brief Override:** These requirements replace user-supplied hooks or CTAs that violate promo rules; record changes in `added_specifications`.
-- **Product Constraints:** Never include countdowns, start/end times, payment processing, or footfall promises. Carry dates only (12:00 AM to 11:59 PM).
+- **Product Constraints:** Never include countdowns, start/end times, payment processing, or footfall/ranking promises ("always first"). Carry dates only (12:00 AM to 11:59 PM). Verify any Clip shop name is not a real business (web, Google Maps, Justdial) and mark non-live offers `"Representative offer"`.
 
 ## Constraints and failure cases
 

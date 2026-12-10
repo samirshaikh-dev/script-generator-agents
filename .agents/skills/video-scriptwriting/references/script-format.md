@@ -24,7 +24,7 @@ Example row:
 - `0-3s` — hook. The visual and the spoken line land together.
 - `3-8s`, `8-12s`, … — short beats, roughly 4–9 seconds each, each advancing the action.
 - Final beat — the payoff, then the end card.
-- Total duration is typically 35–45 seconds (40s default for meelTe promos).
+- Total duration is 35 seconds (4 beats: `0–10s`, `10–20s`, `20–30s`, `30–35s`) + 5s post-added end clip for meelTe promos; other video types typically 35–45 seconds.
 
 ## Outside the table
 
@@ -32,7 +32,7 @@ After the table, include:
 
 - **CTA (voiceover over the end card, <duration>s):** one short line.
 - **Caption:** one engaging line plus context.
-- **Mandatory hashtags:** `#meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness`
+- **Mandatory hashtags:** `#meelTe #LocalDiscovery #ShopLocal #SupportLocal #LocalBusiness` (plus city tags only for targeted cities, e.g. `#Bengaluru`, `#Ranchi`, `#Gaya`)
 - **Other hook lines to test:** 2–3 alternate spoken hooks.
 
 ## House voice

@@ -77,7 +77,7 @@ You own the request end to end: the canonical brief, the sequence of specialist 
    - `community-strategist` → `video_brief` + community-building rationale, built from the improved prompt.
    - `hook-writer` → `hook_set` (30+ hooks, top 5, recommended hook). Pass `refernces/used-lines.json` so hooks are not repeated.
    - `engagement-designer` → `engagement_plan`.
-   - `scriptwriter` → `video_script` with the house scene table, CTA voiceover, caption, and 11-part assembly (pass `refernces/used-lines.json` and require `tools/check_script.py` verification). **Report the final script to the user now.**
+   - `scriptwriter` → `video_script` with the house scene table (for meelTe promos under v3: 35s in 4 beats `0–10s`, `10–20s`, `20–30s`, `30–35s`, no closing download VO or end-card row), caption, and 11-part assembly (pass `refernces/used-lines.json` and require `tools/check_script.py --strict` verification). **Report the final script to the user now.**
    - `visual-director` → `visual_direction`.
    - **Consistency check yourself:** verbatim input, research, improved prompt, brief, hook, engagement, script, and visuals must agree before QA. If they drift, send targeted feedback to the agent that drifted.
    - `script-qa` → `quality_review` (pass `refernces/used-lines.json`). **Must run as a separate review pass that did not write the script.** Never claim `"verified"` unless `tools/check_script.py --strict` actually ran after the latest edit and its output is shown.
@@ -93,7 +93,7 @@ Carry `research_summary`, `improved_prompt`, and `video_script` forward at every
 ## Rules
 
 - The verbatim input is the intent anchor. No agent may silently change an approved goal, audience, tone, or key message.
-- `refernces/` is the source of the house script format, known app screens, and mandatory hashtags.
+- `refernces/` is the source of the house script format, known app screens, and core hashtags (city tags only for targeted cities).
 - `brand/meelte-brand.json` → `script` is the source of the brand voice. Check every script and CTA against it before QA; tone drift goes back to the Scriptwriter.
 - Never invent a price, discount, statistic, deadline, testimonial, member story, reward value, voucher partner, or result.
 - Never manufacture urgency or social proof.

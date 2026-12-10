@@ -125,19 +125,20 @@ From `refernces/test Script.md`, the final scene-by-scene script is a four-colum
 
 After the table: CTA voiceover over the end card, caption with mandatory hashtags, and 2–3 alternate hooks. Dialogue uses the language set by research (Hinglish for local-shop scenarios). The 30+ hook library stays in the full package; the script displays the chosen hook plus a few alternates.
 
-### meelTe App Promotion Videos (Pipeline Override)
+### meelTe App Promotion Videos (Pipeline Override v3)
 When producing scripts for meelTe app promotions:
-- **Hook (0-3s):** Loud, relatable shop problem in Hinglish, <= 8 words (e.g. *"Arre! Saamaan pada-pada kharab ho raha hai!"*). Unsold good stock, strong visual reaction.
-- **Brand mentions:** Spoken 3-4 times, first by 10s. Spoken as "milday", written "meelTe".
-- **Story (40s, ~90 spoken words):** 0-3s hook -> 3-10s friend suggests meelTe -> 10-17s plain line explaining app (nearby people see local offers) -> 17-26s real app recording (price, start date, end date; no times/countdowns) -> 26-35s customer arrives -> 35-40s end card & exact VO: *"Download the meelTe app. Now available on Play Store and App Store."*
-- **Anti-Repetition:** Avoid cookie-cutter dialogue across scripts. Ground beats 3-10s and 10-17s in the specific shop type and conversational context; do not clone template phrases verbatim.
-- **Product facts:** Dates only (12:00 AM - 11:59 PM); no payment processing; no footfall claims; no self-serve onboarding.
-- **Visuals & AI prompts:** Output shared base block + per-shot AI video prompts (no AI text/logos/screens).
-- **QA:** Strict pass/fail gate for all 8 criteria.
+- **Structure (35s + 5s end clip in post):** 4 beats (`0–10s`, `10–20s`, `20–30s`, `30–35s`). No closing download VO, end-card row, or end-card AI prompt in the script. Header says `Duration: 35s script + 5s end clip (added in post)`.
+- **Hook (in 0–3s):** <= 6 words, natural Hinglish, one consistent emotion; alternates differ in angle.
+- **Brand mentions:** Spoken 3–4 times in body dialogue, first by 10s (reported in header). Spoken as "milday", written "meelTe".
+- **Word & pacing budget:** Max 2.0 words/sec per beat (aim 1.6); 50–60 words total; final beat `30–35s` <= 8 words or reaction only. Verified via `python tools/check_script.py`.
+- **Hard fail rules:** Install gap, establishment before naming, Clip UI payoff, shop name signboard + web/Maps/Justdial check, representative offers labelled, seasonal fit, emotional payoff in final beat.
+- **Variety & content:** Rotate openings/arcs across consecutive scripts; real phone recordings only; numbers match Clip; hashtags include city tags only for targeted cities.
+- **Audio:** Music ends cleanly at 35s with one short sting, hard cut to end clip. VO matches end clip voice/loudness.
+- **QA:** Strict pass/fail gate for all hard fail rules and compliance checks in `"Notes & Compliance Check"`.
 
-Mandatory hashtags in every video:
+Core hashtags in every video (`city` tags only for targeted cities):
 
-`#meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness`
+`#meelTe #LocalDiscovery #ShopLocal #SupportLocal #LocalBusiness` (+ targeted city tags such as `#Bengaluru`, `#Ranchi`, `#Gaya`)
 
 ## Agent roles
 

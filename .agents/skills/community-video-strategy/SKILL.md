@@ -94,13 +94,14 @@ Also return a one-sentence `community_building_rationale` explaining how the vid
 - [ ] No price, statistic, testimonial, deadline, or result was invented.
 - [ ] The concept would not read as a product advertisement (Exception: For meelTe app promotion videos, the video is openly a meelTe app promotion told through a relatable shop story).
 
-## meelTe App Promotion Rule Override
+## meelTe App Promotion Rule Override (v3)
 
 When creating a **meelTe app promotion video**:
-- **Advertising tone override:** The video is openly a meelTe app promotion, told through a relatable shop story. It does NOT get rejected for being promotional or introducing the app.
-- **Audience & Goal:** Viewer must understand: 1. meelTe is our app; 2. It helps nearby people see local offers; 3. They can download it from Play Store and App Store.
-- **Structure:** Exactly 40 seconds, vertical, Hinglish. 0–3s hook (shopkeeper's problem), 3–10s friend suggests meelTe (first mention by 10s), 10–17s plain line explaining app (nearby people see offers), 17–26s real app recording (price, start date, end date), 26–35s customer arrives via meelTe, 35–40s end card & download VO.
-- **Product facts constraint:** No start/end times or countdowns (dates only: 12:00 AM to 11:59 PM). No payment claims, no footfall/sales guarantees, no self-serve shop onboarding, no city mentions unless confirmed. Acted customers are a story, not real testimonials. Replace any old hook/CTA with these requirements and record in notes.
+- **Advertising tone override:** The video is openly a meelTe app promotion, told through a relatable story. It does NOT get rejected for being promotional or introducing the app.
+- **Audience & Goal:** Viewer must understand: 1. meelTe is our app; 2. It helps nearby people see local offers; 3. They can download it from Play Store and App Store (via the post-added 5s end clip).
+- **Structure (35s + 5s post-added end clip):** Exactly 35 seconds, 4 beats (`0–10s`, `10–20s`, `20–30s`, `30–35s`), vertical, Hinglish. `0–10s` hook lands in first 3s + setup (friend/character says to download meelTe, first mention by 10s), `10–20s` icon tap + real Clip (B/J) holds >= 3s cleanly with no dialogue over key numbers, `20–30s` customer goes to shop and completes visit, `30–35s` emotional payoff for the hook problem (<= 8 words or reaction only). No closing download VO or end-card row in the 35s script.
+- **Variety & Seasonal Fit:** Rotate openings (shop side, app side, customer side, comparison) and do not reuse the same arc, prop, or setting in consecutive scripts. Check planned posting date for seasonal fit.
+- **Product facts constraint:** No start/end times or countdowns (dates only: 12:00 AM to 11:59 PM). No payment claims, no footfall/sales/authenticity/ranking guarantees ("always first"), no "no return" policy claims, no self-serve shop onboarding, city hashtags only for targeted cities. Acted customers are a story, not real testimonials. Replace any old hook/CTA with these requirements and record in notes.
 
 ## Example
 

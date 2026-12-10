@@ -77,14 +77,12 @@ Return an `engagement_plan` object:
 - [ ] The participation path gives a reason to return.
 - [ ] No fake urgency, giveaway, or invented result.
 
-## meelTe App Promotion Rule Override
+## meelTe App Promotion Rule Override (v3)
 
 When designing CTAs for a **meelTe app promotion video**:
-- **Spoken CTA:** The closing spoken CTA (35–40s) is strictly and exactly:
-  > *"Download the meelTe app. Now available on Play Store and App Store."*
-- **Exclusivity:** Download is the ONLY spoken call to action. No spoken comment/tag/share request at the end.
-- **End Card Visual:** meelTe logo, "Download meelTe", official Play Store and App Store badges. Hold cleanly with no music under the voiceover.
-- **Engagement Question:** Any engagement or comment question goes in the **social media caption only**, never spoken as the closing CTA.
+- **No Closing Spoken CTA in Script:** A fixed 5s "Download meelTe" end clip (logo, Play Store and App Store badges, standard voiceover) is added in post. Do **NOT** write a closing download voiceover or end-card row in the 35s script.
+- **In-Story Download Setup:** In beat `0–10s`, a friend or character naturally says to download meelTe (to satisfy the install-gap rule). No viewer-facing spoken CTA ("follow", "subscribe", "share", or "Download the meelTe app. Now available on Play Store and App Store.") in any body beat.
+- **Caption & Engagement Question:** A download line may stay in the **social media caption**, and any engagement/comment question goes in the caption only.
 - **Brief Override:** This requirement replaces any user-supplied CTA from earlier drafts; note the replacement in assumptions.
 
 ## Constraints and failure cases

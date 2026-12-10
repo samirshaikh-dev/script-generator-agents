@@ -22,7 +22,7 @@ Writes the complete, ready-to-record short-form script from an approved brief, h
 - `engagement_plan` — `community-engagement-cta`.
 - `visual_direction` — `visual-direction` (merge before final delivery).
 - `references/script-format.md` — the house scene-table format from `refernces/`.
-- `refernces/gold-40s-examples.md`, `refernces/shop-personas.json`, and `refernces/used-lines.json` — 40s cadence exemplars (match rhythm, never copy lines), category jargon, and used lines to avoid.
+- `refernces/shop-personas.json`, and `refernces/used-lines.json` — category jargon and used lines to avoid. (`refernces/gold-40s-examples.md` is a historical 40s archive only; under v3, use the 35s 4-beat structure.)
 - `req.txt` — Scriptwriting Guidelines, Video Script Structure, Output Requirements, section 6.
 
 ## Script structure
@@ -51,7 +51,7 @@ Deliver the scene-by-scene script as a four-column table, exactly as in `refernc
 
 Mandatory hashtags in every video — the union of the mandatory set in `refernces/Videos Scripts.md` and the caption in `refernces/test Script.md`:
 
-`#meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness`
+`#meelTe #LocalDiscovery #ShopLocal #SupportLocal #LocalBusiness` (+ city tags only for targeted cities, e.g. `#Bengaluru`, `#Ranchi`, `#Gaya`)
 
 ## Writing rules
 
@@ -66,29 +66,26 @@ Mandatory hashtags in every video — the union of the mandatory set in `refernc
 - No invented price, statistic, testimonial, deadline, guarantee, or result.
 - This skill produces a text script only. No video is generated, rendered, or returned.
 
-## meelTe App Promotion Rule Override
+## meelTe App Promotion Rule Override (v3)
 
 When scripting a **meelTe app promotion video**:
-- **Timing & Length:** Exactly 40 seconds. Keep total spoken dialogue to 90 words or fewer, verified with `python tools/check_script.py`.
-- **Fixed Beat Sheet:**
-  - `0–3s`: Hook (loud, relatable problem in everyday Hinglish, <= 8 words, e.g. "Arre! Saamaan pada-pada kharab ho raha hai!"). Unsold good stock, strong reaction.
-  - `3–10s`: Friend/family/regular suggests meelTe grounded in `scene_context.relationship_dynamic`; owner voices their real `scene_context.owner_objection` (never generic *"Yeh kya hai?"*). **First mention of "meelTe" must happen by 10s.**
-  - `10–17s`: Natural in-character response showing how nearby shoppers spot the offer on the **meelTe app** — phrased as everyday advice using `scene_context.shop_category_jargon`, never a brochure-style feature pitch.
-  - `17–26s`: Real app recording: set price, start date, end date (no clock times, calendar dates only; dates run 12:00 AM to 11:59 PM). VO expresses owner reaction/speed/meaning rather than literally narrating UI clicks.
-  - `26–35s`: Time bridge (e.g., *"Agle din"*, *"Thodi der baad"*) or visible discovery cue + customer arrives and says they saw the offer (same noun as `17–26s`) on meelTe, using shop-specific dialogue rather than *"Pack kar do / Arey waah!"*.
-  - `35–40s`: End card and download voiceover. Clean hold, no music under voiceover.
+- **Timing & Length:** Exactly **35 seconds** in **4 beats** (`0–10s`, `10–20s`, `20–30s`, `30–35s`). Header must say: `"Duration: 35s script + 5s end clip (added in post)"`. A fixed 5s "Download meelTe" end clip is added in post — do **NOT** write a closing download voiceover, end-card row, or end-card AI prompt.
+- **Word & Pacing Budget:** Total body dialogue roughly **50–60 words** (max 60), max **2.0 words/sec** per beat (aim for 1.6), verified with `python tools/check_script.py <draft.md> --strict`. Say `"meelTe"` **3–4 times** in body dialogue (first by 10s) and report the count in the header.
+- **Fixed 4-Beat Roles:**
+  - `0–10s`: Hook lands within the first 3s (`<= 6` words, natural Hinglish, one consistent emotion; alternates differ in angle), then the setup. A friend or character says to download meelTe.
+  - `10–20s`: Character taps the meelTe icon, then the real Clip (B/J) holds on screen (`>= 3s` clean hold on the card, no dialogue over key numbers).
+  - `20–30s`: Character goes to the shop and completes the visit.
+  - `30–35s`: Emotional payoff for the hook problem (relief, comfort, trust — not just arrival). **No more than 8 spoken words, or a reaction shot only.**
 - **SCRIPT QUALITY RULES (mandatory for every meelTe script):**
-  1. **STORY & DIALOGUE CONTINUITY:** Check every spoken line against the **previous line, next line, speaker's emotion, scene objective, and known information**. **Before a character first opens meelTe, show or say how they got it (download line or install shot), then show them opening it. Before any character mentions or acts on something from meelTe, show them opening the app and seeing it. A character may name an item only after the viewer has seen or heard it established. Any shop name shown in Clip B/K/J must match the signboard letter-for-letter, must be checked (web, Google Maps, Justdial) not to be a real business, and offers/shop names in Clip footage must be marked as representative (e.g., `'Representative offer'`) or exist live in the app. Any UI element shown in Clip footage (a heart tap, a badge) must be paid off later in the video or cut. Check seasonal fit against the posting date and vary story openings/arcs across scripts (e.g., opening on the shop side or starting from the app).** No character introduces or acts on any new object, concept, or step (e.g., a referral code, feature, or meelTe) without an earlier setup; every result scene comes AFTER the causing action; include ONE bridge before any result scene (spoken line sending to app, visible action, or short time-jump card like *"Agle din"* / *"Thodi der baad"*); never show a result in the same instant as the action; answer any direct question or request in both dialogue and action before delivering a punchline or moving on; show how the customer learns about the offer.
+  1. **STORY & DIALOGUE CONTINUITY:** Check every spoken line against the **previous line, next line, speaker's emotion, scene objective, and known information**. **Hard fail rules:** (a) **Install gap:** before a character first opens meelTe, show or say how they got it (download line or install shot), then show them opening it (icon-tap shot); (b) **Establishment:** a character may name an item only after the viewer has seen or heard it established; (c) **Clip UI payoff:** every UI element shown in Clip footage (heart tap, badge, price) must be paid off later or removed; (d) **Shop name match:** any shop name in a Clip must match the signboard letter-for-letter and be checked on web, Google Maps, and Justdial not to be a real business; (e) **Representative offers:** Clip offers/shop names must exist in the live app or be marked `"Representative offer"` on screen (caption must not state a test offer as real); (f) **Seasonal fit:** check planned posting date and propose season-appropriate products; (g) **Emotional payoff:** final beat resolves the hook's problem. No character introduces or acts on any new object, concept, or step without an earlier setup.
   2. **NATURAL SPEECH & POINT OF VIEW (POV):** Write complete, everyday Hinglish that this character would actually say aloud — no clipped verb/auxiliary endings (e.g., dropping *"hain"* / *"raha hai"*), no redundant category words when standing in that shop, and no stiff translated English. Voiceover speaker and pronouns/imperatives must match who is performing the on-screen action.
-  3. **SINGLE SPOKEN CTA & COUNTING/PACING:** Only the approved closing CTA may address the viewer (no viewer-aimed slogans in story dialogue or mid-video VO). Count dialogue words and calculate words/sec for **every beat, including the closing VO**, using `python tools/check_script.py <draft.md> --strict` after every revision (never estimate or copy a count, and never claim `"verified"` without running the tool and showing its output). Every beat must stay at or under **~2.25 words/second**; if an exact required line exceeds this in its default beat length, flag the timing conflict and propose adjusted beat timings keeping total duration at 40s.
-  4. **CLAIM ACCURACY:** Only describe features in the brief (offers, calendar dates, categories, shop pin, discovery). Flag any unverified product or reward claim (including reward recipient/eligibility) for a human — never invent the answer. Keep the offer noun identical in every beat. Do not claim customers see "stock", unshown item prices, or guaranteed results.
-  5. **METADATA HONESTY:** Include a compliance line only if the script contains what it checks; any stated pacing rate (`<= X w/s`) must match actual per-beat numbers from `check_script.py`. Title must match the story. Revision number and PDF filename must agree. Say "no clock times, calendar dates only", not "no start/end times".
-  6. **CROSS-SCRIPT VARIETY:** Check `refernces/used-lines.json` passed into the run. Do not reuse any hook, alternate hook, or key line verbatim or near-verbatim (`>= 70%` similarity), and avoid stock filler (*"Arey waah!"*, *"Yeh kya nayi cheez hai?"*, *"Bilkul madam!"*, *"Pack kar do!"*). Vary the conversational pattern of `3–10s` and `10–17s` from the most recent 3 scripts (skeptical pushback, teasing banter, live demo interruption, or missed-customer regret).
-  7. **SELF-CHECK BEFORE OUTPUT:** Write the causal chain in one line: `"Problem -> who suggests meelTe -> action in the app -> time bridge -> how the other person finds out -> resolution"`. If any arrow lacks a matching beat, add it, then re-run `tools/check_script.py --strict`.
-- **Brand Mentions:** Speak "meelTe" aloud **3 to 4 times** across the video (including the ending). On screen: "meelTe". Pronounce: "milday".
-- **Ending CTA:** Voiceover exact: *"Download the meelTe app. Now available on Play Store and App Store."* On screen: meelTe logo, "Download meelTe", Play Store & App Store badges.
-- **Product Facts:** No payments processing claims; no footfall/reach analytics claims; no self-serve onboarding claims; no cities unless confirmed; customer is an acted story, not a real testimonial.
-- **Output Additions:** Include AI video prompts (shared base block + per shot prompts) in the package. Any engagement question goes in the social caption only.
+  3. **SINGLE SPOKEN CTA & COUNTING/PACING:** No viewer-aimed closing CTA or end-card row in the 35s script (5s end clip is added in post). Count dialogue words and calculate words/sec for **all 4 beats** using `python tools/check_script.py <draft.md> --strict` after every revision (never estimate or copy a count, and never claim `"verified"` without running the tool and showing its output). Every beat must stay at or under **2.0 words/second** (aim 1.6).
+  4. **CLAIM ACCURACY:** Only describe features in the brief (offers, calendar dates, categories, shop pin, discovery). Spoken numbers (price, distance, discount) must match the Clip exactly (prefer on-screen numbers). Never claim online is overpriced, footfall/sales/authenticity/ranking guarantees ("always first"), or "no return" policies. Flag any unverified product or reward claim (including reward recipient/eligibility) for a human — never invent the answer.
+  5. **METADATA HONESTY:** List any rule applied or failed in `"Notes & Compliance Check"`; any stated pacing rate (`<= X w/s`) must match actual per-beat numbers from `check_script.py`. Title must match the story. Revision number and PDF filename must agree. Say "no clock times, calendar dates only", not "no start/end times".
+  6. **CROSS-SCRIPT & VARIETY RULE:** Do not reuse the same arc (`problem > friend says download > open app > go to shop`), opening prop/setting, or character names (unless deliberate recurring cast) in consecutive scripts; rotate openings (shop side, app side, customer side, comparison). Check `refernces/used-lines.json` and avoid verbatim/near-duplicate lines (`>= 70%` similarity) and stock filler (*"Arey waah!"*, *"Yeh kya nayi cheez hai?"*, *"Bilkul madam!"*, *"Pack kar do!"*).
+  7. **SELF-CHECK BEFORE OUTPUT:** Check that every beat is visually/audibly feasible (count taps, cuts, ~1s time cards, overlays) and re-run `tools/check_script.py --strict`.
+- **Brand Mentions & Audio:** Speak `"meelTe"` aloud **3 to 4 times** in body dialogue (first by 10s), pronounced `"milday"`, written `"meelTe"`. Music ends cleanly at 35s with one short sting and hard cut to end clip; generated VO voice/loudness matches the end clip.
+- **Output Additions:** Include AI video prompts (shared base block + per-shot prompts, no end-card AI prompt) in the package. Caption may include a download line and engagement question; hashtags include city tags only for targeted cities.
 
 ## Procedure
 
@@ -119,11 +116,11 @@ Return a `video_script` object:
       "on_screen_text": "…"
     }
   ],
-  "caption": "…\n\n#meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness",
+  "caption": "…\n\n#meelTe #LocalDiscovery #ShopLocal #SupportLocal #LocalBusiness",
   "scene_table": "| Time | What we see | Dialogue | Phone screen |…",
   "cta_voiceover": "…",
   "alternate_hooks": ["…", "…"],
-  "duration_seconds": 40,
+  "duration_seconds": 35,
   "assembled_output": {
     "video_objective": "…",
     "target_audience": "…",

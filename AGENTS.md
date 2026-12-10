@@ -74,20 +74,21 @@ Each agent returns the object defined in its skill's Output contract, mirroring 
 | `script-qa` | `quality_review` |
 | `finalizer` | `FinalDeliverable` |
 
-### meelTe App Promotion Delivery Contract Override
+### meelTe App Promotion Delivery Contract Override (v3)
 
 For meelTe app promotion videos, the final deliverable `.md` script and its companion `.pdf` contain:
-1. Scene table: Time, What we see, Speaker and dialogue (total ~90 words; unique, natural dialogue avoiding boilerplate repetition across scripts), On-screen text, Phone screen (real app recording).
-2. AI Video Prompts:
+1. Header: `Duration: 35s script + 5s end clip (added in post)` and `meelTe` mention count (3–4 in body dialogue, first by 10s).
+2. 4-beat Scene table (`0–10s`, `10–20s`, `20–30s`, `30–35s`): Time, What we see, Speaker and dialogue (50–60 words total, max 2.0 words/sec per beat; no closing download VO or end-card row), On-screen text, Phone screen (real app recording; at least 3s clean hold on card in 10–20s).
+3. AI Video Prompts:
    - Shared base block (9:16 vertical, photorealistic, setting, fixed character descriptions).
-   - One prompt per generated shot.
+   - One prompt per generated shot (no end-card AI prompt).
    - Strict rule: No AI-generated text, logos, or app screens.
    - Platform AI disclosure labelling note.
-3. Voice and music notes (pronounce "meelTe" as "milday", clean silence under 35-40s end card VO).
-4. Caption with exact download line, optional caption question, and mandatory hashtags.
-5. Up to 3 alternate hooks (loud, problem-led, <= 8 words).
-6. Notes: Assumptions, brief replacements, and claims to verify.
-7. Appendix with research summary and improved prompt.
+4. Voice and music notes (pronounce "meelTe" as "milday", music ends cleanly at 35s with one short sting and hard cut to post-added 5s end clip; VO voice/loudness matches end clip).
+5. Caption with optional download line, optional caption question, and hashtags (core tags + city tags only for targeted cities).
+6. Up to 3 alternate hooks (<= 6 words, natural Hinglish, one consistent emotion, differing in angle).
+7. Notes & Compliance Check: Assumptions, brief replacements, claims to verify, and rules applied/failed.
+8. Appendix with research summary and improved prompt.
 
 The finalizer produces both the `.md` and verified `.pdf` print copy via `tools/md_to_pdf.py`. No video file is generated.
 

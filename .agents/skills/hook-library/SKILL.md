@@ -98,15 +98,15 @@ Return at least 30 `hooks` entries. Return exactly 5 `top_hooks`.
 
 > **Note on hook counts:** The stated count in the heading/summary must match the actual list of hooks exactly (e.g., if heading says 36 hooks, the list must have exactly 36 hooks).
 
-## meelTe App Promotion Rule Override
+## meelTe App Promotion Rule Override (v3)
 
 When writing hooks for a **meelTe app promotion video**:
-- **Selection restriction:** Recommend only loud, problem-led hooks that meet the meelTe promo requirement (8 words or fewer in everyday Hinglish; no greeting, logo intro, or slow setup).
-- **Right-sized library:** Generate **15–20 high-contrast, shop-specific problem hooks** rather than padding to 30–100 with near-duplicates. Check `refernces/used-lines.json` and ensure zero verbatim or near-duplicate (`>= 70%` similarity) hooks.
-- **Distinct alternate angles:** The 3 alternate hooks ("Other hook lines to test") must each attack a **different angle** (e.g., wasted/unsold stock, missed walk-in customer, timing/effort pain) rather than rewording the same line.
-- **Approved directions:** e.g., *"Arre! Saamaan pada-pada kharab ho raha hai!"*, *"Dukaan bhari hai, customer gayab!"*, *"Offer diya, par kisi ko pata hi nahi!"*.
+- **Selection restriction:** Recommend only hooks that meet v3 requirements (**6 words or fewer**, natural Hinglish, **one consistent emotion** — do not mix "shocked", "deadpan", and "stunned"; no greeting, logo intro, or slow setup).
+- **Right-sized library:** Generate **15–20 high-contrast, shop/category-specific hooks** rather than padding to 30–100 with near-duplicates. Check `refernces/used-lines.json` and ensure zero verbatim or near-duplicate (`>= 70%` similarity) hooks.
+- **Distinct alternate angles:** The 3 alternate hooks ("Other hook lines to test") must differ in **angle** (e.g., wasted/unsold stock, missed walk-in customer, effort/discovery pain), not just wording.
+- **Variety:** Rotate openings across shop side, app side, customer side, and comparison; do not open consecutive scripts with the same prop or setting.
 - **Visual pairing:** Pair with a strong visual reaction and short on-screen text. Show unsold but good stock, never spoiled goods.
-- **Top 5 & Recommendation:** Top recommendations must reflect these loud, relatable shopkeeper problems. Stated hook count must match the list.
+- **Top 5 & Recommendation:** Top recommendations must meet the <= 6 words and consistent-emotion rules. Stated hook count must match the list.
 
 ## Quality checklist
 

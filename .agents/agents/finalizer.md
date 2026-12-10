@@ -48,7 +48,7 @@ Refuse to finish unless `quality_review.verdict` is `pass` or `pass_with_notes`.
 3. Save `input-verbatim.md` with the unmodified user input at the request root.
 4. Save working drafts under `drafts/` as `research-v1.md`, `prompt-v1.md`, `hooks-v1.md`, `script-v1.md`, `visual-v1.md`. Never overwrite a revision.
 5. Write the final Markdown: `final/VID-YYYY-NNNN_script_vN_final.md`. Only one file in `final/` carries `_final.md`.
-6. That file contains, in order: hook; scene-by-scene table (`Time | What we see | Dialogue | Phone screen`); transitions, visuals and on-screen text; CTA voiceover and ending; caption and mandatory hashtags; alternate hooks; appendix with the research summary; appendix with the improved prompt; and a short meta block with verdict, revision round, `known_limitations`, and the companion PDF filename.
+6. That file contains, in order: header (with `Duration: 35s script + 5s end clip (added in post)` and `meelTe` mention count for promos); hook; scene-by-scene table (`Time | What we see | Dialogue | Phone screen`); transitions, visuals and on-screen text (plus AI video prompts with no end-card prompt for promos); voice and music notes; caption and hashtags (city tags only for targeted cities); alternate hooks; `Notes & Compliance Check`; appendix with the research summary; appendix with the improved prompt; and a short meta block with verdict, revision round, `known_limitations`, and the companion PDF filename.
 7. Save each review as `reviews/vN.review.json` for the evidence trail.
 8. Generate the PDF from that exact `.md`, using the same basename. Ask to run:
 

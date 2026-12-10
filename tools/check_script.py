@@ -1,4 +1,4 @@
-"""Count dialogue words, check beat pacing (<= 2.25 w/s), and verify meelTe script rules.
+"""Count dialogue words, check beat pacing (<= 2.0 w/s), and verify meelTe v3 script rules.
 
 Usage:
     python tools/check_script.py <script.md> [--used-lines refernces/used-lines.json] [--json]
@@ -11,9 +11,11 @@ import re
 import sys
 from pathlib import Path
 
-MAX_WORDS_PER_SEC = 2.25
-TARGET_DURATION_S = 40.0
-MAX_TOTAL_WORDS = 90
+MAX_WORDS_PER_SEC = 2.0
+TARGET_DURATION_S = 35.0
+TARGET_BEAT_COUNT = 4
+MAX_TOTAL_WORDS = 60
+MAX_FINAL_BEAT_WORDS = 8
 NEAR_DUPLICATE_THRESHOLD = 0.70
 FIRST_MEELTE_DEADLINE_S = 10.0
 MIN_MEELTE_MENTIONS = 3
@@ -23,9 +25,6 @@ MANDATORY_HASHTAGS = (
     "#meelTe",
     "#LocalDiscovery",
     "#ShopLocal",
-    "#Bengaluru",
-    "#Ranchi",
-    "#Gaya",
     "#SupportLocal",
     "#LocalBusiness",
 )
@@ -165,7 +164,7 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
     contiguous_ok = len(beats) > 0 and len(timeline_gaps) == 0
 
     missing_hashtags = [tag for tag in MANDATORY_HASHTAGS if tag not in md_text]
-    closing_vo_ok = EXACT_CLOSING_VO in md_text
+    closing_vo_in_beats = any(b["is_exact_closing_vo"] for b in beats)
     bad_brand_casings = sorted(set(BAD_BRAND_CASING_RE.findall(md_text)))
 
     clock_time_warnings = []
@@ -212,7 +211,8 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
             )
 
     secondary_cta_patterns = (
-        r"\bdownload\s+(?:the|meelte|now|karo|kijiye)\b",
+        r"\bdownload\s+the\s+meelte\s+app\b",
+        r"\bnow\s+available\s+on\s+play\s+store\b",
         r"\bshare\s+k(?:ar|aro|ijiye)\b",
         r"\bfollow\b",
         r"\bsubscribe\b",
@@ -221,7 +221,7 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
         r"\bcoins?\s+kamao\b",
     )
     secondary_cta_warnings = []
-    for b in beats[:-1]:
+    for b in beats:
         norm_spoken = normalize_line(b["spoken"])
         for pat in secondary_cta_patterns:
             if re.search(pat, norm_spoken, re.IGNORECASE):
@@ -281,14 +281,22 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
                 filler_hits.append({"time": b["time"], "phrase": phrase, "line": b["spoken"]})
 
     overpacked = [b for b in beats if not b["pacing_ok"]]
+    beat_count_ok = len(beats) == TARGET_BEAT_COUNT
     duration_ok = abs(total_duration - TARGET_DURATION_S) < 0.01
     total_words_ok = total_words <= MAX_TOTAL_WORDS
+    final_beat_words_ok = not beats or beats[-1]["words"] <= MAX_FINAL_BEAT_WORDS
     meelte_count_ok = MIN_MEELTE_MENTIONS <= meelte_total <= MAX_MEELTE_MENTIONS
     strict_failures = []
+    if not beat_count_ok:
+        strict_failures.append(f"beat_count {len(beats)} != {TARGET_BEAT_COUNT}")
     if not duration_ok:
         strict_failures.append(f"duration {total_duration}s != {TARGET_DURATION_S}s")
     if not total_words_ok:
         strict_failures.append(f"total_words {total_words} > {MAX_TOTAL_WORDS}")
+    if not final_beat_words_ok:
+        strict_failures.append(
+            f"final beat words {beats[-1]['words']} > {MAX_FINAL_BEAT_WORDS}"
+        )
     if claimed_words is not None and claimed_words != total_words:
         strict_failures.append(f"claimed_words {claimed_words} != actual {total_words}")
     if not claimed_wps_ok:
@@ -298,15 +306,15 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
     if overpacked:
         strict_failures.append(f"{len(overpacked)} overpacked beat(s)")
     if secondary_cta_warnings:
-        strict_failures.append(f"{len(secondary_cta_warnings)} secondary spoken CTA(s) in non-closing beat")
+        strict_failures.append(f"{len(secondary_cta_warnings)} secondary spoken CTA(s) in body beats")
     if not contiguous_ok:
         strict_failures.append("non-contiguous beat timeline")
     if not meelte_count_ok:
         strict_failures.append(f"meelTe mentions {meelte_total} not in {MIN_MEELTE_MENTIONS}-{MAX_MEELTE_MENTIONS}")
     if not first_meelte_ok:
         strict_failures.append(f"first meelTe mention not before {FIRST_MEELTE_DEADLINE_S}s")
-    if not closing_vo_ok:
-        strict_failures.append("exact closing VO missing")
+    if closing_vo_in_beats:
+        strict_failures.append("closing VO / end-card row must not be in the 35s beat table")
     if missing_hashtags:
         strict_failures.append(f"missing hashtags: {', '.join(missing_hashtags)}")
     if bad_brand_casings:
@@ -323,12 +331,15 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
     return {
         "file": str(md_path),
         "beat_count": len(beats),
+        "target_beat_count": TARGET_BEAT_COUNT,
+        "beat_count_ok": beat_count_ok,
         "total_duration_s": total_duration,
         "target_duration_s": TARGET_DURATION_S,
         "duration_ok": duration_ok,
         "total_words": total_words,
         "max_total_words": MAX_TOTAL_WORDS,
         "total_words_ok": total_words_ok,
+        "final_beat_words_ok": final_beat_words_ok,
         "claimed_words": claimed_words,
         "claimed_matches_actual": (claimed_words == total_words)
         if claimed_words is not None
@@ -344,7 +355,7 @@ def check_script(md_path: Path, used_lines_path: Path | None = None) -> dict:
         "meelte_count_ok": meelte_count_ok,
         "first_meelte_beat": first_meelte_beat,
         "first_meelte_ok": first_meelte_ok,
-        "closing_vo_ok": closing_vo_ok,
+        "closing_vo_in_beats": closing_vo_in_beats,
         "missing_hashtags": missing_hashtags,
         "bad_brand_casings": bad_brand_casings,
         "clock_time_warnings": clock_time_warnings,
@@ -376,7 +387,7 @@ def append_used_lines(md_path: Path, used_lines_path: Path, beats: list[dict]) -
         alt_hooks = [q.strip() for q in QUOTED_RE.findall(alt_m.group(1)) if q.strip()]
 
     key_lines: list[str] = []
-    for b in beats[:-1]:
+    for b in beats:
         for q in QUOTED_RE.findall(f'"{b["spoken"]}"'):
             if q.strip():
                 key_lines.append(q.strip())
@@ -436,6 +447,7 @@ def main() -> int:
     print(f"File: {result['file']}")
     print(
         f"Duration: {result['total_duration_s']}s (target {result['target_duration_s']}s, ok={result['duration_ok']}) | "
+        f"Beats: {result['beat_count']} (target {result['target_beat_count']}, ok={result['beat_count_ok']}) | "
         f"Actual words: {result['total_words']} (max {result['max_total_words']}, ok={result['total_words_ok']}) | "
         f"Claimed: {result['claimed_words']} "
         f"(match={result['claimed_matches_actual']})"
@@ -470,8 +482,10 @@ def main() -> int:
         print(f"Missing mandatory hashtags: {', '.join(result['missing_hashtags'])}")
     if result["bad_brand_casings"]:
         print(f"Bad brand casing: {', '.join(result['bad_brand_casings'])}")
-    if not result["closing_vo_ok"]:
-        print("Missing exact closing VO.")
+    if result["closing_vo_in_beats"]:
+        print("Closing VO / end-card row found in beat table (added in post; remove from 35s script).")
+    if not result["final_beat_words_ok"]:
+        print(f"Final beat exceeds {MAX_FINAL_BEAT_WORDS} spoken words.")
     if result["clock_time_warnings"]:
         print(f"Clock time warnings: {', '.join(result['clock_time_warnings'])}")
     if not result["claimed_wps_ok"]:

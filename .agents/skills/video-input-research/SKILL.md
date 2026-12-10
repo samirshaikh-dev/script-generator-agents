@@ -48,7 +48,7 @@ Return a `research_summary` object:
   "tone": "…",
   "key_message": "…",
   "missing_details": [
-    { "field": "duration", "status": "assumed", "value": "40s", "reason": "house default for target reel length" },
+    { "field": "duration", "status": "assumed", "value": "35s + 5s end clip (added in post)", "reason": "v3 meelTe promo default (35s script, 4 beats)" },
     { "field": "discount", "status": "needs_user_input", "value": null, "reason": "price claim cannot be invented" }
   ],
   "scene_context": {

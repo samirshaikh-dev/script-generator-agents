@@ -320,7 +320,7 @@
     ],
     "caption_rules": [
       "Write like a neighbour, not a marketing team.",
-      "Include the mandatory hashtag set verbatim, with #meelTe in the correct casing.",
+      "Include the core hashtag set verbatim (#meelTe #LocalDiscovery #ShopLocal #SupportLocal #LocalBusiness), plus city tags only for targeted cities, with #meelTe in the correct casing.",
       "Never add a price, offer, discount, deadline, or result that is not in the brief."
     ],
     "on_screen_text_rules": [
@@ -343,12 +343,10 @@
       "#meelTe",
       "#LocalDiscovery",
       "#ShopLocal",
-      "#Bengaluru",
-      "#Ranchi",
-      "#Gaya",
       "#SupportLocal",
       "#LocalBusiness"
     ],
+    "city_hashtags_note": "Add city tags (#Bengaluru, #Ranchi, #Gaya, etc.) only for targeted cities.",
     "format_reference": "refernces/test Script.md for the house scene table; req.txt section 6 for the 11 output items.",
     "integrity_rule": "This block inherits brand.name_rules and never overrides them."
   }

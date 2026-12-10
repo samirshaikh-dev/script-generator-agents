@@ -95,22 +95,20 @@ Before issuing `pass`, run the **4-Gate Dialogue Validation** against the brief 
 1. **Objective & Continuity Gate:** Check every line against the previous line, next line, speaker's emotion, scene objective, and known information. Direct questions/requests must be answered before punchlines or beat transitions.
 2. **Audience & Natural Speech Gate:** Complete, everyday Hinglish that this character would actually say (no clipped endings, no redundant setting words, no stiff translated English, zero stock filler).
 3. **POV & Single-CTA Gate:** Voiceover speaker/pronouns must match who performs the on-screen action. Only the approved closing CTA may address the viewer (no mid-video viewer slogans).
-4. **Product Claims & Timing Gate:** Any unverified claim (including reward recipient/eligibility) must be flagged for a human — never invented. Run `python tools/check_script.py <script.md> --strict` on **every** beat including the closing VO (`40.0s`, `<= 90` words, `<= 2.25 w/s` per beat, prose pacing claims match actuals, exact closing VO, mandatory hashtags, zero verbatim/`>= 70%` duplicates). If an exact required VO exceeds `2.25 w/s`, flag the timing conflict and propose adjusted beat timings keeping total `40.0s`.
+4. **Product Claims & Timing Gate:** Any unverified claim (including reward recipient/eligibility) must be flagged for a human — never invented. Run `python tools/check_script.py <script.md> --strict` on **all 4 body beats** (`35.0s` total, `<= 60` words, `<= 2.0 w/s` per beat, `<= 8` words in `30–35s`, `meelTe` 3–4 times with first by `10s`, no closing VO/end-card row in the beat table, prose pacing claims match actuals, core hashtags + targeted city tags only, zero verbatim/`>= 70%` duplicates).
 
-For meelTe app promotion videos, run this **REVIEW CHECK** and fail the script (`revise` — never mark as `pass` or `pass_with_notes`) if ANY answer is NO:
-- [ ] Before a character first opens meelTe, is there a download line or install shot showing how they got it, and before any character mentions or acts on something from meelTe, is there a shot showing them opening the app and seeing it? (Missing either means `revise` / `fail`.)
-- [ ] Is every named item seen or heard established before a character names it, does any shop name in Clip B/K/J match the signboard letter-for-letter (checked on web/Maps/Justdial not to be a real business), and are Clip offers/shop names marked `'Representative offer'` or live in the app?
-- [ ] Is every UI element shown in Clip footage (a heart tap, a badge) paid off later in the video or cut, and is seasonal fit checked against the posting date?
-- [ ] Does every new object, concept, step, or use of meelTe have an earlier setup?
-- [ ] Does every line acknowledge the previous line, answer direct questions/requests, and match the speaker's POV?
-- [ ] Is there a time bridge (e.g., *"Agle din"*, *"Thodi der baad"*, spoken bridge, or visible discovery action) before the result scene, and does the result come after the causing action?
-- [ ] Does the customer's reason for acting match what was created (same offer noun) without redundant setting words?
-- [ ] Did `tools/check_script.py --strict` run after the final edit, and do all beats (including closing VO), total word counts, and prose pacing claims match its actual output?
-- [ ] Is every beat within **~2.25 words/second** (or is an exact-VO timing conflict flagged with proposed beat timings keeping total 40s)?
-- [ ] Does the title match the story, and is the closing VO the ONLY spoken CTA addressing the viewer?
-- [ ] Does every compliance line refer to something actually in the file (no "36 hooks" check without a 36-hook list; wording says "no clock times, calendar dates only")?
-- [ ] Are the hook, alternate hooks, and key lines new compared with `refernces/used-lines.json` (zero verbatim or `>= 70%` near-duplicate lines, and zero flagged filler phrases)?
-- [ ] Do duration (40s), hook rules (loud, relatable Hinglish problem, <= 8 words), `meelTe` mention count (3–4, first by 10s), product-fact accuracy (dates only, no stock/payment/footfall claims, unverified reward recipient flagged), religion-neutrality, and the exact closing voiceover (*"Download the meelTe app. Now available on Play Store and App Store."*) still match requirements?
+For meelTe app promotion videos (v3), run this **REVIEW CHECK** and fail the script (`revise` / `fail` — never mark as `pass` or `pass_with_notes`) if ANY answer is NO:
+- [ ] **Install gap:** Before a character first opens meelTe, is there a download line or install shot showing how they got it, then an icon-tap shot showing them opening it?
+- [ ] **Establishment:** Is every named item seen or heard established before a character names it?
+- [ ] **Clip UI payoff:** Is every UI element shown in Clip footage (heart tap, badge, price) paid off later in the video or removed from the script?
+- [ ] **Shop name match:** Does any shop name in a Clip match the signboard letter-for-letter, and was web, Google Maps, and Justdial searched to confirm it is not a real business (and avoids sounding like another trade)?
+- [ ] **Representative offers:** Are Clip offers/shop names either live in the app or marked `"Representative offer"` on screen, with the caption not claiming a test offer as a real, current deal?
+- [ ] **Seasonal fit:** Was the planned posting date checked so no seasonal product is pitched out of season?
+- [ ] **Emotional payoff:** Does the final `30–35s` beat resolve the hook's problem (relief, comfort, trust) rather than just showing arrival, and stay `<= 8` spoken words (or reaction only)?
+- [ ] Does every new object, concept, step, or use of meelTe have an earlier setup, and does every line acknowledge the previous line, answer direct questions/requests, and match the speaker's POV?
+- [ ] Did `tools/check_script.py --strict` run after the final edit, and do header (`Duration: 35s script + 5s end clip (added in post)` and `meelTe` count), 4-beat table (`0–10s`, `10–20s`, `20–30s`, `30–35s`), total words (`50–60`, max 60), beat `w/s` (`<= 2.0 w/s`), and prose pacing claims match its output?
+- [ ] Is there NO closing download voiceover, NO end-card row, and NO end-card AI prompt in the script?
+- [ ] Are hook (`<= 6` words, natural Hinglish, one consistent emotion), alternate hooks (differing in angle, not just wording), variety (no consecutive arc/prop/opening reuse), phone screens (real recordings only, >= 3s clean hold in `10–20s`, generic mock UI with no third-party brand), spoken numbers (matching Clip), product facts (dates only, no online-overpriced / footfall / sales / authenticity / ranking-"always first" / "no return" claims), city hashtags (targeted cities only), `"Notes & Compliance Check"`, and `refernces/used-lines.json` duplicate checks all passing?
 
 On failure: name the problem, the beat, and a suggested fix line. Do not mark as `pass`.
 

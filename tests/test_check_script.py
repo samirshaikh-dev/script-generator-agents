@@ -12,24 +12,24 @@ sys.path.insert(0, str(ROOT / "tools"))
 import check_script  # noqa: E402
 
 
-VALID_40S_SCRIPT = """# Bakery Tray — Video Script (meelTe App Promotion)
+VALID_35S_SCRIPT = """# Bakery Tray — Video Script (meelTe App Promotion)
 
-Total dialogue word count: **76 words**
+Duration: 35s script + 5s end clip (added in post)
+meelTe mentions: 3 (first at 0–10s)
+Total dialogue word count: **40 words**
 
 | Time | What we see | Dialogue | Phone screen |
 | --- | --- | --- | --- |
-| **0–3s** | Baker stares at a full tray. | **Suresh:** "Shaam ho gayi, tray bhari hai!" | None |
-| **3–10s** | Daughter nudges him. | **Meera:** "Papa, cream rolls meelTe pe daalo na."<br>**Suresh:** "Phone pe kaun dimaag lagaye?" | None |
-| **10–17s** | Meera points outside. | **Meera:** "Bas do tap. Gali ke bahar wale bhi meelTe app pe offer dekh lenge." | None |
-| **17–26s** | Real app recording. | **Suresh (VO):** "Original rate, offer rate, aur aaj se Sunday ki date... arey, chai thandi hone se pehle ho gaya!" | Clip K |
-| **26–35s** | Customer walks in. | **Ankit:** "Bhaiya, meelTe wala evening cream roll offer abhi hai kya? Char pack kar do." | Deal card |
-| **35–40s** | Branded end card. | **Voiceover (Exact):** "Download the meelTe app. Now available on Play Store and App Store." | End card |
+| **0–10s** | Baker stares at a full tray. Daughter shows him meelTe. | **Suresh:** "Shaam ho gayi, tray bhari hai!"<br>**Meera:** "Papa, meelTe download karo aur cream rolls daalo." | None |
+| **10–20s** | Suresh taps the meelTe icon. Real Clip K holds cleanly on screen. | **Suresh:** "meelTe khol liya, ab dates daal deta hoon." | Clip K |
+| **20–30s** | Customer walks in after spotting the offer on meelTe. | **Ankit:** "Bhaiya, meelTe wala cream roll offer abhi hai kya?"<br>**Suresh:** "Haan ji, bilkul!" | Deal card |
+| **30–35s** | Suresh smiles as the tray clears out. | **Suresh:** "Shaam ko bhi counter chal gaya!" | None |
 
 ## 9. Other Hook Lines to Test
 
 1. "Tray bhari hai, par counter khaali hai!"
 
-#meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness
+#meelTe #LocalDiscovery #ShopLocal #Bengaluru #SupportLocal #LocalBusiness
 """
 
 
@@ -46,43 +46,45 @@ class TestCheckScript(unittest.TestCase):
         p.write_text(content, encoding="utf-8")
         return p
 
-    def test_valid_40s_script_passes_strict(self) -> None:
-        md = self.write_md("VID-2026-9999_script_v1_final.md", VALID_40S_SCRIPT)
-        used = self.write_md("used.json", json.dumps({"scripts": []}))
-        res = check_script.check_script(md, used)
-        self.assertTrue(res["duration_ok"])
-        self.assertTrue(res["total_words_ok"])
-        self.assertTrue(res["contiguous_ok"])
-        self.assertTrue(res["meelte_count_ok"])
-        self.assertTrue(res["first_meelte_ok"])
-        self.assertTrue(res["closing_vo_ok"])
-        self.assertEqual(res["missing_hashtags"], [])
-        self.assertEqual(res["bad_brand_casings"], [])
-        self.assertEqual(res["clock_time_warnings"], [])
-        self.assertEqual(len(res["overpacked_beats"]), 1)
-        self.assertEqual(res["overpacked_beats"][0]["time"], "35–40s")
-        self.assertEqual(len(res["timing_conflicts"]), 1)
-        # Note: "pack kar do" is in VALID_40S_SCRIPT beat 26-35s, so let's verify filler detection works
-        self.assertEqual(len(res["filler_phrases"]), 1)
-
-    def test_strict_clean_without_filler(self) -> None:
-        clean = (
-            VALID_40S_SCRIPT
-            .replace("Char pack kar do.", "Char de do bhaiya.")
-            .replace("**26–35s**", "**26–34s**")
-            .replace("**35–40s**", "**34–40s**")
-        )
-        md = self.write_md("VID-2026-9998_script_v1_final.md", clean)
+    def test_valid_35s_script_passes_strict(self) -> None:
+        md = self.write_md("VID-2026-9999_script_v1_final.md", VALID_35S_SCRIPT)
         used = self.write_md("used.json", json.dumps({"scripts": []}))
         res = check_script.check_script(md, used)
         self.assertTrue(res["strict_ok"], f"Unexpected strict failures: {res['strict_failures']}")
+        self.assertTrue(res["duration_ok"])
+        self.assertTrue(res["beat_count_ok"])
+        self.assertEqual(res["beat_count"], 4)
+        self.assertTrue(res["total_words_ok"])
+        self.assertTrue(res["final_beat_words_ok"])
+        self.assertTrue(res["contiguous_ok"])
+        self.assertTrue(res["meelte_count_ok"])
+        self.assertTrue(res["first_meelte_ok"])
+        self.assertFalse(res["closing_vo_in_beats"])
+        self.assertEqual(res["missing_hashtags"], [])
+        self.assertEqual(res["bad_brand_casings"], [])
+        self.assertEqual(res["clock_time_warnings"], [])
+        self.assertEqual(res["overpacked_beats"], [])
+
+    def test_rejects_closing_vo_row_and_over_8_words_in_final_beat(self) -> None:
+        bad = (
+            VALID_35S_SCRIPT
+            .replace(
+                '**Suresh:** "Shaam ko bhi counter chal gaya!"',
+                '**Voiceover:** "Download the meelTe app. Now available on Play Store and App Store."',
+            )
+        )
+        md = self.write_md("VID-2026-9998_script_v1_final.md", bad)
+        res = check_script.check_script(md, None)
+        self.assertTrue(res["closing_vo_in_beats"])
+        self.assertFalse(res["final_beat_words_ok"])
+        self.assertFalse(res["strict_ok"])
 
     def test_detects_timeline_gap_and_bad_casing_and_clock_time(self) -> None:
         broken = (
-            VALID_40S_SCRIPT
-            .replace("**10–17s**", "**11–17s**")
-            .replace("meelTe app", "Meelte app")
-            .replace("Sunday ki date", "5:00 PM tak")
+            VALID_35S_SCRIPT
+            .replace("**10–20s**", "**11–20s**")
+            .replace("meelTe khol liya", "Meelte khol liya")
+            .replace("ab dates daal deta hoon", "5:00 PM tak daal deta hoon")
         )
         md = self.write_md("broken.md", broken)
         res = check_script.check_script(md, None)
@@ -92,8 +94,7 @@ class TestCheckScript(unittest.TestCase):
         self.assertFalse(res["strict_ok"])
 
     def test_detects_near_duplicate_and_append_preserves_metadata(self) -> None:
-        clean = VALID_40S_SCRIPT.replace("Char pack kar do.", "Char de do bhaiya.")
-        md = self.write_md("VID-2026-9997_script_v1_final.md", clean)
+        md = self.write_md("VID-2026-9997_script_v1_final.md", VALID_35S_SCRIPT)
         used = self.write_md(
             "used.json",
             json.dumps(
@@ -104,7 +105,7 @@ class TestCheckScript(unittest.TestCase):
                             "hooks": [],
                             "alternate_hooks": [],
                             "key_lines": [
-                                "Papa, shaam ke cream rolls meelTe pe daal do!"
+                                "Papa, meelTe download karo aur cream rolls daal do!"
                             ],
                         },
                         {
