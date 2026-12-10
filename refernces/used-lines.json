@@ -232,18 +232,6 @@
       ]
     },
     {
-      "request_id": "VID-2026-0016",
-      "title": "Discount Dhamaka — Video Script",
-      "hooks": [],
-      "alternate_hooks": [],
-      "key_lines": [
-        "Fan ₹2,995?! Bhai, budget nahi hai.",
-        "Budget tight hai? Toh meelTe pe bagal ki dukaan check karo!",
-        "₹2,150 mein 28% OFF?! Aur bas 2.5 km door! Main chala lene!",
-        "Deals around the corner. meelTe."
-      ]
-    },
-    {
       "request_id": "VID-2026-0017",
       "title": "Filter Magic — Video Script",
       "hooks": [],
@@ -425,6 +413,18 @@
         "Gali ke bahar wale bhi meelTe app pe local offers check karte hain.",
         "Bada discount daala, do din ki date set ki... bas itne mein clearance offer taiyaar!",
         "Harish ji, meelTe feed pe yeh clearance offer abhi dekha—paanchon dabbe milenge? Aakhri paanch piece saaf! Shelf khali!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0016",
+      "title": "Discount Dhamaka — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [],
+      "key_lines": [
+        "Fan ₹2,995?! Bhai, budget nahi hai. Itni garmi! meelTe download kar—paas ke fan offers milenge.",
+        "meelTe khol liya... dekhte hain paas mein kya offer hai!",
+        "Chalo, paas hi toh hai! Tez Hawa Fan Corner pe meelTe wala fan ₹2,150 mein mil gaya!",
+        "Ahh... meelTe ki wajah se ekdum thandak!"
       ]
     }
   ]
