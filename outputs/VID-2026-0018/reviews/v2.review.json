@@ -1,0 +1,39 @@
+{
+  "request_id": "VID-2026-0018",
+  "version": "v2",
+  "verdict": "pass",
+  "issues": [],
+  "checks_passed": [
+    "intent_preserved: verbatim 'Yahan milega kahan?', Clip B 'Search ads' + distance, 10-minute return, 'Wah!', and 'Maa ka order, 10 minute mein. meelTe.' in caption all preserved",
+    "structure_v3: Header states '35s script + 5s end clip (added in post)', 4 beats (0-10s, 10-20s, 20-30s, 30-35s), no closing download VO, no end-card row, no end-card AI prompt",
+    "pacing_and_word_budget: 37 words total (<= 60 max), every beat <= 1.50 w/s (<= 2.0 w/s limit), 30-35s beat has 5 words (<= 8 words), 6s clean hold in 14-20s (>= 3s)",
+    "brand_mentions_and_casing: 4 spoken 'meelTe' mentions (first at 0-10s), spelled 'meelTe' everywhere, pronunciation noted as 'milday'",
+    "hard_fail_install_gap: Ananya's 'meelTe download kar, paas mein milega!' in 0-10s precedes Kabir's icon tap in 10-20s",
+    "hard_fail_establishment: Both 'kheer' (visual + spoken) and 'kesar' (spoken) established in 0-3s before Kabir searches 'Kesar' in 10-20s",
+    "hard_fail_clip_ui_payoff: Clip B UI elements ('Search ads', 'Kesar', Naya Mod Kirana, 200m) all paid off in 20-35s with no un-paid-off taps/badges",
+    "hard_fail_shop_name_and_religion_neutrality: Religion-neutral 'Naya Mod Kirana' matches Clip B and 20-30s signboard; customer-shopkeeper exchange shown; shop name not read aloud; target-city Google Maps check noted in Known limitations",
+    "hard_fail_representative_offers: Clip B specifies legible 'Representative offer' (>= 1.5s) and caption does not claim a live deal",
+    "hard_fail_seasonal_fit: Kesar kheer is seasonally appropriate for December 2026 winter",
+    "hard_fail_emotional_payoff: 30-35s resolves urgent errand with Sunita's warm relief ('Wah! meelTe se itni jaldi!')",
+    "hook_and_alternates: 6-word Hinglish hook with consistent urgent emotion; 3 alternate hooks (5 words each) differ in angle",
+    "audio_and_voice: Music ends cleanly at 35.0s with one short sting and hard cut to post-added 5s end clip; VO loudness/voice match noted",
+    "ai_video_prompts: Shared base block (9:16, photorealistic, settings, fixed character descriptions) + per-shot prompts (1A, 1B, 2, 3, 4); no AI text/logos/app screens; platform AI disclosure note included",
+    "caption_and_hashtags: Core hashtags (#meelTe #LocalDiscovery #ShopLocal #SupportLocal #LocalBusiness) present verbatim; no hardcoded city tags; engagement question included",
+    "used_lines_uniqueness: Only match in refernces/used-lines.json is 'Yahan milega kahan?' under VID-2026-0018 itself; zero duplicates against any other VID-2026-* script"
+  ],
+  "check_script_summary": {
+    "command": "python tools/check_script.py outputs/VID-2026-0018/drafts/script-v2.md --used-lines refernces/used-lines.json --strict",
+    "duration_s": 35.0,
+    "beats": 4,
+    "actual_words": 37,
+    "claimed_words": 37,
+    "meelte_mentions": 4,
+    "first_mention_beat": "0-10s",
+    "beat_rates_wps": {
+      "0-10s": "15w / 10.0s = 1.50 w/s [OK]",
+      "10-20s": "6w / 10.0s = 0.60 w/s [OK]",
+      "20-30s": "11w / 10.0s = 1.10 w/s [OK]",
+      "30-35s": "5w / 5.0s = 1.00 w/s [OK]"
+    }
+  }
+}

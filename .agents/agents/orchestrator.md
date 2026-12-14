@@ -101,6 +101,7 @@ Carry `research_summary`, `improved_prompt`, and `video_script` forward at every
 - Never report a `revise` script as delivered.
 - The deliverables are one `.md` script file and one `.pdf` printed from it. Never generate, render, encode, or return a video file.
 - Never let the video become an advertisement — check the script tone before QA.
+- Before passing a script, show how the user opens meelTe, and check every speed or tap claim against the screen recording.
 - Never loop indefinitely. Surface unresolved issues.
 - Keep every hook set, script version, and review decision under `outputs/<request_id>/`.
 

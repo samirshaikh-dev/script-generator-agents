@@ -3,221 +3,151 @@
 | Field | Value |
 |---|---|
 | Request ID | VID-2026-0017 |
-| Duration | 25 seconds |
-| Platform | Short-form vertical (9:16 Instagram Reels / YouTube Shorts) |
-| Language | Hinglish dialogue/VO, English CTA |
+| Duration | 35s script + 5s end clip (added in post) |
+| Platform | Short-form vertical (9:16, Instagram Reels / YouTube Shorts) |
+| Language | Hinglish dialogue/VO, Hinglish on-screen text |
+| `meelTe` mentions (body dialogue) | 3 (first in 0–10s) |
+| Total dialogue word count | **39 words** (max 2.0 words/sec per beat) |
 | Deliverable type | `script_md` + `script_pdf` — this `.md` and its print copy |
 | Video generated | No |
-| Verdict | `pass` |
-| Revision round | 1 |
-| Known limitations | City tags follow the house caption convention. Distance and pharmacy names are illustrative search UI elements from input. |
+| Verdict | `pass_with_notes` (pending human confirmation that ready-made end clip matches exact CTA) |
+| Revision round | 2 (rewritten after review feedback) |
+| Known limitations | Distance (`1.5 km`), pharmacy name (`Sanjeevani Medicos`), and `350m` result are illustrative details carried from the input/prompt; confirm in-app category label matches `Pharmacy & Medical`. Confirm ready-made 5s end clip audio/text exactly matches the CTA. |
 
 ---
 
 ## 1. Video objective
 
-**Promote meelTe App Features (Objective 1), Create Awareness (Objective 4), and Drive Local Participation (Objective 5).** Address the common consumer headache of discovery feed clutter when searching for critical essentials under time pressure. Showcase meelTe's hyper-local filtering mechanism (custom radius and category selection), proving that users can eliminate visual noise with two taps and immediately connect with nearby verified services like pharmacies.
+**Promote meelTe app features (Objective 1), create awareness (Objective 4), and drive local participation (Objective 5).** Show how meelTe Filters help a user cut through an unfiltered "everything nearby" feed in an urgent moment and quickly find a nearby pharmacy.
 
 ---
 
 ## 2. Target audience
 
-Urban smartphone users, working professionals, homemakers, caregivers, and families (20–45) who value speed, efficiency, and clarity when sourcing emergency supplies, daily necessities, or specialized local services.
+Urban smartphone users, working professionals, homemakers, caregivers, and families (20–45) who need nearby essentials fast and do not want to scroll through unrelated listings.
 
 ---
 
-## 3. Hook (0–3s) — selected verbatim
+## 3. Hook (2–5s) — selected verbatim
 
 A woman needs a pharmacy fast, but her feed is full of plant shops. "Mujhe dawai chahiye, gamla nahi."
 
-**On-screen text:** "Dawai chahiye, gamla nahi! 🤦‍♀️🌿"
+**On-screen text:** `Dawai chahiye, gamla nahi!`
+
+**Setup timing (inside 0–10s beat):** 0–1s empty medicine strip in hand; 1–2s taps the meelTe app icon; 2–5s unfiltered mixed nearby feed shows mostly plant/nursery posts and the hook lands.
 
 ---
 
 ## 4. Complete ready-to-record script — scene by scene
 
-| Time | What we see | Dialogue | Phone screen |
-| --- | --- | --- | --- |
-| 0-3s | Ananya rubs her temple in mild distress, looking frantically at her smartphone screen on her living room couch. On her phone display, bright ceramic pots, bonsai plants, and nursery flowers scroll past one after another. She groans in comic exasperation. | **Ananya:** "Mujhe dawai chahiye, gamla nahi!" | None *(Ananya rubbing temple, looking frustrated at phone)* |
-| 3-10s | Ananya taps the filter icon on meelTe. A sleek filter sheet slides up from the bottom of the screen. She enters "1.5 km" into the max distance box, checks the box for "Pharmacy & Medical", and taps the vibrant "Apply Filters" button. | **VO:** "Toh filter lagao na boss! Sirf 2 taps." | **Clip G** — The Filters sheet with distance box and category checkboxes, then Apply Filters. |
-| 10-18s | The screen refreshes with a snappy swipe animation. All irrelevant plant listings vanish instantly, replaced by verified nearby pharmacies ("Sanjeevani Medicos • 350m away • Open Now"). Ananya smiles in genuine relief, grabs her tote bag, and stands up to head out. | **Ananya:** "Aah, perfect! Bas 350 meter door hai, abhi aayi leke!" | None *(Clean filtered feed showing nearby pharmacy; Ananya standing up relieved)* |
-| 18-25s | Fast tracking shot of Ananya opening her apartment door with confident energy. Smooth cut to official meelTe branded end card (purple background, orange accent pill button). Background audio cuts to silence for the CTA voiceover. | **VO:** "Only what you need, only near you. meelTe." | None *(meelTe official end card)* |
-
----
-
-## 5. Transitions, visuals and on-screen text
-
-| Time | Shot / angle | Expression / delivery | Transition | On-screen text |
+| Time | What we see | Speaker and dialogue | On-screen text | Phone screen |
 |---|---|---|---|---|
-| 0-3s | Medium close-up, eye level on Ananya massaging temple while staring at phone | Comedic distress, headache irritation, relatable bewilderment | Hard fast cut to phone screen | "Dawai chahiye, gamla nahi! 🤦‍♀️🌿" |
-| 3-10s | Macro phone screen insert on Clip G, showing smooth finger taps on distance, category, and Apply Filters | Concentrated focus, swift problem-solving. Warm, conversational voiceover tone | Snappy swipe transition as feed refreshes | "Filters: 1.5 km • Pharmacy & Medical 📍" |
-| 10-18s | Medium shot tracking Ananya grabbing keys and bag, standing up with renewed purpose | Radiant relief, energized confidence. Cheerful, natural spoken delivery | Match cut stepping through doorway | "Clean Feed • 350m Away! ✨" |
-| 18-25s | Tracking shot of Ananya stepping outside, cutting cleanly to static official meelTe branded end card | Confident stride. Clear, crisp, authoritative voiceover delivery | Clean hold to fade out | "Only what you need, only near you. meelTe." |
+| 0–10s | **0–1s:** Ananya sits on her sofa with a headache, holding an empty medicine strip. **1–2s:** She taps the **meelTe** app icon (real screen recording insert). **2–5s:** The unfiltered "everything nearby" feed opens, showing mixed categories with lots of plant/nursery posts on top; she reacts with comic frustration and delivers the hook. **5–10s:** She holds the phone, ready to fix it. | **Ananya (2–5s):** "Mujhe dawai chahiye, gamla nahi!"<br>**VO (5–10s):** "Sab dikh raha hai? meelTe pe Filters lagao." | `Dawai chahiye, gamla nahi!` | Real app recording insert: meelTe app icon tap and feed opening, then unfiltered mixed "everything nearby" view (plants/nursery posts visible among other categories). Phone screen must be visible/readable in this insert. |
+| 10–20s | Full-screen real app recording of the filter flow. The action is clear and unhurried: distance entered, Pharmacy & Medical selected, Apply tapped. The filtered result appears cleanly. | **VO (Ananya):** "Dedh kilometer, Pharmacy Medical... Apply!"<br>**VO:** "meelTe feed saaf ho gaya." | `1.5 km • Pharmacy & Medical` | **Clip G (real app recording, full screen):** Filters sheet with distance box and category checkboxes, then Apply Filters. Hold the filtered result card/list for at least 3s clean. |
+| 20–30s | Cut back to Ananya. The filtered result shows a nearby pharmacy. Her face relaxes, she smiles, grabs her bag, and stands up. | **Ananya:** "Arre, Sanjeevani Medicos toh bilkul paas hai! Abhi jaati hoon." | `Paas ki pharmacy mil gayi` | Real app recording: filtered nearby pharmacy result card (e.g., Sanjeevani Medicos, 350m away). |
+| 30–35s | Ananya walks confidently toward the door with her bag. The shot ends on her purposeful exit; no end card inside the 35s script. | **Ananya:** "meelTe. Kaam ki cheez, paas mein." | `Kaam ki cheez, paas mein.` | None (real-life action shot). |
 
-**B-roll:** Close-up of phone screen cluttered with potted plant ads; macro shot of finger typing "1.5 km" and checking "Pharmacy & Medical" on Clip G; clean transition showing "Sanjeevani Medicos • 350m away"; hand snatching keys and wallet off living room table; sneakers briskly crossing apartment threshold.
-
-**Music & Audio:**
-- 0–3s: Light, slightly comical pizzicato strings paired with a gentle sigh of frustration.
-- 3–10s: Satisfying mechanical "click-tap" sound effects as distance is typed and checkbox is ticked; crisp "whoosh" sound effect when "Apply Filters" is pressed.
-- 10–18s: Uplifting, warm acoustic guitar groove kicks in; soft door latch click.
-- 18–25s: Music cuts dead silent at 18.0s; voiceover lands isolated, crisp, and authoritative over the quiet end card.
-
-**Editing and pacing:** Clean 25-second comedy-to-solution arc: 0–3s hooks the viewer through instant recognition of search clutter; 3–10s focuses entirely on Clip G for 7 seconds so viewers learn the exact two-tap filtering mechanic; 10–18s delivers immediate gratification and walk-in action; 18–25s ensures the official branded end card and verbatim CTA resonate with authority.
-
-**Filming note:** Shot in vertical 9:16 portrait on a mobile phone across two simple apartment locations (living room couch & front door). These are written directions for human creators—no footage is generated.
+**Total dialogue word count:** **39 words**.  
+**Pacing check:** 0–10s = 13 words (1.30 w/s) | 10–20s = 10 words (1.00 w/s) | 20–30s = 10 words (1.00 w/s) | 30–35s = 6 words (1.20 w/s). Every beat is at or under 2.0 words/sec.
 
 ---
 
-## 6. Call to action and ending
+## 5. AI Video Prompts
 
-**CTA voiceover over the end card (18–25s, verbatim from brief):**
+### Shared base block (use with every generated shot)
+9:16 vertical, photorealistic, natural smartphone-reel look, modern Indian apartment living room/daylight entryway, soft natural light, realistic skin tones, clean everyday wardrobe, handheld-but-stable framing, shallow depth of field where appropriate. Fixed characters: **Ananya** (Indian woman, late 20s, warm expressive face, casual home outfit such as a simple kurti or tee, light everyday styling), looks mildly stressed at first then relieved and confident. No AI-generated text, logos, or app screens. No watermark, no subtitles baked in.
 
-> "Only what you need, only near you. meelTe."
+### Shot 1 (0–1s, 2–5s, 5–10s) — Urgent need + reaction
+Use shared base block. Ananya sits on a living-room sofa with a mild headache, holding an empty medicine strip in close-up at first. Then she holds her phone and looks at it with comic frustration (phone angled so screen is not the hero; real screen recording will be inserted for the tap/feed). Ends with her looking ready to act. Cozy apartment background, daylight from a window, medium close-up.
 
-**Ending:** Static hold on the clean meelTe branded end card (deep purple background, energetic orange CTA pill button). Voiceover delivers without competing music.
+### Shot 1 insert (1–2s, 2–5s screen context) — Real app recording (no AI-generated shot)
+**Do not generate this as an AI shot.** Use real screen recording: tap the meelTe app icon, open the feed, show the unfiltered mixed "everything nearby" view with plant/nursery posts visible among other categories. This insert makes the setup clear.
 
-**Engagement moment (10–18s):** On-screen text / pinned comment prompt: *"Aapke saath kabhi aisa hua hai ki dhoondh kuch rahe ho aur dikh kuch aur raha hai? Comment mein batayein!"*
+### Shot 2 (10–20s) — Real app recording (no AI-generated shot)
+**Do not generate this as an AI shot.** Use full-screen real app recording: Clip G (Filters sheet with distance box and category checkboxes, then Apply Filters), followed by the filtered result card held for at least 3s clean. No AI-generated UI, text, or logos.
 
-**CTA Variations:**
-1. *Precision Utility (House choice):* "Only what you need, only near you. meelTe."
-2. *Clutter-Free Discovery:* "Faltu scroll band, kaam ki dukaan turant. Download meelTe."
-3. *Local Walk-in:* "Aapke mohalle ki sahi dukaan, sirf 2 tap mein. Download meelTe."
+### Shot 3 (20–30s) — Relief and pickup
+Use shared base block. Ananya smiles with visible relief, lowers the phone, grabs a small tote bag from the side table, and stands up from the sofa. Medium shot, natural movement, warm apartment light.
+
+### Shot 4 (30–35s) — Confident exit
+Use shared base block. Tracking side shot of Ananya walking toward and opening her apartment door with confident energy, bag on shoulder, daylight at the doorway. End on her purposeful exit frame. No end card.
+
+**Strict rule:** No AI-generated text, logos, or app screens. Real app UI comes only from actual app recordings (icon tap/feed open, Clip G / filtered feed captures).
+
+**Platform AI disclosure:** If any generated shot is used, label the post/reel with the platform's AI disclosure/tool label as required (e.g., Instagram/YouTube AI label) and keep real app recordings disclosed as screen captures.
+
+---
+
+## 6. Voice and music notes
+
+- **Pronunciation:** Say "meelTe" as "milday".
+- **Performance:** Beat 1 is lightly comic and stressed; Beat 2 is quick and practical (both lines delivered as VO over full-screen app recording); Beat 3 is relieved and natural; Beat 4 is calm and confident.
+- **Music:** Light comic tension in 0–3s, then a clean upbeat acoustic/electronic groove from 3–35s. Music ends cleanly at 35s with one short sting and a hard cut to the post-added 5s end clip. No music under the post-added end clip VO.
+- **SFX:** Soft sigh/frustration at start, subtle tap/whoosh on filter apply, gentle bag/key pickup.
+- **Post-added 5s end clip (after 35s):** Official meelTe branded end card. Voiceover uses the preserved CTA: "Only what you need, only near you. meelTe." VO voice/loudness matches the 35s script. **Before delivery/recording: play the ready-made end clip once and confirm the audio/text exactly matches this CTA.**
 
 ---
 
 ## 7. Caption and hashtags
 
-**Caption:** "Urgent mein dawai dhoondh rahe ho aur feed mein gamle dikh rahe hain? 🤦‍♀️ meelTe ke Filters use karo! Distance set karo, category select karo, aur paao wahi jo aapko chahiye—bilkul aapke bagal mein. Only what you need, only near you. Download meelTe."
+**Caption:** Urgent mein dawai chahiye aur feed mein plant shops? meelTe ke Filters se distance aur category set karo, aur paas ki sahi dukaan mil jaati hai. 🏥📍
 
-**Hashtags:** `#meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness`
+Only what you need, only near you. #meelTe
 
----
-
-## 8. Other hook lines to test
-
-- **H03 (Category B — Question):** "Jab sar dard se phat raha ho, aur search results mein indoor plants dikhein... toh kaisa lagta hai?"
-- **H34 (Category U — Negative / Actionable):** "15 minute tak irrelevant scroll karna band karo — 2 tap mein seedha chemist pe pahuchein!"
-- **H25 (Category M — Myth-Busting):** "Log sochte hain local discovery apps par sab mix dikhta hai... jab tak yeh filter button nahi dabate!"
+**Hashtags:** #meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness
 
 ---
 
-## 9. Hook library — 36 hooks across categories A–Z
+## 8. Alternate hooks (<= 6 words)
 
-**A. Curiosity**
-1. "Sirf 2 taps mein aapki feed se 90% faltu cheezein gayab kaise ho sakti hain?"
-2. "Emergency mein sahi dukaan dhoondhne ka sabse fast shortcut kya hai?"
-
-**B. Question**
-3. "Jab sar dard se phat raha ho, aur search results mein indoor plants dikhein... toh kaisa lagta hai?"
-4. "Kya aapko bhi local shopping apps pe wahi cheez dhoondhne mein 10 minute lagte hain?"
-
-**C. Problem-Based**
-5. "Mujhe dawai chahiye, gamla nahi." *(User Verbatim)*
-6. "Dawai ki emergency hai aur screen par decorative gamle kyu dikh rahe hain?!"
-
-**D. Relatable**
-7. "Har kisi ke saath hua hai: chahiye paracetamol, aur dikh rahe hain ceramic coffee mugs!"
-8. "Jab urgency hoti hai na, tabhi saare irrelevant ads saamne aate hain."
-
-**E. Contrarian**
-9. "Poora catalogue dekhna smart shopping nahi hai, filters set karna smartness hai."
-10. "Zyaada options milna faaydemand nahi, exact option milna zaroori hai."
-
-**F. Storytelling**
-11. "Ananya ko tez sar dard tha, par uska feed nursery exhibition bana hua tha!"
-12. "Ek click pe usne filter lagaya, aur 350 meter pe medical store ready mila."
-
-**G. Emotional**
-13. "Ghar mein kisi ki tabiyat kharab ho, toh har ek minute keemti hota hai."
-14. "Bina kisi confusion ke right time pe right dukaan milne ka alag hi sukoon hai."
-
-**H. Shock / Pattern-Interrupt**
-15. "STOP SCROLLING! Yeh plants aapka fever theek nahi karenge!"
-16. "Gamle band karo! Chemist ka raasta dekho!"
-
-**I. Direct-Address**
-17. "Agar aapko bhi emergency mein poora mohalla scroll karna padta hai... yeh video aapke liye hai."
-18. "Bengaluru aur Ranchi ke residents: emergency essentials dhoondhne ka smart tareeka yeh hai."
-
-**J. Challenge**
-19. "meelTe kholo aur dekho kya aap 5 second mein 1 km ke andar ka chemist dhoondh sakte ho?"
-20. "Challenge: bina filter lagaye aur filter lagane ke baad ka search time compare karo!"
-
-**K. Confession**
-21. "Pehle main soachta tha local apps pe specific category dhoondhna mushkil hai... main galat tha."
-22. "Maine ghante bhar scroll kiya, jabki solution sirf ek filter sheet mein tha."
-
-**L. Comparison**
-23. "15 minute ka clutter scroll vs 3 second ka precise medical filter."
-24. "Screen par 50 alag dukaanein vs aapke kaam ki sirf 3 nearby pharmacies."
-
-**M. Myth-Busting**
-25. "Log sochte hain local discovery apps par sab mix dikhta hai... jab tak yeh filter button nahi dabate!"
-26. "Myth: Hyper-local apps pe category filter acche se kaam nahi karte. Reality: 1-click precision!"
-
-**N. Community-Identity**
-27. "Hamare mohalle wale emergency mein waqt waste nahi karte, meelTe filters use karte hain."
-
-**O. Observation**
-28. "Notice kiya hai? Jab sabse zyaada jaldi hoti hai, tabhi wrong items pehle aate hain."
-
-**P. FOMO (Real Value, No False Urgency)**
-29. "Aapke ghar ke 400 meter ke andar verified pharmacy hai, aur aap abhi bhi door dhoondh rahe ho?"
-
-**Q. Humour**
-30. "Bhai, sar dard mein tulsi ka paudha dekh ke thodi theek hunga!"
-
-**R. Data / Fact**
-31. "Fact: Category aur distance filter lagane se discovery time 80% kam ho jata hai."
-
-**S. Scenario**
-32. "Imagine karo: raat ke 9 baje hain, dawai chahiye, aur phone pe bas 2 tap mein 500m door chemist mil gaya!"
-
-**T. List-Based**
-33. "meelTe filter ke 2 step jo har emergency ko aasan bana dete hain: Distance aur Category."
-
-**U. Negative**
-34. "15 minute tak irrelevant scroll karna band karo — 2 tap mein seedha chemist pe pahuchein!"
-
-**V. Insider / Secret**
-35. "meelTe ka yeh chota sa filter button aapke area ki discovery ka sabse bada game-changer hai."
-
-**Z. Local / Neighbourhood**
-36. "Aapke pin code ke 1.5 km radius mein kya khula hai... yeh meelTe filter batayega."
+1. **Problem hook (used):** "Mujhe dawai chahiye, gamla nahi."
+2. **Question hook:** "Dawai chahiye, plants kyun dikhe?"
+3. **Action hook:** "Sab dikh raha? Filters lagao."
 
 ---
 
-## 10. Top 5 hooks with psychological angles
+## 9. Notes & Compliance Check
 
-1. **H05 (Problem-Based / Verbatim):** *"Mujhe dawai chahiye, gamla nahi."*
-   - *Psychological angle:* Visceral comedic contrast highlighting everyday frustration with irrelevant algorithmic clutter.
-   - *Opening visual:* Woman rubbing forehead with ice pack, glaring at bonsai pics on screen.
-2. **H03 (Question):** *"Jab sar dard se phat raha ho, aur search results mein indoor plants dikhein... toh kaisa lagta hai?"*
-   - *Psychological angle:* Automatic answer reflex prompting immediate empathetic nodding and shared frustration.
-   - *Opening visual:* Close-up of squinting eyes holding a medical prescription vs plant post.
-3. **H34 (Negative / Actionable):** *"15 minute tak irrelevant scroll karna band karo — 2 tap mein seedha chemist pe pahuchein!"*
-   - *Psychological angle:* Loss aversion focusing on eliminating wasted time during an emergency.
-   - *Opening visual:* Phone screen scrolling endlessly, suddenly stopped by a firm finger tap.
-4. **H25 (Myth-Busting):** *"Log sochte hain local discovery apps par sab mix dikhta hai... jab tak yeh filter button nahi dabate!"*
-   - *Psychological angle:* Cognitive curiosity revealing a hidden power feature that completely solves the problem.
-   - *Opening visual:* Finger hovering over the filter icon, pressing it to see instant feed cleanup.
-5. **H17 (Direct-Address):** *"Agar aapko bhi emergency mein poora mohalla scroll karna padta hai... yeh video aapke liye hai."*
-   - *Psychological angle:* High personal relevance targeting anyone who has struggled to find a nearby open medical shop.
-   - *Opening visual:* Direct-to-camera point, showing phone screen cluttered with random ads.
+**Assumptions:**
+- Character name `Ananya`, apartment setting, and `1.5 km` distance are creative defaults for clarity.
+- `Sanjeevani Medicos` and `350m` are illustrative result-card details.
+
+**Brief replacements:** None. Verbatim hook, Clip G action, and CTA preserved.
+
+**Claims to verify:**
+- Clip G UI matches the live app (Filters sheet, distance box, `Pharmacy & Medical` category label, Apply Filters button).
+- `Pharmacy & Medical` category name matches current in-app taxonomy.
+- The ready-made 5s end clip audio/text exactly matches: "Only what you need, only near you. meelTe." (human confirmation required).
+- If filtering visibly lags in the real recording, remove "turant"-style timing claims from any future cut; caption/dialogue avoid "turant".
+
+**Rules applied:**
+- 35s script + 5s post-added end clip; no closing download VO/end-card row in 35s table.
+- 4 contiguous beats: 0–10s, 10–20s, 20–30s, 30–35s.
+- 39 spoken words total; every beat <= 2.0 words/sec; final beat 6 words.
+- `meelTe` mentioned 3 times in body dialogue, first mention in 0–10s.
+- Verbatim hook preserved: "Mujhe dawai chahiye, gamla nahi." Hook lands at 2–5s after the plant feed is visible.
+- Verbatim CTA preserved for post-added end clip: "Only what you need, only near you. meelTe."
+- Setup shows 0–1s empty medicine strip, 1–2s meelTe icon tap (real screen recording insert), 2–5s unfiltered mixed "everything nearby" feed before hook.
+- The mixed plant-heavy view is framed as an unfiltered "everything nearby" feed, not as meelTe being broken.
+- No "do tap" / speed claim that conflicts with the shown filter flow.
+- Clip G preserved as real app recording and shown full screen; 10–20s dialogue marked as VO. No AI-generated app screens/text/logos.
+- Mandatory hashtags included with correct `#meelTe` casing; city tags included only for targeted cities named in house set.
+
+**Rules at risk / failed:**
+- Verdict is `pass_with_notes` pending human confirmation that the ready-made end-clip audio/text exactly matches the CTA.
 
 ---
 
-## 11. Community-building objective & participation ladder
+## 10. Community-building objective & participation ladder
 
-- **Objective:** Help neighbours quickly pinpoint critical daily essentials while empowering local specialized merchants (like chemists) to receive targeted footfall.
-- **Participation Ladder:**
-  - *Viewer:* Recognizes the irritating experience of wading through unrelated posts when urgent help is needed.
-  - *Participant:* Opens meelTe, uses the distance and category filter sheet to clear their feed, and visits the nearby store.
-  - *Regular Member:* Uses meelTe filters as second nature for groceries, hardware, medical, and niche neighbourhood shopping.
+- **Objective:** Help neighbours cut through clutter and reach the right nearby shop when it matters.
+- **Viewer:** Relates to the frustration of irrelevant results during an urgent need.
+- **Participant:** Tries meelTe filters to find a nearby pharmacy or essential shop.
+- **Regular member:** Uses meelTe filters as the default way to search local categories nearby.
 
 ---
 
-## Appendix: Research summary
+## Appendix A: Research summary
 
 - **Original input (verbatim):**
   ```text
@@ -227,18 +157,17 @@ A woman needs a pharmacy fast, but her feed is full of plant shops. "Mujhe dawai
   •	Phone screen (clip G): The Filters sheet with distance box and category checkboxes, then Apply Filters.
   •	CTA: "Only what you need, only near you. Meelte."
   ```
-- **Goal:** Promote meelTe App Features (Objective 1) and Drive Participation (Objective 5).
-- **Target Audience:** Urban smartphone users, busy homemakers, caregivers, and young professionals.
-- **Tone:** Relatable, humorous, problem-solving, crisp Hinglish dialogue.
-- **Key Message:** Two taps on meelTe filters eliminate clutter and show only what you need near you.
-- **Missing Details & Assumptions:** Character named Ananya; distance set to 1.5 km; pharmacy named Sanjeevani Medicos.
-- **Claims to Verify:** Filter sheet features represent standard app capabilities.
+- **Goal:** Promote meelTe app filters (Objective 1), create awareness (Objective 4), and drive local participation (Objective 5).
+- **Target audience:** Urban smartphone users, homemakers, caregivers, and working professionals needing nearby essentials quickly.
+- **Tone:** Relatable, lightly comic, practical, reassuring; Hinglish voice.
+- **Key message:** meelTe filters clear an unfiltered mixed nearby feed so users see only nearby shops that match their need.
+- **Missing details/defaults used:** Character name Ananya; 1.5 km distance; Sanjeevani Medicos / 350m as illustrative result.
+- **Claims to verify:** Live filter UI labels/category names match Clip G; ready-made end clip matches the exact CTA.
 
----
+## Appendix B: Production-ready improved prompt
 
-## Appendix: Production-ready improved prompt
-
-- **Title:** Filter Magic (25 sec vertical short)
-- **Beat Sheet:** 0–3s hook (dawai chahiye gamla nahi); 3–10s action (Clip G with distance, category, apply filters); 10–18s result (clean feed, Sanjeevani Medicos 350m away, standing up); 18–25s CTA & end card ("Only what you need, only near you. meelTe.").
-- **Preserved Elements:** Verbatim hook, Clip G phone screen, exact filter options, clean feed transition, and verbatim CTA.
-- **Mandatory Hashtags:** `#meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness`
+- **Title:** Filter Magic (35s vertical short + 5s post-added end clip)
+- **Core beats:** 0–10s empty medicine strip (0–1s) + meelTe app icon tap/feed open real screen recording (1–2s) + unfiltered mixed "everything nearby" feed with hook (2–5s) + ready to act (5–10s); 10–20s full-screen Clip G filter action (distance + Pharmacy & Medical + Apply, clean 3s hold); 20–30s filtered nearby pharmacy result and relief; 30–35s confident exit.
+- **Preserved elements:** Verbatim hook "Mujhe dawai chahiye, gamla nahi."; Clip G filter sheet action; exact CTA "Only what you need, only near you. meelTe." used on post-added end clip.
+- **Safety:** No AI-generated text/logos/app screens; real app recording for phone UI; no invented prices/offers/testimonials; no unverified speed/tap claims.
+- **Mandatory hashtags:** `#meelTe #LocalDiscovery #ShopLocal #Bengaluru #Ranchi #Gaya #SupportLocal #LocalBusiness`
