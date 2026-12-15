@@ -70,6 +70,8 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
 5. **Representative offers:** Shop names and offers shown in a Clip must either exist in the live app or be marked `"Representative offer"` on screen. The caption must not state a test offer as a real, current deal.
 6. **Seasonal fit:** Check the planned posting date. Do not pitch seasonal products (fans in winter, heaters in summer) out of season; propose a season-appropriate product.
 7. **Emotional payoff:** The final beat must resolve the hook's problem (relief, comfort, trust), not just show arrival.
+8. **Final line matches on-screen action:** The final spoken line must accurately match what happened on screen (do not claim an outcome happened earlier than it was shown).
+9. **Live app shop & offer verification:** Every shop and offer shown in a real app recording must exist in the live meelTe app (with merchant agreement if filmed), or the story must move to a city with real live listings; never stage a fictional listing as a real app recording.
 
 ### 4. Content Rules
 - **Phone screens:** Never rendered by AI. Use real recordings only; generic mock UI with no third-party brand (no Amazon or Flipkart look-alikes).

@@ -1,0 +1,31 @@
+{
+  "request_id": "VID-2026-0019",
+  "revision_round": 2,
+  "verdict": "pass_with_notes",
+  "check_script_strict": {
+    "exit_code": 0,
+    "duration_s": 35.0,
+    "beats": 4,
+    "total_words": 36,
+    "meelte_mentions": 3,
+    "first_meelte_beat": "0–10s",
+    "max_wps": 1.30,
+    "near_duplicates": []
+  },
+  "v3_rules_checked": {
+    "structure_35s_plus_5s_post_end_clip": "pass",
+    "install_gap_closed": "pass",
+    "clip_f_clean_hold_4s": "pass",
+    "clip_ui_payoff": "pass",
+    "shop_name_web_checked": "pass_with_notes",
+    "representative_offer_labelled": "pass",
+    "seasonal_fit_2026_12_15": "pass",
+    "emotional_payoff": "pass",
+    "religion_neutral": "pass",
+    "ai_video_prompts_no_text_or_end_card": "pass"
+  },
+  "notes": [
+    "Confirm 'Gaya Kurta Corner' on Google Maps/Justdial for Gaya before locking signboard.",
+    "Keep 'Representative offer' legible for >= 1.5s in Clip F unless live in-app."
+  ]
+}

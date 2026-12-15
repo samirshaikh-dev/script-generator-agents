@@ -1,0 +1,19 @@
+{
+  "request_id": "VID-2026-0020",
+  "revision_round": 2,
+  "verdict": "pass_with_notes",
+  "rules_checked": {
+    "structure_35s_plus_5s_post_end_clip": "pass",
+    "install_gap_closed": "pass",
+    "clip_l_clean_hold_2_5s": "pass",
+    "final_line_matches_on_screen": "pass",
+    "live_app_venue_pin_prerequisite": "pass_with_notes",
+    "seasonal_fit_2026_12_15": "pass",
+    "emotional_payoff": "pass",
+    "religion_neutral": "pass",
+    "client_copy_no_appendices": "pass"
+  },
+  "notes": [
+    "Use a real venue on meelTe (in a city with live listings such as Bengaluru) with venue consent for filming, matching the Clip L map pin letter-for-letter."
+  ]
+}

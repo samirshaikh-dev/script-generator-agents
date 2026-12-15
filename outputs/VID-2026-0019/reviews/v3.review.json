@@ -1,0 +1,19 @@
+{
+  "request_id": "VID-2026-0019",
+  "revision_round": 3,
+  "verdict": "pass_with_notes",
+  "fixes_applied": [
+    "Final line changed to 'Dukaan pehle hi dhoondh li thi!' to match on-screen sequence.",
+    "Shop scene updated to show Aarav browsing/picking kurtas with Shopkeeper before packing.",
+    "Removed staged fictional 'Gaya Kurta Corner' listing; flagged real live Gaya merchant/offer prerequisite (or relocate to live city such as Bengaluru).",
+    "Hook updated to 'Gaya mein shaadi, kurta abhi baaki!' with clock/ticket showing no time left to shop before departure.",
+    "Moved VO to 12-16s after 10-12s Play Store Install -> Open; tightened clean hold to 2.5s (16-18.5s).",
+    "Tightened shop dialogue to 9 words (24-28s) and added 'offer' line (conditional on real live offer).",
+    "Aligned filename/header to Revision 3 / v3_final and removed internal compliance notes and appendices from client copy.",
+    "Added final-line continuity check and live app shop/offer verification check to pipeline.md and script-quality-review/SKILL.md."
+  ],
+  "notes": [
+    "Requires real live Gaya merchant & offer on meelTe with consent before shoot (or relocate to a city with live listings such as Bengaluru).",
+    "Use 'offer' in 24-28s only if the live listing has an active offer; otherwise swap to 'store'."
+  ]
+}

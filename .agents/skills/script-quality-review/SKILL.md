@@ -105,6 +105,8 @@ For meelTe app promotion videos (v3), run this **REVIEW CHECK** and fail the scr
 - [ ] **Representative offers:** Are Clip offers/shop names either live in the app or marked `"Representative offer"` on screen, with the caption not claiming a test offer as a real, current deal?
 - [ ] **Seasonal fit:** Was the planned posting date checked so no seasonal product is pitched out of season?
 - [ ] **Emotional payoff:** Does the final `30–35s` beat resolve the hook's problem (relief, comfort, trust) rather than just showing arrival, and stay `<= 8` spoken words (or reaction only)?
+- [ ] **Final line matches on-screen action:** Does the final spoken line accurately reflect what actually happened on screen (no contradiction in sequence or timing)?
+- [ ] **Live app shop & offer verification:** Does every shop and offer shown in a real app recording exist in the live meelTe app (with merchant consent if filmed), rather than a staged fictional listing?
 - [ ] Does every new object, concept, step, or use of meelTe have an earlier setup, and does every line acknowledge the previous line, answer direct questions/requests, and match the speaker's POV?
 - [ ] Did `tools/check_script.py --strict` run after the final edit, and do header (`Duration: 35s script + 5s end clip (added in post)` and `meelTe` count), 4-beat table (`0–10s`, `10–20s`, `20–30s`, `30–35s`), total words (`50–60`, max 60), beat `w/s` (`<= 2.0 w/s`), and prose pacing claims match its output?
 - [ ] Is there NO closing download voiceover, NO end-card row, and NO end-card AI prompt in the script?

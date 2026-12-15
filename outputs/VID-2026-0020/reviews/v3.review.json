@@ -1,0 +1,17 @@
+{
+  "request_id": "VID-2026-0020",
+  "revision_round": 3,
+  "verdict": "pass_with_notes",
+  "fixes_applied": [
+    "Added join request + host 'Approve' tap in 18-20s using a second test account, and updated Guest line in 21-28s to 'meelTe pe request ki thi, khelne aaya hoon!'.",
+    "Added demo event cleanup note: host for real or delete immediately after recording and reject incoming requests.",
+    "Updated venue direction: film 21-35s at the real pinned venue or pass real venue photos as AI reference images.",
+    "Sped up 12-16.5s Clip L form fill with zoom-ins on Free, map pin, and Public (plus cover image check), and reduced VO to 'meelTe pe free event set!' (5w / 4.5s = 1.11 w/s).",
+    "Matched 'Saturday evening' card to the exact date entered in the app.",
+    "Replaced shop hashtags with #Chess #BengaluruEvents #Meetup per user request.",
+    "Replaced untimed '1 minute mein' alternate hook with 'Chai ke saath chess khelna hai?'."
+  ],
+  "notes": [
+    "check_script.py --strict flags missing #ShopLocal, #SupportLocal, #LocalBusiness because user explicitly requested #Chess #BengaluruEvents #Meetup for this event video."
+  ]
+}
