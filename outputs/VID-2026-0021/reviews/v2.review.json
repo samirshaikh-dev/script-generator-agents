@@ -1,0 +1,48 @@
+{
+  "request_id": "VID-2026-0021",
+  "review_round": 2,
+  "max_revision_rounds": 2,
+  "verdict": "pass_with_notes",
+  "intent_preserved": true,
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "checked_items": [
+    "1. Video objective (Objectives 5 & 4, explicit meelTe App Promotion + 3 core value-prop points)",
+    "2. Target audience (Urban roommates, college friends, young working professionals 18–30)",
+    "3. Hook library (18 high-contrast hooks <= 6 words, natural Hinglish, zero near-duplicates vs used-lines.json)",
+    "4. Top 5 hooks (5 selected with psychological angles and opening variations)",
+    "5. Top-hook selection reasons (angle + opening rationale tied to audience and objective)",
+    "6. Ready-to-record script (4-beat 35s + 5s post-added end clip structure, verbatim 0–3s hook, 39 words, 4 meelTe mentions first at 0–10s, natural Hinglish)",
+    "7. Visual direction & AI video prompts (Shared Base Block 9:16 photorealistic religion-neutral, 6 per-shot prompts, no AI text/logos/app screens, no end-card prompt, AI disclosure note)",
+    "8. On-screen text (short, legible per-beat overlays including Representative event fallback tag >= 1.5s)",
+    "9. CTA variations (3 distinct caption CTA styles; no closing download VO or end-card row in 35s script)",
+    "10. Social caption & hashtags (neighbourly Hinglish, core mandatory hashtags verbatim in exact casing/order, city tags omitted unless targeted)",
+    "11. Community-building objective (explicit Viewer -> Participant -> Regular Member participation ladder)"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "timing metadata precision",
+      "location": "Section 4 pacing note & Section 8 Notes & Compliance Check",
+      "description": "Prose stated active dialogue/VO windows were '<= 1.69 words/sec', whereas individual sub-windows 3–10s (1.71 w/s) and 20–22.5s (2.00 w/s) are higher while still passing <= 2.00 w/s.",
+      "route_to": "video-scriptwriting",
+      "instruction": "Update prose pacing claim to '<= 1.50 words/sec per beat (<= 2.00 words/sec per spoken sub-window)'."
+    },
+    {
+      "severity": "minor",
+      "category": "hook category label",
+      "location": "Section 10 subheading (and drafts/hooks-v2.md Section 3)",
+      "description": "Hook library heading said '14 Categories' while 18 distinct categories (A–O, S, U, Z) are listed.",
+      "route_to": "hook-library",
+      "instruction": "Update '14 Categories' to '18 Categories'."
+    }
+  ],
+  "notes_resolved_before_finalization": [
+    "Updated Section 4 and Section 8 pacing prose to '<= 1.50 words/sec per beat (<= 2.00 words/sec per spoken sub-window)'.",
+    "Updated Section 10 and drafts/hooks-v2.md Section 3 category count label to '18 Categories'."
+  ],
+  "summary": "The v2 rewrite preserves verbatim user intent, passes all 4-Gate Dialogue Validation checks and v3 Hard Fail rules (Install gap, establishment, Clip UI payoff, live/representative event handling, December 2026 seasonal fit, emotional payoff, AI prompt rules, and check_script.py --strict compliance), and passes with two minor documentation-precision notes resolved in final assembly."
+}

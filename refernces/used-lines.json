@@ -285,19 +285,6 @@
       ]
     },
     {
-      "request_id": "VID-2026-0021",
-      "title": "Weekend Plan Hai? — Video Script",
-      "hooks": [],
-      "alternate_hooks": [],
-      "key_lines": [
-        "Kya karein aaj?",
-        "Sofa pe bore hona band karo... meelTe pe events dekho!",
-        "Guys, mil gaya plan! Bhaago ready ho jao!",
-        "Let's gooo!",
-        "Weekend sorted. Find events on meelTe."
-      ]
-    },
-    {
       "request_id": "VID-2026-0022",
       "title": "The Notification That Changed My Weekend — Video Script",
       "hooks": [],
@@ -425,6 +412,22 @@
         "Dekhta hoon meelTe pe offer!",
         "Chalo, paas hi toh hai! meelTe pe yeh offer dekha, yeh fan chahiye! Haan, yeh lijiye.",
         "Ahh... meelTe se mila fan, ekdum thandak!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0021",
+      "title": "Weekend Plan Hai? — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Saath baithe hain, baat band!",
+        "Phir sofa pe weekend beetega?",
+        "Group chat debate chhod, bahar nikal!"
+      ],
+      "key_lines": [
+        "Kya karein aaj? Phone rakh! meelTe download kar—nearby events dekhte hain.",
+        "meelTe Events pe aaj check kiya! Aaj raat live music hai!",
+        "Chalo! meelTe wala plan pakka!",
+        "Agle weekend kya karein? meelTe hai na!"
       ]
     }
   ]

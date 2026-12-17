@@ -1,0 +1,27 @@
+{
+  "request_id": "VID-2026-0021",
+  "review_round": 3,
+  "max_revision_rounds": 2,
+  "verdict": "pass",
+  "intent_preserved": true,
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "checked_items": [
+    "1. Video objective (Objectives 5 & 4, explicit meelTe App Promotion + 3 core value-prop points)",
+    "2. Target audience (Urban roommates, college friends, young working professionals 18–30)",
+    "3. Hook library (18 high-contrast hooks <= 6 words across 18 categories, zero near-duplicates vs used-lines.json)",
+    "4. Top 5 hooks (5 selected with psychological angles and opening variations)",
+    "5. Top-hook selection reasons (angle + opening rationale tied to audience and objective)",
+    "6. Ready-to-record script (4-beat 35s + 5s post-added end clip, verbatim 0–2s hook 'Kya karein aaj?', 35 words, all beats <= 1.40 w/s, all spoken sub-windows <= 1.80 w/s, 4 meelTe mentions first at 2–7s, callback payoff)",
+    "7. Visual direction & AI video prompts (Shared Base Block 9:16 photorealistic religion-neutral with State A/State B wardrobes & no sunglasses; Shot 3B split into 4 separate 1s prompts 3B-1..3B-4; composited 'Acoustic Night' chalkboard; no AI text/logos/app UI; no end-card prompt; AI disclosure note)",
+    "8. On-screen text (short legible per-beat overlays including '1.2 km away' and 'Representative event' >= 1.5s fallback)",
+    "9. CTA variations (3 distinct caption CTA styles in consistent 'tum' voice; no closing download VO or end-card row in 35s script)",
+    "10. Social caption & hashtags (verbatim core mandatory hashtags '#meelTe #LocalDiscovery #ShopLocal #SupportLocal #LocalBusiness' followed by '#WeekendPlans #LiveMusic', consistent 'tum' voice ending 'Comment mein batao!')",
+    "11. Community-building objective (explicit Viewer -> Participant -> Regular Member participation ladder)"
+  ],
+  "issues": [],
+  "summary": "All 11 output items, 4-Gate Dialogue Validation checks, v3 Hard Fail rules, user-feedback updates (State A/State B wardrobes without sunglasses, 4 separate 1s Shot 3B prompts, 7s app install, 2.5s user-directed card zoom/tap exception documented in Section 8, 1.2 km away distance with live/representative caveat, callback dialogue, composited 'Acoustic Night' chalkboard, consistent 'tum' caption, and verbatim mandatory core hashtags + #WeekendPlans #LiveMusic), and check_script.py --strict checks pass."
+}
