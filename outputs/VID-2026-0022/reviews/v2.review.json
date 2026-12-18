@@ -1,0 +1,47 @@
+{
+  "request_id": "VID-2026-0022",
+  "review_round": 2,
+  "max_revision_rounds": 2,
+  "verdict": "pass_with_notes",
+  "intent_preserved": true,
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "checked_items": [
+    "1. Video objective & v3 app promotion value proposition (passed)",
+    "2. Target audience (passed)",
+    "3. Hook library — 18 hooks across 18 categories, <= 6w, natural Hinglish, no clock times, count matches header (passed)",
+    "4. Top 5 hooks with psychological angles & opening variations (passed)",
+    "5. Reasons tied to audience/objective (passed)",
+    "6. Ready-to-record 4-beat script — 35s + 5s end clip, 38w <= 60w, <= 1.40 w/s per beat, <= 1.78 w/s per active VO sub-window, 4x meelTe first at 0–10s, 7w in 30–35s, 3.0s clean hold on Clip H card at 13–16s, no closing VO/end-card row (passed)",
+    "7. Visual direction & AI video prompts — Shared Base Block 9:16 photorealistic, religion-neutral park, State A/B December outfits, no sunglasses, 7 individual shot prompts, no AI text/logos/screens, no end-card prompt, AI disclosure note (passed)",
+    "8. On-screen text — short, legible, Representative event fallback noted (passed)",
+    "9. CTA variations — 3 distinct styles, consistent tum voice, no 'follow us for more' (passed)",
+    "10. Social caption & mandatory hashtags — consistent tum voice, core tags verbatim, city tags omitted by default, no false live-event claims (passed)",
+    "11. Community-building objective & participation ladder (passed)"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "appendix consistency",
+      "location": "Appendix A",
+      "description": "Appendix A had leftover '2.5s slow zoom + tap on Clip H' instead of '3.0s clean hold + slow zoom & tap on Clip H (13–16s)'.",
+      "route_to": "video-scriptwriting",
+      "instruction": "Synced Appendix A to '3.0s clean hold + slow zoom & tap on Clip H (13–16s)' before PDF generation."
+    },
+    {
+      "severity": "minor",
+      "category": "word budget target",
+      "location": "Section 4 (4-beat dialogue)",
+      "description": "Total body dialogue is 38 words (passes <= 60 hard cap and <= 2.0 w/s per beat/sub-window, though below the v3 50–60 word target range for crisp visual pacing).",
+      "route_to": "video-scriptwriting",
+      "instruction": "Acceptable to ship as-is for crisp visual pacing."
+    }
+  ],
+  "notes_resolved_before_finalization": [
+    "Updated Appendix A to '3.0s clean hold + slow zoom & tap on Clip H (13–16s)'."
+  ],
+  "summary": "Pass with minor notes: all critical v3 gates, 4-gate dialogue continuity, 13–16s (3.0s) Clip H clean hold, 0–3s preview establishment, December seasonal fit, AI prompt rules, and check_script.py --strict metrics pass."
+}

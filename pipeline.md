@@ -63,7 +63,7 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
 - Verify with `python tools/check_script.py` (35s total, 4 beats, no closing-VO line in the count, <= 2.0 words/sec limit).
 
 ### 3. Hard Fail Rules (set verdict to `fail` and fix before output)
-1. **Install gap:** Before a character first opens meelTe, show or say how they got it (download line or install shot), then show them opening it (icon-tap shot).
+1. **Install gap:** Before a character first opens meelTe, show or say how they got it (download line or install shot), then show them opening it (icon-tap or push-tap shot). Name who installed the app, on whose phone, and show every tap between the alert and the app screen.
 2. **Establishment:** A character may name an item (for example "mug") only after the viewer has seen or heard it established.
 3. **Clip UI payoff:** Every UI element shown in Clip footage (heart tap, badge, price) must be paid off later in the video or removed from the script.
 4. **Shop name match:** Any shop name shown in a Clip must match the signboard letter for letter, and the pipeline must search the web, Google Maps, and Justdial to confirm it is not a real business. Avoid names that sound like another trade.

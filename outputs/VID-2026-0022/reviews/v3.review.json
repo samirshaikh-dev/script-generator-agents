@@ -1,0 +1,36 @@
+{
+  "request_id": "VID-2026-0022",
+  "review_round": 3,
+  "max_revision_rounds": 2,
+  "verdict": "pass_with_notes",
+  "intent_preserved": true,
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "checked_items": [
+    "1. Video objective & v3 app promotion value proposition (passed)",
+    "2. Target audience (passed)",
+    "3. Hook library — 18 hooks across 18 categories, <= 6w, natural Hinglish, no clock times, count matches header; selected hook 'Sunday ko? Cycling? Main?' (4w, consistent skeptical-amused emotion) (passed)",
+    "4. Top 5 hooks with psychological angles & opening variations (passed)",
+    "5. Reasons tied to audience/objective (passed)",
+    "6. Ready-to-record 4-beat script — 35s + 5s end clip, 39w <= 60w, beat w/s <= 1.40, all spoken sub-windows <= 2.00 w/s, 4x meelTe first at 0–10s, 7w in 30–35s, spoken 'nearby' ('meelTe pe ride, bilkul paas mein!'), 3.0s clean hold at 13–16s, 18.5–20s dusty balcony bike setup, 1.2s end reaction hold at 33.8–35s, no closing VO/end-card row (passed)",
+    "7. Visual direction & AI video prompts — Shot 1A (0–1.3s) flat face-up blank display locked camera, Shot 1B (1.3–3.3s) Aditya's face on camera, every on-camera speaking prompt names speaker + exact line + lip-sync, silent/VO shots specify no on-camera speech, Shared Base Block 9:16 photorealistic, religion-neutral park, State A/B December outfits, no sunglasses, no AI text/logos/screens, no end-card prompt, AI disclosure note (passed)",
+    "8. On-screen text — short, legible, Representative event fallback noted (passed)",
+    "9. CTA variations — 3 distinct styles, consistent tum voice, dusty-cycle balcony CTA pairs with Shot 2B-2, no 'follow us for more' (passed)",
+    "10. Social caption & mandatory hashtags — consistent tum voice, core tags verbatim, city tags omitted by default, no false live-event claims (passed)",
+    "11. Community-building objective & participation ladder (passed)"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "word budget target",
+      "location": "Section 4 (4-beat dialogue)",
+      "description": "Total body dialogue is 39 words (passes <= 60 hard cap and <= 1.40 w/s per beat / <= 2.00 w/s across every spoken sub-window), though below the v3 50–60 word target range.",
+      "route_to": "video-scriptwriting",
+      "instruction": "Acceptable to ship as-is for crisp visual pacing."
+    }
+  ],
+  "summary": "Pass with minor notes: Shot 1A (0–1.3s) and Shot 1B (1.3–3.3s, 2.00 w/s) are synced across all sections and drafts, every v3 user-feedback requirement (explicit Install Gap naming Pooja & Aditya's phone, lock-screen push tap flow with no premature in-app bell, Shot 1A/1B camera & lip-sync specs, hook 'Sunday ko? Cycling? Main?', spoken 'nearby', 13–16s 3.0s clean hold, 18.5–20s dusty balcony bike, 33.8–35s 1.2s end hold) and check_script.py --strict metrics pass with zero critical or major issues."
+}

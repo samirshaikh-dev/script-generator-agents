@@ -98,7 +98,7 @@ Before issuing `pass`, run the **4-Gate Dialogue Validation** against the brief 
 4. **Product Claims & Timing Gate:** Any unverified claim (including reward recipient/eligibility) must be flagged for a human — never invented. Run `python tools/check_script.py <script.md> --strict` on **all 4 body beats** (`35.0s` total, `<= 60` words, `<= 2.0 w/s` per beat, `<= 8` words in `30–35s`, `meelTe` 3–4 times with first by `10s`, no closing VO/end-card row in the beat table, prose pacing claims match actuals, core hashtags + targeted city tags only, zero verbatim/`>= 70%` duplicates).
 
 For meelTe app promotion videos (v3), run this **REVIEW CHECK** and fail the script (`revise` / `fail` — never mark as `pass` or `pass_with_notes`) if ANY answer is NO:
-- [ ] **Install gap:** Before a character first opens meelTe, is there a download line or install shot showing how they got it, then an icon-tap shot showing them opening it?
+- [ ] **Install gap:** Before a character first opens meelTe, is there a download line or install shot showing how they got it, then an icon-tap or push-tap shot showing them opening it — naming who installed the app, on whose phone, and showing every tap between the alert and the app screen?
 - [ ] **Establishment:** Is every named item seen or heard established before a character names it?
 - [ ] **Clip UI payoff:** Is every UI element shown in Clip footage (heart tap, badge, price) paid off later in the video or removed from the script?
 - [ ] **Shop name match:** Does any shop name in a Clip match the signboard letter-for-letter, and was web, Google Maps, and Justdial searched to confirm it is not a real business (and avoids sounding like another trade)?

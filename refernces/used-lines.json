@@ -285,17 +285,6 @@
       ]
     },
     {
-      "request_id": "VID-2026-0022",
-      "title": "The Notification That Changed My Weekend — Video Script",
-      "hooks": [],
-      "alternate_hooks": [],
-      "key_lines": [
-        "Sunday subah 6:30 baje cycle? Chalo, dekhte hain.",
-        "Best notification I ever got.",
-        "Never miss what's happening nearby. meelTe."
-      ]
-    },
-    {
       "request_id": "VID-2026-0023",
       "title": "New City, No Friends — Video Script",
       "hooks": [],
@@ -428,6 +417,22 @@
         "meelTe Events pe aaj check kiya! Aaj raat live music hai!",
         "Chalo! meelTe wala plan pakka!",
         "Agle weekend kya karein? meelTe hai na!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0022",
+      "title": "The Notification That Changed My Weekend — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Kaam ka alert kab aaya?",
+        "Sunday neend chhod, ride pakad!",
+        "Ek ping se naya group?"
+      ],
+      "key_lines": [
+        "Sunday ko? Cycling? Main? Kal maine tere phone mein meelTe daala tha.",
+        "meelTe pe ride, bilkul paas mein! Chalo, try karke dekhte hain.",
+        "meelTe se mila group—best notification I ever got!",
+        "Next ride kab hai? meelTe bata dega!"
       ]
     }
   ]
