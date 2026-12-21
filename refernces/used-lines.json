@@ -285,31 +285,6 @@
       ]
     },
     {
-      "request_id": "VID-2026-0023",
-      "title": "New City, No Friends — Video Script",
-      "hooks": [],
-      "alternate_hooks": [],
-      "key_lines": [
-        "Naye sheher mein anjaan rehna zaroori nahi... jab aapke jaise log bagal mein hain.",
-        "Mujhe laga sirf main hi itni nerd hoon!",
-        "Mujhe bhi! I'm so glad we met!",
-        "Real people. Real friendships. meelTe."
-      ]
-    },
-    {
-      "request_id": "VID-2026-0024",
-      "title": "Scrolling Pays Now? — Video Script",
-      "hooks": [],
-      "alternate_hooks": [],
-      "key_lines": [
-        "Kitna time waste kar raha hoon...",
-        "Here, every action earns coins.",
-        "1 coin is worth ₹1 in an Amazon voucher.",
-        "Wait... matlab scroll karne ke paise mil rahe hain?!",
-        "Explore. Earn. Redeem. meelTe."
-      ]
-    },
-    {
       "request_id": "VID-2026-0025",
       "title": "Invite = +30 — Video Script",
       "hooks": [],
@@ -433,6 +408,38 @@
         "meelTe pe ride, bilkul paas mein! Chalo, try karke dekhte hain.",
         "meelTe se mila group—best notification I ever got!",
         "Next ride kab hai? meelTe bata dega!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0023",
+      "title": "New City, No Friends — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Naye sheher mein akele khaoge?",
+        "Yahan dost kaise banate hain?",
+        "Room mein band rehna chhodo!"
+      ],
+      "key_lines": [
+        "12 din... koi dost nahi. Ishita, meelTe download kar, log mil jayenge!",
+        "meelTe Interests pe same vibe log mile! Chalo, milte hain!",
+        "Ishita, ye Tanmay, apna book buddy! meelTe pe mile, ab same table pe!",
+        "Phir akele khaogi? Kabhi nahi, meelTe hai!"
+      ]
+    },
+    {
+      "request_id": "VID-2026-0024",
+      "title": "Scrolling Pays Now? — Video Script (meelTe App Promotion)",
+      "hooks": [],
+      "alternate_hooks": [
+        "Scroll karke kuch mila kabhi?",
+        "Muft mein timepass scroll band!",
+        "Local explore pe coins milte hain?"
+      ],
+      "key_lines": [
+        "Sau ghante scroll... mila zero. Scroll hi karna hai? meelTe download kar!",
+        "Here, every action earns coins. Coins ki value kitni hai?",
+        "1 coin is worth ₹1 in an Amazon voucher. meelTe se coins badh gaye!",
+        "Ab timepass scroll? Ab sirf meelTe khulega!"
       ]
     }
   ]

@@ -1,0 +1,27 @@
+{
+  "request_id": "VID-2026-0024",
+  "review_round": 3,
+  "max_revision_rounds": 2,
+  "verdict": "pass",
+  "intent_preserved": true,
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "checked_items": [
+    "1. Video objective (Objective 5 Drive Participation & Objective 4 Create Awareness — meelTe App Promotion)",
+    "2. Target audience (college students, hostel residents, Gen Z, budget-conscious young adults 18–26)",
+    "3. Hook library (18 high-contrast hooks across 18 categories A–Z, all <= 6 words, complete natural Hinglish, zero duplicates)",
+    "4. Top 5 hooks (H03, H02, H17, H01, H12 — inlined in Section 10 with psychological angles and opening variations)",
+    "5. Selection reasons tied to student screen-time fatigue and local-reward objective (inlined in Section 10)",
+    "6. Ready-to-record 35s 4-beat script (0–10s, 10–20s, 20–30s, 30–35s + 5s post-added end clip; 43w; 3 meelTe mentions; complete unclipped Hinglish)",
+    "7. Visual direction & single-speaker AI video prompts (Shared Base Block + Shots 1A, 1B, 2B, 3B, 4A, 4B + silent 4C; no end-card AI prompt)",
+    "8. On-screen text (2-beat split verbatim hook text + static Clip D disclaimer + Representative UI / T&Cs gates)",
+    "9. CTA variations (3 distinct caption CTA styles in consistent tum voice; zero closing VO or mid-video viewer slogans)",
+    "10. Social caption (T&Cs + dramatized-story disclaimer above Instagram fold + mandatory core hashtags, no non-targeted city tags)",
+    "11. Community-building objective & participation ladder (Viewer -> Participant -> Regular Member)"
+  ],
+  "issues": [],
+  "summary": "VID-2026-0024 v3 passes all 11 output items, all 11 user-feedback upgrades, 4-Gate Dialogue Validation, and every v3 meelTe App Promotion hard-fail, pacing, single-speaker AI prompt, seasonal-fit, and reward-claim compliance gate with zero open issues."
+}

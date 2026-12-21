@@ -1,0 +1,11 @@
+{
+  "request_id": "VID-2026-0023",
+  "review_round": 3,
+  "verdict": "pass_with_notes",
+  "intent_preserved": true,
+  "issues": [
+    {"severity": "minor", "category": "metadata", "description": "Header verdict was pending_qa.", "resolution": "Updated to pass_with_notes before PDF."},
+    {"severity": "minor", "category": "housekeeping", "description": "Section 10 said hooks-v2 unchanged although H01 was updated.", "resolution": "Heading now notes H01 was updated to remove the 8-day claim."}
+  ],
+  "summary": "All seven user-feedback items and v3 hard-fail gates pass: 42 words, beats 1.20/1.00/1.30/1.40 w/s, sub-windows <= 2.00 w/s, meelTe x4, install gap closed on Ishita's phone, 3.0s Clip I hold + Roshni reply, single-speaker AI shots, core hashtags kept."
+}

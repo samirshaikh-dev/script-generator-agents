@@ -1,0 +1,57 @@
+{
+  "request_id": "VID-2026-0023",
+  "review_round": 2,
+  "max_revision_rounds": 2,
+  "verdict": "pass_with_notes",
+  "intent_preserved": true,
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "checked_items": [
+    "1. Video objective (Objective 6 Drive Connection & Objective 4 Create Awareness + 3 core meelTe app promo truths)",
+    "2. Target audience (Relocated young professionals, newcomers, college students, and remote workers 20–32 in Bengaluru)",
+    "3. Hook library (18 high-contrast hooks across 18 categories per v3 15–20 override; all <= 6 words; count matches list)",
+    "4. Top 5 hooks (Exactly 5 selected: H04, H02, H17, H01, H08, each with psychological angle & opening variation)",
+    "5. Reasons (Each top 5 hook includes a targeted angle/reason tied to audience & objective)",
+    "6. Ready-to-record script (4-beat v3 table: 0–10s, 10–20s, 20–30s, 30–35s; 44 words; <= 1.40 w/s per beat; <= 2.00 w/s per sub-window; 4 spoken meelTe mentions first by 10s; Install Gap closed; 4-Gate Dialogue Validation passed)",
+    "7. Visual direction (Human Shot & Pacing Overview, Shared Base Block State A/B December wardrobes, no sunglasses, per-shot AI prompts with speaker + exact line + lip-sync, no end-card AI prompt, Voice & Music notes with 35.0s sting & hard cut)",
+    "8. On-screen text (Short, legible, matches beats, Representative UI >= 1.5s fallback noted)",
+    "9. CTA variations (3 distinct social caption CTA styles in consistent tum voice; no mid-video viewer slogans; no closing download VO in 35s script)",
+    "10. Social caption (Engaging Hinglish copy, optional store download line, tum engagement question, mandatory core hashtags + #Bengaluru only)",
+    "11. Community-building objective (Explicit Viewer -> Participant -> Regular Member participation ladder)"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "visual continuity",
+      "location": "Section 5 — Shot 1B (2.5–7.0s)",
+      "description": "Shot 1B described lifting smartphone to ear while wearing a wireless earbud.",
+      "route_to": "visual-direction",
+      "instruction": "Updated to 'holding her smartphone in front of her (screen facing away from camera) with one wireless earbud in'."
+    },
+    {
+      "severity": "minor",
+      "category": "visual continuity",
+      "location": "Section 5 — Shared Base Block (State B)",
+      "description": "Shared Base Block listed a 'shared bowl of fries' not carried in Section 4 or Shot 3A.",
+      "route_to": "visual-direction",
+      "instruction": "Removed 'shared bowl of fries' so table props match across Sections 4 and 5."
+    },
+    {
+      "severity": "minor",
+      "category": "metadata",
+      "location": "Metadata table",
+      "description": "Verdict was 'pending_qa' prior to finalization.",
+      "route_to": "video-scriptwriting",
+      "instruction": "Updated Verdict to 'pass_with_notes' before PDF rendering."
+    }
+  ],
+  "notes_resolved_before_finalization": [
+    "Aligned Shot 1B phone posture with wireless earbud.",
+    "Synced State B table props across Shared Base Block, Shot 3A, and Section 4.",
+    "Updated header Verdict to 'pass_with_notes'."
+  ],
+  "summary": "The v2 rewrite of VID-2026-0023 passes all v3 Hard Fail gates, 4-Gate Dialogue Validation, pacing checks (44 words across 35.0s), and AI prompt continuity rules with zero critical or major issues."
+}
