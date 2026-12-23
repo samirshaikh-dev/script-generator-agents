@@ -1,0 +1,23 @@
+{
+  "verdict": "revise",
+  "revision_round": 1,
+  "issues": [
+    {
+      "severity": "critical",
+      "category": "visual direction / reel-styling.md adherence",
+      "location": "Section 3A and Section 6",
+      "description": "reel-styling.md was updated to 'minimalist, high-contrast 3D anime/manhwa aesthetic designed for dramatic storytelling'; Section 3A and Section 6 used the prior voxel/Minecraft style.",
+      "route_to": "visual-direction",
+      "instruction": "Update Section 3A (Shared Continuity Notes, Clip 1, Clip 2, Clip 3) and Section 6 to use minimalist, high-contrast 3D anime/manhwa aesthetic designed for dramatic storytelling."
+    },
+    {
+      "severity": "minor",
+      "category": "pacing / checker alignment",
+      "location": "Section 2 (20-30s beat)",
+      "description": "tools/check_script.py flags 30.0s/3 beats and >8 words in final beat because it defaults to the 35s 4-beat template, while user explicitly requested a 30s script (1.70 w/s <= 2.0 w/s).",
+      "route_to": "video-scriptwriting",
+      "instruction": "Document the 30s user-requested duration note in Section 6."
+    }
+  ],
+  "intent_preserved": true
+}

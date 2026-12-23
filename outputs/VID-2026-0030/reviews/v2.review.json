@@ -1,0 +1,7 @@
+{
+  "verdict": "pass",
+  "revision_round": 2,
+  "issues": [],
+  "intent_preserved": true,
+  "summary": "Pass: script-v2.md preserves the user's 30s 'Offer Ki Date, Aapki Marzi' intent, meets all word-count (53w), pacing (<=1.80 w/s), meelTe mention (3), hashtag, duplicate, and no-CTA prompt rules, and matches reel-styling.md (minimalist, high-contrast 3D anime/manhwa aesthetic)."
+}
