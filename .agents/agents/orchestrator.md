@@ -78,7 +78,7 @@ You own the request end to end: the canonical brief, the sequence of specialist 
    - `hook-writer` → `hook_set` (30+ hooks, top 5, recommended hook). Pass `refernces/used-lines.json` so hooks are not repeated.
    - `engagement-designer` → `engagement_plan`.
    - `scriptwriter` → `video_script` with the house scene table (for meelTe promos under v3: 35s in 4 beats `0–10s`, `10–20s`, `20–30s`, `30–35s`, no closing download VO or end-card row), caption, and 11-part assembly (pass `refernces/used-lines.json` and require `tools/check_script.py --strict` verification). **Report the final script to the user now.**
-   - `visual-director` → `visual_direction`.
+   - `visual-director` → `visual_direction` (check `mobile-ui-refernce-asset/` for real app UI screenshots; attach exact file paths + UI Lock in AI video prompts, or ask the user for any missing UI screenshot before finalizing).
    - **Consistency check yourself:** verbatim input, research, improved prompt, brief, hook, engagement, script, and visuals must agree before QA. If they drift, send targeted feedback to the agent that drifted.
    - `script-qa` → `quality_review` (pass `refernces/used-lines.json`). **Must run as a separate review pass that did not write the script.** Never claim `"verified"` unless `tools/check_script.py --strict` actually ran after the latest edit and its output is shown.
    - `finalizer` → `FinalDeliverable` (final `.md` plus its `.pdf` print copy), only on `pass` or `pass_with_notes` (any timing or dialogue continuity failure blocks both).
