@@ -85,7 +85,7 @@ When scripting a **meelTe app promotion video**:
   6. **CROSS-SCRIPT & VARIETY RULE:** Do not reuse the same arc (`problem > friend says download > open app > go to shop`), opening prop/setting, or character names (unless deliberate recurring cast) in consecutive scripts; rotate openings (shop side, app side, customer side, comparison). Check `refernces/used-lines.json` and avoid verbatim/near-duplicate lines (`>= 70%` similarity) and stock filler (*"Arey waah!"*, *"Yeh kya nayi cheez hai?"*, *"Bilkul madam!"*, *"Pack kar do!"*).
   7. **SELF-CHECK BEFORE OUTPUT:** Check that every beat is visually/audibly feasible (count taps, cuts, ~1s time cards, overlays) and re-run `tools/check_script.py --strict`.
 - **Brand Mentions & Audio:** Speak `"meelTe"` aloud **3 to 4 times** in body dialogue (first by 10s), pronounced `"milday"`, written `"meelTe"`. Music ends cleanly at 35s with one short sting and hard cut to end clip; generated VO voice/loudness matches the end clip.
-- **Output Additions:** Include AI video prompts (shared base block + per-shot prompts, no end-card AI prompt) in the package. Caption may include a download line and engagement question; hashtags include city tags only for targeted cities.
+- **Output Additions:** Always read `reel-styling.md` and apply its styling to include **3 Google Gemini / Veo AI video prompts (10 seconds each: `0–10s`, `10–20s`, `20–30s`)** with Shared Continuity Notes, 3 `> **Prompt:**` blocks (with sub-timestamps, Hinglish dialogue, and text overlays), and Quick Generation Tips — with **NO CTA and NO end card** in any prompt. Caption may include a download line and engagement question; hashtags include city tags only for targeted cities.
 
 ## Procedure
 

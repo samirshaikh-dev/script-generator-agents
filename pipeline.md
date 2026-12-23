@@ -93,7 +93,7 @@ When a script is specifically for a **meelTe app promotion** (introducing meelTe
 - `community-video-strategy`: Video is openly a meelTe app promotion told through a relatable story.
 - `hook-library`: Recommend only hooks <= 6 words, natural Hinglish, one consistent emotion. Generate 15–20 high-contrast hooks rather than padding to 30+. Alternate hooks must differ in angle, not just wording.
 - `community-engagement-cta`: No closing download VO or end-card row in the 35s script (5s end clip is added in post). Caption download line and engagement question are allowed.
-- `visual-direction`: Plan footage and output a shared base block (9:16, photorealistic, setting, fixed character descriptions) + per-shot AI video prompts (no AI-generated text, logos, or app screens; no end-card AI prompt; label AI content where platform requires).
+- `visual-direction`: Plan footage and output **3 Google Gemini / Veo AI video prompts (10 seconds each: `0–10s`, `10–20s`, `20–30s`)** in the continuity format: **Always read `reel-styling.md` first and apply its visual, character/world design, lighting/FX, color palette, text/overlay, and framing rules to the AI video prompts** (update prompts whenever `reel-styling.md` changes). Include **Shared Continuity Notes** (9:16 vertical, styling from `reel-styling.md`, lighting/setting, fixed character descriptions, UI aesthetic), **Clip 1 (0–10s)**, **Clip 2 (10–20s)**, **Clip 3 (20–30s)** (each as a `> **Prompt:**` block with sub-timestamps, Hinglish dialogue/VO, and text overlays), and **Quick Generation Tips** (audio split, UI screenshot lock / post-production composite, frame chaining). **NO CTA and NO end card** in any prompt. Label AI content where the platform requires.
 - **Output checks before the verdict:**
   - Header duration, beat table, and notes all say `35s + 5s end clip`.
   - Word count, words/sec per beat, and `meelTe` count verified by `tools/check_script.py`.
@@ -303,8 +303,8 @@ outputs/
 | --- | --- | --- | --- |
 ...
 
-## Transitions, visuals and on-screen text
-[per beat]
+## Transitions, visuals, on-screen text, and AI video prompts
+[per beat + 3 × 10s Google Gemini / Veo AI video prompts (Shared Continuity Notes, Clip 1–3, Quick Generation Tips; no CTA / no end card)]
 
 ## Call to action and ending
 [CTA voiceover + end card]

@@ -79,11 +79,11 @@ Return a `visual_direction` object:
 ## meelTe App Promotion Rule Override (v3)
 
 When directing visuals for a **meelTe app promotion video**:
-- **AI Video Prompts Output:** In addition to human camera/shot direction, provide **AI video prompts**:
-  1. **Shared base block:** 9:16 vertical, photorealistic, cinematic natural lighting, authentic Indian retail setting, fixed character descriptions (consistent wardrobe, age, appearance).
-  2. **Per-shot AI prompts:** One distinct prompt for each generated shot across the 4 beats (`0–10s`, `10–20s`, `20–30s`, `30–35s`). Do **NOT** write an end-card AI prompt (the 5s end clip is added in post).
-  3. **Strict AI prompt constraints:** Phone screens are never rendered by AI. Use real recordings only; generic mock UI with no third-party brand (no Amazon or Flipkart look-alikes). NO AI-generated text, NO AI-generated logos, NO AI-generated app screens. Add all text and logos in post-production editing. Leave at least `3s` of clean hold on the Clip card in `10–20s` with no dialogue over the key numbers.
-  4. **AI Labelling:** Label AI-generated content where the target platform requires it.
+- **AI Video Prompts Output (Google Gemini / Veo — 3 × 10s clips):** In addition to human camera/shot direction, always read `reel-styling.md` first and apply its visual, character/world design, lighting/FX, color palette, text/overlay, and framing rules to provide **3 AI video prompts (10 seconds each)** adapted from the Hinglish script so they stay visually consistent across cuts:
+  1. **Shared Continuity Notes:** Aspect ratio & look (9:16 vertical, visual & aesthetic style from `reel-styling.md`, lighting/setting, color palette, UI aesthetic, soundtrack mood) and fixed Character descriptions (consistent wardrobe/design, age, appearance across all 3 clips).
+  2. **3 Clip Prompts (`0–10s`, `10–20s`, `20–30s`):** Format each as `### Clip N (<range>) — <Title>` followed by `> **Prompt:** 10-second vertical UGC...` with internal sub-timestamps (e.g. `(0–4s)`, `(4–10s)`), spoken Hinglish dialogue/VO, and bold text overlays.
+  3. **No CTA / No End Card:** Do **NOT** include any CTA, download ask, or end card in any of the 3 prompts (the 5s download end clip is added in post).
+  4. **Quick Generation Tips:** Include notes on splitting audio/VO in an editor if Hinglish lip-sync drifts, locking a single real meelTe screenshot as image-to-video reference (or compositing the real screen recording in post; generic mock UI with no third-party brand like Amazon/Flipkart), chaining last frames between clips, and adding the platform AI disclosure label. Leave at least `3s` of clean hold on the Clip card in `10–20s` with no dialogue over key numbers.
 - **Audio & Cut:** Music ends cleanly at `35s` with one short sting. Do not dissolve into the post-added 5s end clip; hard cut. Generated VO voice and loudness must match the end clip's voice (`"meelTe"` pronounced `"milday"`).
 - **Visual accuracy:**
   - Show unsold but good stock, never spoiled goods.

@@ -79,11 +79,12 @@ Each agent returns the object defined in its skill's Output contract, mirroring 
 For meelTe app promotion videos, the final deliverable `.md` script and its companion `.pdf` contain:
 1. Header: `Duration: 35s script + 5s end clip (added in post)` and `meelTe` mention count (3–4 in body dialogue, first by 10s).
 2. 4-beat Scene table (`0–10s`, `10–20s`, `20–30s`, `30–35s`): Time, What we see, Speaker and dialogue (50–60 words total, max 2.0 words/sec per beat; no closing download VO or end-card row), On-screen text, Phone screen (real app recording; at least 3s clean hold on card in 10–20s).
-3. AI Video Prompts:
-   - Shared base block (9:16 vertical, photorealistic, setting, fixed character descriptions).
-   - One prompt per generated shot (no end-card AI prompt).
-   - Strict rule: No AI-generated text, logos, or app screens.
-   - Platform AI disclosure labelling note.
+3. AI Video Prompts (Google Gemini / Veo — 3 × 10s clips):
+   - **Styling rule**: Always read `reel-styling.md` and apply its visual, character/world, lighting/FX, color palette, text/overlay, and framing rules to every AI video prompt.
+   - **Shared Continuity Notes** (9:16 vertical, styling from `reel-styling.md`, lighting/setting, fixed character descriptions, consistent app UI aesthetic).
+   - **3 Clip prompts (10s each)**: `Clip 1 (0–10s)`, `Clip 2 (10–20s)`, `Clip 3 (20–30s)`, each formatted as `> **Prompt:**` with sub-timestamps, Hinglish dialogue/VO, and text overlays.
+   - **Strict rule**: NO CTA and NO end card in any of the 3 prompts (the 5s download end clip is added in post).
+   - **Quick Generation Tips**: audio split note, locking a real app screenshot as image-to-video reference (or compositing in post), frame chaining, and platform AI disclosure labelling note.
 4. Voice and music notes (pronounce "meelTe" as "milday", music ends cleanly at 35s with one short sting and hard cut to post-added 5s end clip; VO voice/loudness matches end clip).
 5. Caption with optional download line, optional caption question, and hashtags (core tags + city tags only for targeted cities).
 6. Up to 3 alternate hooks (<= 6 words, natural Hinglish, one consistent emotion, differing in angle).
