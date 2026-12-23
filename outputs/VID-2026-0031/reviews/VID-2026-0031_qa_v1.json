@@ -1,0 +1,19 @@
+{
+  "request_id": "VID-2026-0031",
+  "revision_round": 1,
+  "verdict": "pass",
+  "summary": "All v3 app-promotion pacing, brand mention, UI asset lock, reel-styling.md AI prompt, and hard-fail compliance checks passed.",
+  "checks": {
+    "duration_header": "35s script + 5s end clip (added in post)",
+    "beats": ["0-10s", "10-20s", "20-30s", "30-35s"],
+    "word_count": 52,
+    "meelte_mentions": 4,
+    "first_mention_before_10s": true,
+    "install_gap_resolved": true,
+    "clean_ui_hold_3s": true,
+    "ai_video_prompts_3x10s": true,
+    "no_cta_or_end_card_in_prompts": true,
+    "core_hashtags_present": true
+  },
+  "issues": []
+}
