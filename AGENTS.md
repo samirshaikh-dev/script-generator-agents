@@ -82,7 +82,7 @@ For meelTe app promotion videos, the final deliverable `.md` script and its comp
 3. AI Video Prompts (Google Gemini / Veo — 3 × 10s clips):
    - **Styling rule**: Always read `reel-styling.md` and apply its visual, character/world, lighting/FX, color palette, text/overlay, and framing rules to every AI video prompt.
    - **Shared Continuity Notes** (9:16 vertical, styling from `reel-styling.md`, lighting/setting, fixed character descriptions, consistent app UI aesthetic).
-   - **3 Clip prompts (10s each)**: `Clip 1 (0–10s)`, `Clip 2 (10–20s)`, `Clip 3 (20–30s)`, each formatted as `> **Prompt:**` with sub-timestamps, Hinglish dialogue/VO, and text overlays.
+   - **3 Clip prompts (10s each)**: `Clip 1 (0–10s)`, `Clip 2 (10–20s)`, `Clip 3 (20–30s)`, each formatted as `> **Prompt:**` with sub-timestamps, Hinglish dialogue/VO, explicit brand pronunciation (`meelTe` pronounced `"milday"`), and text overlays.
    - **Strict rule**: NO CTA and NO end card in any of the 3 prompts (the 5s download end clip is added in post).
    - **Quick Generation Tips**: audio split note, locking a real app screenshot as image-to-video reference (or compositing in post), frame chaining, and platform AI disclosure labelling note.
 4. Voice and music notes (pronounce "meelTe" as "milday", music ends cleanly at 35s with one short sting and hard cut to post-added 5s end clip; VO voice/loudness matches end clip).
