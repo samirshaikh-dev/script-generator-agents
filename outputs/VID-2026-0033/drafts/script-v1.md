@@ -4,8 +4,8 @@
 **Duration:** 35s script + 5s end clip (added in post)  
 **Platform:** Short-form vertical (`9:16` — Instagram Reels / YouTube Shorts)  
 **Language:** Hinglish  
-**Mood & Setting:** Energetic, warm, and playful daylight neighbourhood market; friendly local creator `[Name]`, everyday Customer reaching for cash at a shop counter, and smiling Shopkeeper.  
-**meelTe Mentions:** **4 times** in body dialogue (first before `10s`; Beat 1, Beat 2, Beat 3, Beat 4). Written `meelTe`, pronounced **"milday"**.  
+**Mood & Setting:** Energetic, warm, and playful daylight neighbourhood market; friendly local creator `Aarav`, everyday Customer reaching for cash at a shop counter, and smiling Shopkeeper.  
+**meelTe Mentions:** **4 times** in body dialogue (first before `10s`; Beat 1, Beat 2, Beat 3, Beat 4). Written `meelTe`, pronounced **`"milte"`** (Hindi: **`"मिलते"`**, soft `त` sound).  
 **Total dialogue word count:** **53 words** (`1.51 w/s` overall; every beat `<= 1.80 w/s`, final beat `6 words <= 8`, total `53 <= 60`).
 
 ---
@@ -30,10 +30,10 @@ Energetic, warm, playful curiosity — matches the user's draft opening verbatim
 
 | Time | What we see | Dialogue | Phone screen |
 | --- | --- | --- | --- |
-| 0-10s | Busy daylight market. Influencer `[Name]` walks up to camera with raised eyebrows and a grin, then steps beside a Customer reaching for cash at a local shop counter. | Influencer: "Bill ke paise bachane hain?" Customer: "Haan, roz kharcha hota hai!" Influencer: "Toh meelTe download karo, main [Name]!" | None |
-| 10-20s | `[Name]` taps the `meelTe` icon and shows the real nearby offers feed and ad detail card (clean hold >= 3s on offer card with no dialogue over key numbers). Brief music dip before the extra-off reveal; `*Terms apply` shown cleanly. | Influencer: "meelTe kholo, mohalle ke deals check karo!" Customer: "Extra kitna?" Influencer: "20% off, ₹50 tak!" | `mobile-ui-refernce-asset/home-screen.jpg` → `mobile-ui-refernce-asset/ad-detail.jpg` |
+| 0-10s | Busy daylight market. Influencer `Aarav` walks up to camera with raised eyebrows and a grin, then steps beside a Customer reaching for cash at a local shop counter. | Influencer: "Bill ke paise bachane hain?" Customer: "Haan, roz kharcha hota hai!" Influencer: "Toh meelTe download karo, main Aarav!" | None |
+| 10-20s | `Aarav` taps the `meelTe` icon and shows the real nearby offers feed and ad detail card (clean hold >= 3s on offer card with no dialogue over key numbers). Brief music dip before the extra-off reveal; `*Terms apply` shown cleanly. | Influencer: "meelTe kholo, mohalle ke deals check karo!" Customer: "Extra kitna?" Influencer: "20% off, ₹50 tak!" | `mobile-ui-refernce-asset/home-screen.jpg` → `mobile-ui-refernce-asset/ad-detail.jpg` |
 | 20-30s | Crisp steps: Directions button tapped → Customer at the shop counter → paying via `meelTe` app (`payment UI screenshot pending`). Shopkeeper beams warmly from behind the counter. | Influencer: "Directions se dukaan pahuncho, phir meelTe app se pay karo." Shopkeeper: "Dono ka faayda—aapko bachat, mera offer saamne!" | `mobile-ui-refernce-asset/ad-detail.jpg` (Directions) → *payment UI screenshot pending* |
-| 30-35s | Warm three-shot at the counter; Customer tucks cash away smiling, Shopkeeper nods proudly, `[Name]` grins to camera. Hard cut at `35s` to post-added 5s download end clip. | Customer: "Agli baar meelTe se hi pay!" | None |
+| 30-35s | Warm three-shot at the counter; Customer tucks cash away smiling, Shopkeeper nods proudly, `Aarav` grins to camera. Hard cut at `35s` to post-added 5s download end clip. | Customer: "Agli baar meelTe se hi pay!" | None |
 
 ---
 
