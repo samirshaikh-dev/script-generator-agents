@@ -1,0 +1,43 @@
+{
+  "request_id": "VID-2026-0033",
+  "verdict": "pass_with_notes",
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "asset & number mismatch (document before delivery)",
+      "location": "10–20s beat & Clip 2 UI Lock (mobile-ui-refernce-asset/ad-detail.jpg)",
+      "description": "Sample screenshot ad-detail.jpg displays 'GET UPTO 40% DISCOUNT' (shop 'I - FAB', creator 'MUSTHAFA m', validity 'Dec 5, 2026 – Jul 31, 2027', partially cropped text 'parfivmus cup', heart '3' / comment '1' counters), whereas the script states '20% off, ₹50 tak (*Terms apply)' and targets a neutral city.",
+      "route_to": "visual-direction",
+      "instruction": "Explicitly flag ad-detail.jpg as a sample placeholder in Notes & Compliance Check — swap in a verified live app recording matching the spoken offer (with merchant consent) or label 'Representative offer' before publishing."
+    },
+    {
+      "severity": "minor",
+      "category": "pending product asset & claim override",
+      "location": "20–30s beat & Clip 3 (app se pay)",
+      "description": "Per user's explicit override, 'app se pay' is kept as a new live feature and '20% off, ₹50 tak' is kept with '*Terms apply'.",
+      "route_to": "video-scriptwriting",
+      "instruction": "Document pending payment UI screenshot (phone angled away in Clip 3, never AI-rendered) and offer T&Cs verification in Notes & Compliance Check."
+    },
+    {
+      "severity": "minor",
+      "category": "install-gap clarity",
+      "location": "0–10s to 10–20s transition",
+      "description": "Clarify that Beat 2's icon tap happens on Influencer [Name]'s own phone (already installed).",
+      "route_to": "visual-direction",
+      "instruction": "Add explicit note in Beat 2 description and visual/production notes."
+    },
+    {
+      "severity": "minor",
+      "category": "placeholder & city targeting",
+      "location": "0–10s dialogue & Caption",
+      "description": "Placeholder '[Name]' remains per user override; substitute actual creator name and confirm word count before recording.",
+      "route_to": "video-scriptwriting",
+      "instruction": "Document '[Name]' substitution note in Notes & Compliance Check."
+    }
+  ],
+  "intent_preserved": true,
+  "stage_outputs_present": ["research_summary", "improved_prompt", "video_script"],
+  "revision_round": 1,
+  "max_revision_rounds": 2,
+  "summary": "Independent QA verdict: pass_with_notes — all v3 structure, pacing (53w, <= 1.80 w/s, 4 meelTe mentions), intent, brand casing/pronunciation, reel-styling.md, and 3x10s AI prompt rules pass cleanly."
+}

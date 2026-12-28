@@ -129,7 +129,7 @@ After the table: CTA voiceover over the end card, caption with mandatory hashtag
 When producing scripts for meelTe app promotions:
 - **Structure (35s + 5s end clip in post):** 4 beats (`0–10s`, `10–20s`, `20–30s`, `30–35s`). No closing download VO, end-card row, or end-card AI prompt in the script. Header says `Duration: 35s script + 5s end clip (added in post)`.
 - **Hook (in 0–3s):** <= 6 words, natural Hinglish, one consistent emotion; alternates differ in angle.
-- **Brand mentions:** Spoken 3–4 times in body dialogue, first by 10s (reported in header). Spoken as "milday", written "meelTe".
+- **Brand mentions:** Spoken 3–4 times in body dialogue, first by 10s (reported in header). Spoken as "milte" (Hindi: "मिलते"), written "meelTe".
 - **Word & pacing budget:** Max 2.0 words/sec per beat (aim 1.6); 50–60 words total; final beat `30–35s` <= 8 words or reaction only. Verified via `python tools/check_script.py`.
 - **Hard fail rules:** Install gap, establishment before naming, Clip UI payoff, shop name signboard + web/Maps/Justdial check, representative offers labelled, seasonal fit, emotional payoff in final beat.
 - **Variety & content:** Rotate openings/arcs across consecutive scripts; real phone recordings only; numbers match Clip; hashtags include city tags only for targeted cities.
