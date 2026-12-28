@@ -1,0 +1,57 @@
+{
+  "request_id": "VID-2026-0032",
+  "verdict": "pass_with_notes",
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "duration override",
+      "location": "Header & Section 3 (Scene Table)",
+      "description": "check_script.py --strict reports Duration: 30.0s (target 35.0s, ok=False) due to the intentional user override ('reduce it to 30 sec').",
+      "route_to": "video-scriptwriting",
+      "instruction": "No change needed; intentional 30s duration override documented in Header and Section 7."
+    },
+    {
+      "severity": "minor",
+      "category": "claims to verify & missing asset",
+      "location": "Section 3, Clip 3, & Section 7 (Notes & Compliance Check)",
+      "description": "4 user-supplied claims_to_verify remain open for human verification before production/publishing: (1) Silver/Gold/Diamond Paid Plans existence, (2) placement benefits, (3) 'apni shop banaiye' + ad-creaation-1.jpg/ad-creaation-2.jpg onboarding/offer flow, and (4) missing Paid Plans UI screenshot ([MISSING ASSET: Paid Plans screen recording/screenshot required from live app]).",
+      "route_to": "community-video-strategy",
+      "instruction": "Verify all 4 items against the live meelTe app and supply the Paid Plans screenshot for post-compositing in Clip 3."
+    },
+    {
+      "severity": "minor",
+      "category": "talent placeholder",
+      "location": "Section 3 & AI Video Prompts",
+      "description": "Influencer '[Name]' is retained as a placeholder until talent is cast.",
+      "route_to": "video-scriptwriting",
+      "instruction": "Replace '[Name]' with the cast influencer's name before recording/VO."
+    }
+  ],
+  "checked_items": [
+    "1. Video objective",
+    "2. Target audience",
+    "3. Hooks & alternates",
+    "4. Selection rationale",
+    "5. 4-column house scene table",
+    "6. Pacing & word count",
+    "7. Visual direction & AI video prompts (reel-styling.md + 3x10s clips + Quick Generation Tips)",
+    "8. On-screen text",
+    "9. Engagement question & CTA variations",
+    "10. Social caption & mandatory hashtags",
+    "11. Community-building objective & Notes & Compliance Check"
+  ],
+  "intent_preserved": true,
+  "brand_voice_compliant": true,
+  "no_invented_facts": true,
+  "religion_neutral_framing": true,
+  "visual_direction_aligned": true,
+  "check_script_output": "File: outputs\\VID-2026-0032\\drafts\\VID-2026-0032_script_v2.md\nDuration: 30.0s (target 35.0s, ok=False) | Beats: 4 (target 4, ok=True) | Actual words: 42 (max 60, ok=True) | Claimed: None (match=None)\nmeelTe mentions: 3 (first at 7-15s)\nBeats:\n  0-7s     12w / 7.0s = 1.71 w/s [OK]\n  7-15s    11w / 8.0s = 1.38 w/s [OK]\n  15-24s   13w / 9.0s = 1.44 w/s [OK]\n  24-30s    6w / 6.0s = 1.00 w/s [OK]",
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "revision_round": 2,
+  "max_revision_rounds": 2,
+  "summary": "Revision v2 passes all script, brand voice, pacing (42 words, all beats <= 1.71 w/s), religion-neutral framing, and AI video prompt requirements (reel-styling.md, real UI locks, [MISSING ASSET] flag, no end card in 30s prompts); open notes are limited to the intentional 30s duration override, the 4 claims_to_verify, and the '[Name]' placeholder."
+}

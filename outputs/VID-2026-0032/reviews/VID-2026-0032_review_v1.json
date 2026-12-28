@@ -1,0 +1,48 @@
+{
+  "request_id": "VID-2026-0032",
+  "verdict": "revise",
+  "issues": [
+    {
+      "severity": "critical",
+      "category": "missing AI video prompts",
+      "location": "AI Video Prompts section (missing from draft)",
+      "description": "VID-2026-0032_script_v1.md does not include the required 3 × 10s Google Gemini / Veo AI video prompts (0–10s, 10–20s, 20–30s), Shared Continuity Notes applying reel-styling.md, or Quick Generation Tips.",
+      "route_to": "visual-direction",
+      "instruction": "Generate the AI Video Prompts section: Shared Continuity Notes applying reel-styling.md, 3 × 10s Clip prompts (0–10s, 10–20s, 20–30s) locking mobile-ui-refernce-asset/home-screen.jpg, ad-creaation-1.jpg, and ad-creaation-2.jpg, marking Paid Plans as [MISSING ASSET], with no end card or download badge inside the 30s prompts, plus Quick Generation Tips, and integrate it into the script."
+    },
+    {
+      "severity": "minor",
+      "category": "duration override & claims to verify",
+      "location": "Header & Section 7 (Notes & Compliance Check)",
+      "description": "check_script.py --strict reports Duration: 30.0s (target 35.0s, ok=False) due to the intentional 30s user override ('reduce it to 30 sec'), and 4 claims_to_verify remain open (Silver/Gold/Diamond plans existence, placement benefits, 'apni shop banaiye' + ad-creaation-1/2 flow, and missing Paid Plans UI screenshot).",
+      "route_to": "video-scriptwriting",
+      "instruction": "Retain the intentional 30s duration override note and all 4 claims_to_verify in Section 7; no copy change required."
+    }
+  ],
+  "checked_items": [
+    "1. Video objective",
+    "2. Target audience",
+    "3. Hooks & alternates",
+    "4. Selection rationale",
+    "5. 4-column house scene table",
+    "6. Pacing & word count",
+    "7. Visual direction & AI video prompts",
+    "8. On-screen text",
+    "9. Engagement question & CTA variations",
+    "10. Social caption & mandatory hashtags",
+    "11. Community-building objective & Notes & Compliance Check"
+  ],
+  "intent_preserved": true,
+  "brand_voice_compliant": true,
+  "no_invented_facts": true,
+  "religion_neutral_framing": true,
+  "check_script_output": "File: outputs\\VID-2026-0032\\drafts\\VID-2026-0032_script_v1.md\nDuration: 30.0s (target 35.0s, ok=False) | Beats: 4 (target 4, ok=True) | Actual words: 42 (max 60, ok=True) | Claimed: None (match=None)\nmeelTe mentions: 3 (first at 7-15s)\nBeats:\n  0-7s     12w / 7.0s = 1.71 w/s [OK]\n  7-15s    11w / 8.0s = 1.38 w/s [OK]\n  15-24s   13w / 9.0s = 1.44 w/s [OK]\n  24-30s    6w / 6.0s = 1.00 w/s [OK]",
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "revision_round": 1,
+  "max_revision_rounds": 2,
+  "summary": "Core 30s Hinglish script, pacing (42 words, all beats <= 1.71 w/s), meelTe branding, religion-neutral framing, and claims_to_verify pass, but the draft is missing the required 3 × 10s AI Video Prompts section (reel-styling.md, Shared Continuity Notes, Quick Generation Tips), requiring a revise verdict."
+}

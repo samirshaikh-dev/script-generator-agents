@@ -1,0 +1,17 @@
+{
+  "request_id": "VID-2026-0032",
+  "research_summary": {
+    "original_input": "# \"Christmas Season, Dukaan Ka Season\"\n\n**Duration:** 75–85 seconds · **Language:** Hinglish\n**Mood:** cheerful and warm, with fairy lights, a Christmas tree and soft jingle bells (use royalty-free music)\n\n**Scene 1: Hook (0–7s)**\n*[Lit-up market. Influencer in a Santa cap walks up to camera and stops.]*\n**Influencer:** Christmas ka offer toh laga doge... par dekhega kaun?\n**On screen:** OFFER HAI, PAR DEKHEGA KAUN?\n\n**Scene 2: Problem (7–18s)**\n*[Walks into a decorated shop. Shopkeeper looks at the busy street.]*\n**Influencer:** Christmas aur New Year pe har dukaan mein offer hota hai.\n**Shopkeeper:** Haan, mere offer ka pata kaise chalega?\n**On screen:** SABKE OFFER, AAPKA KAHAN?\n\n**Scene 3: meelTe (18–30s)**\n*[Shows the real app to the shopkeeper.]*\n**Influencer:** Hi, main [Name] hoon. Aur yeh hai meelTe! Yahan aas-paas ke log local offers dekhte hain.\n**On screen:** meelTe KYA HAI?\n\n**Scene 4: Second hook (30–37s)**\n*[Music cuts. Shopkeeper looks worried. Influencer leans in.]*\n**Shopkeeper:** Par wahan bhi bahut offers honge. Mera offer sabse upar kaise dikhega?\n**Influencer:** Santa ke paas iska bhi tareeka hai!\n**On screen:** SABSE UPAR DIKHO!\n\n**Scene 5: How it works (37–55s)**\n*[Jingle returns. Close-ups of offer creation.]*\n**Influencer:** Pehle meelTe app download karke apni shop banaiye. Phir Christmas offer daaliye, price ya discount likhiye, aur offer ki dates chuniye. Bas!\n**On screen:** SHOP → OFFER → DATES\n\n**Scene 6: Get noticed (55–70s)**\n*[Plan screen: Silver, Gold, Diamond]*\n**Influencer:** meelTe ke paid plans bhi hain. Silver mein category list mein jagah, Gold mein top banner, aur Diamond mein app khulte hi full screen!\n**On screen:** PAID PLANS: SILVER → GOLD → DIAMOND\n\n**Scene 7: Call to action (70–82s)**\n*[Both at the decorated shopfront. Shopkeeper wears a Santa cap too.]*\n**Influencer:** Toh is Christmas, dukaan chhupa ke kyun rakhna? meelTe kholiye, aur aaj hi apna offer daaliye!\n**Shopkeeper:** Aaj hi daalta hoon!\n**Both:** Merry Christmas!\n**On screen:** CHRISTMAS KA OFFER, AAPKI DUKAAN",
+    "goal": "Onboard local shopkeepers to meelTe during the Christmas/New Year festive rush by showing how to post local offers and stand out using meelTe's visibility options.",
+    "audience": "Local retail shopkeepers and small-business owners running festive Christmas/New Year offers who worry their store will get lost in a crowded market.",
+    "tone": "Cheerful, warm, conversational Hinglish; celebratory and helpful rather than pushy, keeping the shopkeeper's practical concern at the center.",
+    "key_message": "Even in a crowded Christmas market where every shop has an offer, meelTe helps nearby customers find your store's offer—and lets you boost visibility when you want to stand out.",
+    "claims_to_verify": [
+      "Verify that meelTe currently offers Paid Plans named Silver, Gold, and Diamond.",
+      "Verify exact placement benefits: Silver = category list placement, Gold = top banner, Diamond = full screen on app open.",
+      "Verify Scene 5 onboarding/offer flow against live app ('apni shop banaiye' + ad-creaation-1.jpg / ad-creaation-2.jpg).",
+      "Supply or capture a real app screenshot/recording for the Paid Plans (Silver, Gold, Diamond) screen, which is missing from mobile-ui-refernce-asset/."
+    ],
+    "intent_preserved": true
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "request_id": "VID-2026-0032",
+  "duration_override": "30 seconds (user-requested reduction from 75–85s)",
+  "improved_prompt": {
+    "intent_anchor": "# \"Christmas Season, Dukaan Ka Season\" (30s reduction)\n\nOriginal 75-85s 7-scene Christmas shopkeeper script in Hinglish, reduced per user request ('reduce it to 30 sec') while preserving the core hook, shopkeeper problem, meelTe local offers + shop/offer/dates + Silver/Gold/Diamond plans, Santa cap mood, fairy lights, Christmas tree, and soft royalty-free jingle bells.",
+    "concept": "In a fairy-lit festive market, an influencer ([Name]) in a Santa cap asks who will see a shop's Christmas offer, shows a shopkeeper how meelTe puts local offers in front of nearby shoppers—with simple offer creation and Silver/Gold/Diamond visibility plans—and closes with a warm festive CTA.",
+    "goal": "Onboard local shopkeepers to meelTe during the Christmas/New Year rush by showing in 30 seconds how to post offers and boost visibility.",
+    "audience": "Local retail shopkeepers and small-business owners running festive Christmas/New Year offers.",
+    "tone": "Cheerful, warm, conversational Hinglish; owner-first, plain-spoken, and festive.",
+    "key_message": "In a crowded Christmas market, meelTe puts your shop's offer in front of nearby shoppers—and lets you boost visibility with Silver, Gold, or Diamond plans.",
+    "production": {
+      "duration_seconds": 30,
+      "platform": "short-form vertical (9:16)",
+      "language": "Hinglish",
+      "setting": "Lit-up festive retail market and decorated local shopfront with fairy lights and a Christmas tree (religion-neutral).",
+      "characters": [
+        "Influencer ([Name]) wearing a Santa cap",
+        "Shopkeeper (puts on a Santa cap in the final beat)"
+      ]
+    },
+    "beat_sheet": [
+      {
+        "time": "0–7s",
+        "scene": "Hook & Problem",
+        "what_we_see": "Lit-up market with fairy lights and Christmas tree. Influencer ([Name]) in Santa cap walks into a decorated shop where the shopkeeper looks out at the busy street.",
+        "phone_screen": "None"
+      },
+      {
+        "time": "7–15s",
+        "scene": "meelTe Intro & How It Works",
+        "what_we_see": "Influencer introduces meelTe on a real phone and shows quick close-ups of creating a shop/offer with price/discount and dates.",
+        "phone_screen": "mobile-ui-refernce-asset/home-screen.jpg -> ad-creaation-1.jpg -> ad-creaation-2.jpg"
+      },
+      {
+        "time": "15–24s",
+        "scene": "Stand Out (Paid Plans)",
+        "what_we_see": "Shopkeeper asks how to stand out among many offers; Influencer leans in and shows the Plans screen (Silver, Gold, Diamond).",
+        "phone_screen": "[MISSING ASSET: Paid Plans screen recording/screenshot required from live app] (Silver / Gold / Diamond)"
+      },
+      {
+        "time": "24–30s",
+        "scene": "Call to Action",
+        "what_we_see": "Both at the decorated shopfront wearing Santa caps, smiling warmly.",
+        "phone_screen": "None"
+      }
+    ],
+    "music": "Cheerful, warm, soft royalty-free jingle bells track (brief dip at 15s for the shopkeeper's question, returns cleanly at 17s through 30s).",
+    "hashtags": [
+      "#meelTe",
+      "#LocalDiscovery",
+      "#ShopLocal",
+      "#SupportLocal",
+      "#LocalBusiness"
+    ],
+    "claims_to_verify": [
+      "Verify that meelTe currently offers Paid Plans named Silver, Gold, and Diamond.",
+      "Verify exact placement benefits: Silver = category list placement, Gold = top banner, Diamond = full screen on app open.",
+      "Verify onboarding/offer flow ('apni shop banaiye' + ad-creaation-1.jpg / ad-creaation-2.jpg) against live app.",
+      "Supply or capture a real app screenshot/recording for the Paid Plans (Silver, Gold, Diamond) screen, missing from mobile-ui-refernce-asset/."
+    ]
+  }
+}
