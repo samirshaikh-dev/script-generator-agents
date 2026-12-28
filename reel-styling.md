@@ -1,1 +1,1 @@
-minimalist, high-contrast 3D anime/manhwa aesthetic designed for dramatic storytelling
+Realistic cinematic style, small Indian shop in a Gujarat town market, warm evening light, New Year decorations, natural expressions, same character faces and clothes in every scene, no text on screen.

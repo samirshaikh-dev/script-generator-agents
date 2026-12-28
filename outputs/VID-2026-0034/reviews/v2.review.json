@@ -1,0 +1,26 @@
+{
+  "request_id": "VID-2026-0034",
+  "revision_round": 2,
+  "verdict": "pass_with_notes",
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "category": "final deliverable assembly reminder",
+      "location": "final .md deliverable (finalizer stage)",
+      "description": "Include 'Notes & Compliance Check' and Appendix (research-v1.md + prompt-v2.md) when assembling VID-2026-0034_script_v2_final.md and rendering its .pdf.",
+      "route_to": "finalizer"
+    }
+  ],
+  "checks_passed": [
+    "CRITICAL FIX VERIFIED — reel-styling.md matched word for word; zero text inside AI prompts.",
+    "MAJOR FIX VERIFIED — ad-detail.jpg flagged as UI layout reference only (I - FAB, footwear/bag/belt, 40% discount, heart 3, comment 1).",
+    "MINOR FIX VERIFIED — natural Hinglish in 10-20s ('meelTe khola... New Year offer, 29 se 31 Dec set!').",
+    "3 x 10s Veo prompts with NO CTA and NO end card, brand pronunciation 'milte' / Hindi 'मिलते' in every clip.",
+    "All v3 hard fail rules passed; 5 core hashtags + #NewYearOffer; zero un-targeted city tags.",
+    "check_script.py --strict exit 0: 35.0s, 4 beats, 54 words (19/10/18/7), 3 meelTe mentions (first in 0-10s), zero near-duplicates."
+  ],
+  "routing": null,
+  "reviewer_notes": "All Round 1 issues cleanly resolved in v2. Ready for finalizer assembly (.md + .pdf)."
+}
