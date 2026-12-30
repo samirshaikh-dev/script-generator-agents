@@ -1,0 +1,64 @@
+{
+  "request_id": "VID-2026-0037",
+  "reviewer": "independent research subagent (1edb3213-dab5-4db0-96d4-ed939627b457)",
+  "verdict": "revise",
+  "intent_preserved": true,
+  "verbatim_dialogue_exact": true,
+  "revision_round": 1,
+  "max_revision_rounds": 2,
+  "strict_check_script_result": {
+    "exit_code": 1,
+    "strict_ok": false,
+    "user_locked_overrides_causing_failure": [
+      "beat_count: 5 vs v3 target 4 (user locked Scenes 1-5: 0-7s, 7-18s, 18-28s, 28-38s, 38-45s)",
+      "total_duration_s: 45.0 vs v3 target 35.0 (user locked 45s)",
+      "total_words: 151 vs v3 max 60 (user locked verbatim dialogue)",
+      "final_beat_words: 20 words in 38-45s vs v3 max 8 (user locked Scene 5 CTA VO + end card)",
+      "meelte_mentions: 6 total (4 in body Scenes 1-4, 2 in Scene 5 VO) vs v3 target 3-4",
+      "overpacked_beats: all 5 beats exceed 2.0 w/s (0-7s: 31w/7s=4.43 w/s; 7-18s: 33w/11s=3.00 w/s; 18-28s: 38w/10s=3.80 w/s; 28-38s: 29w/10s=2.90 w/s; 38-45s: 20w/7s=2.86 w/s; overall 3.36 w/s)"
+    ],
+    "passing_automated_checks": [
+      "contiguous_ok: true",
+      "first_meelte_ok: true (0-7s)",
+      "missing_hashtags: []",
+      "bad_brand_casings: []",
+      "clock_time_warnings: []",
+      "duplicate_lines: []",
+      "near_duplicate_lines: []",
+      "filler_phrases: []",
+      "secondary_cta_warnings: []"
+    ]
+  },
+  "issues_fixed_in_final_v1": [
+    {
+      "severity": "major",
+      "category": "pacing metadata mismatch",
+      "location": "drafts/prompt-v1.md -> added_specifications",
+      "fix_applied": "Updated 147w/3.27 w/s/4.29 w/s to verified tools/check_script.py actuals: 151w/3.36 w/s/4.43 w/s."
+    },
+    {
+      "severity": "major",
+      "category": "hook word limit",
+      "location": "drafts/hooks-v1.md -> Hook #4 & Top 5 Rank 5",
+      "fix_applied": "Shortened from 7 words to 5 words: 'Ek zaroori cheez bhool gaye?'."
+    },
+    {
+      "severity": "major",
+      "category": "real UI masking gap",
+      "location": "drafts/visual-v1.md -> Section 2 Masking Table (home-screen.jpg)",
+      "fix_applied": "Added explicit masking for SEAGATE, Apoorva computers / laptop service/repair, AURACRAFT UNISEX SALON, and bottom peeking Kannada shop card, plus 0.3-0.5s rapid launch cut guidance for Clip 2."
+    },
+    {
+      "severity": "major",
+      "category": "missing final deliverable sections",
+      "location": "drafts/script-v1.md -> final/VID-2026-0037_script_v1_final.md",
+      "fix_applied": "Assembled all 11 required items, Notes & Compliance Check, verified word count (151 words), and Appendices A & B into the final deliverable."
+    }
+  ],
+  "remaining_user_locked_notes": [
+    "Explicit user instruction 'note : do not change dialogue or length' intentionally keeps 45s/5 scenes/151 words/Scene 5 CTA VO/6 meelTe mentions; therefore strict v3 automated gates exit 1 by design.",
+    "High delivery density (4.43 w/s peak in 0-7s) requires human VO recording or tight TTS split rather than native AI lip-sync.",
+    "Self-serve merchant ad/event publishing claim, official horizontal logo lockup, and recommended 31 Dec 2026 posting date remain flagged for pre-publish verification."
+  ],
+  "summary": "All 4 fixable QA issues resolved deterministically while preserving 100% verbatim dialogue and 45s timing; remaining v3 strict gate exits are strictly due to the explicit user override."
+}
