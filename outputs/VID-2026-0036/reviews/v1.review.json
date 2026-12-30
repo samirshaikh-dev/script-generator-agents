@@ -1,0 +1,44 @@
+{
+  "request_id": "VID-2026-0036",
+  "revision_round": 1,
+  "max_revision_rounds": 2,
+  "reviewer": "independent research subagent (a43550e8-6f30-44c6-b32d-ff26611252d1)",
+  "verdict": "revise",
+  "issues": [
+    {
+      "severity": "critical",
+      "category": "Hard Fail Rule #3 (Clip UI payoff) & third-party/clock-time UI leakage",
+      "location": "script-v1.md 10-20s Phone screen; visual-v1.md UI Warnings & Clip 2",
+      "route_to": "visual-direction",
+      "resolved_in": "v2 (all three screenshots explicitly flagged as layout/tab-chrome reference ONLY with full post-production masking list for third-party logos, past dates, clock timestamp, unused discount/price/city tags, and heart/comment/share badges)"
+    },
+    {
+      "severity": "major",
+      "category": "Dialogue naturalness & POV mismatch (Beat 1)",
+      "location": "script-v1.md 0-10s; prompt-v1.md 0-10s; visual-v1.md Clip 1",
+      "route_to": "video-scriptwriting",
+      "resolved_in": "v2 (Kabir line changed to 'Arre, maine apne phone pe abhi meelTe download kiya — dekh, kholta hoon!')"
+    },
+    {
+      "severity": "minor",
+      "category": "Action/dialogue sequence continuity (Rule #8)",
+      "location": "script-v1.md 20-30s; visual-v1.md Clip 3",
+      "route_to": "video-scriptwriting",
+      "resolved_in": "v2 (Café Host line changed to 'Swagat hai, lo garma-garam chai!'; added quick sip-and-smile action before Kabir's 'Chai-snacks bhi mast, jagah bhi!')"
+    },
+    {
+      "severity": "minor",
+      "category": "Natural Hinglish polish (Beat 4)",
+      "location": "script-v1.md 30-35s",
+      "route_to": "video-scriptwriting",
+      "resolved_in": "v2 (changed to '31st sorted yaar! Ab har plan meelTe pe!' — 8w / 1.60 w/s)"
+    },
+    {
+      "severity": "minor",
+      "category": "Assembly & phonetic-label hygiene",
+      "location": "script-v1.md headings; visual-v1.md Clips 1-3",
+      "route_to": "video-scriptwriting",
+      "resolved_in": "v2 (harmonized 'Kabir (VO)', assembled all v3 sections including Voice & Music Notes, Notes & Compliance Check, Appendices, and explicit editor note that phonetic 'milte' is for TTS/Veo audio only)"
+    }
+  ]
+}

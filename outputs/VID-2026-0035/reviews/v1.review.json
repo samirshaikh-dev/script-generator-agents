@@ -1,0 +1,50 @@
+{
+  "request_id": "VID-2026-0035",
+  "revision_round": 1,
+  "max_revision_rounds": 2,
+  "reviewer": "independent subagent (aee6f431-ae36-41bf-a223-b3d7d6516beb)",
+  "verdict": "user_locked_draft_override",
+  "intent_preserved": true,
+  "strict_ok": false,
+  "stage_outputs_present": [
+    "research_summary",
+    "improved_prompt",
+    "video_script"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "category": "v3 timing & pacing (user-locked)",
+      "location": "Section 2 (0-7s, 7-16s, 23-30s) & Section 8",
+      "description": "User-locked draft runs 30.0s with 64 words (2.13 w/s overall; 0-7s at 2.14 w/s, 7-16s at 2.44 w/s, 23-30s at 2.14 w/s and 15 words > 8w limit), causing tools/check_script.py --strict to return strict_ok: false. Honestly documented in Section 8.",
+      "route_to": "video-scriptwriting",
+      "instruction": "No rewrite required under user_locked_draft_override; record briskly or trim VO pauses in post-production."
+    },
+    {
+      "severity": "minor",
+      "category": "cross-script line overlap (user-locked)",
+      "location": "Section 2 (7-16s, 16-23s) & Section 8",
+      "description": "Near-duplicate lines vs. refernces/used-lines.json ('Isse kya hoga?' 93%, 'Aas-paas ke log phone pe offer dekhenge.' 75%, 'Bhaiya, meelTe pe aapka offer dekha!' 85%) and 3 verbatim lines from Day-1 companion VID-2026-0034. Honestly documented in Section 8.",
+      "route_to": "video-scriptwriting",
+      "instruction": "No rewrite required under user_locked_draft_override; accepted as the Day-2 companion to VID-2026-0034."
+    },
+    {
+      "severity": "minor",
+      "category": "pending production assets",
+      "location": "Section 2 (7-16s, 16-23s), Section 4, Section 8",
+      "description": "Real meelTe QR download poster asset and live merchant-approved New Year listing (or 'Representative offer' composite over ad-detail.jpg) are flagged as pending user/production supply; companion PDF is being rendered via tools/md_to_pdf.py.",
+      "route_to": "finalizer",
+      "instruction": "Render VID-2026-0035_script_v1_final.pdf via tools/md_to_pdf.py and preserve the QR poster and ad-detail.jpg composite warnings for production."
+    }
+  ],
+  "checked_items": [
+    "Intent preservation vs outputs/VID-2026-0035/input-verbatim.md (title, 30s beat timings, visuals, dialogue, 3 post-added on-screen texts, caption, and 'End: apni download clip jodein.' preserved)",
+    "Brand spelling 'meelTe' in all written prose, scene dialogue, captions, and hashtags (zero bad casing); spoken pronunciation 'milte' / Hindi 'मिलते' (soft त, not 'milday') in all 3 Veo prompts and Voice & Music Notes",
+    "reel-styling.md compliance (realistic cinematic style, small Indian shop in Gujarat town market, warm evening light, New Year fairy lights & bunting, locked Ramesh/Padosi/Customer faces & clothes matching VID-2026-0034, strictly NO text on screen in AI video)",
+    "Mobile UI reference integrity (all 5 referenced files verified in mobile-ui-refernce-asset/: icon_meelte.png, home-screen.jpg, ad-creaation-1.jpg, ad-creaation-2.jpg, ad-detail.jpg; explicit I-FAB/40% layout-only warning on ad-detail.jpg; missing QR poster asset flagged)",
+    "Mandatory hashtags (#meelTe #LocalDiscovery #ShopLocal #SupportLocal #LocalBusiness) present alongside #NewYearOffer #LocalDukaan, with no unrequested city hashtags",
+    "Honesty of Section 8 Notes & Compliance Check verified against python tools/check_script.py (30.0s, 64w, 2.13 w/s, 4 meelTe mentions, strict_ok: false, near-duplicate percentages, and VID-2026-0034 overlap all match exactly; no invented claims; religion-neutral PASS)",
+    "Date, typo, and file path audit (30 December used consistently for VID-2026-0035 calendar and posting date; 29 December referenced accurately only as VID-2026-0034's prior Day-1 date; no typos or broken asset paths)"
+  ],
+  "summary": "VID-2026-0035_script_v1_final.md faithfully preserves the user-locked 30s Day-2 script, normalizes brand spelling to meelTe with accurate 'milte'/'मिलते' Veo pronunciation notes, complies fully with reel-styling.md and UI asset warnings, and honestly documents all v3 timing/duplicate variances. Verdict: user_locked_draft_override."
+}
